@@ -1,0 +1,84 @@
+{
+  "selection_rules": {
+    "end": "Checkpoint at the final effective optimizer update",
+    "best": "Highest score among saved post-update validation checkpoints, ties go to later step"
+  },
+  "benchmark_used_for_selection": false,
+  "by_role": {
+    "end": {
+      "fixed8": {
+        "step": 100,
+        "checkpoint": "archive/mopd_weights/math-grpo80-fixed8-replay-3000-20261123-checkpoints/global_step_100/actor",
+        "validation_correct": 156,
+        "validation_sha256": "6cb0c41fde35e858e52351db8cab8159a88b948f200635846ce599284ee64149",
+        "updates": 100
+      },
+      "four_then_eight": {
+        "step": 100,
+        "checkpoint": "storage/mopd_outputs/math-grpo80-four-then-eight-3036-20261129/checkpoints/global_step_100/actor",
+        "validation_correct": 153,
+        "validation_sha256": "e3c85146a4d8a676fd3c289b527d373b36fc145c6798bbbe3c99b4e054df366c",
+        "updates": 100
+      },
+      "token": {
+        "step": 100,
+        "checkpoint": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/token/checkpoints/global_step_100/actor",
+        "validation_correct": 157,
+        "validation_sha256": "f1126ff8dab2726d90d37c47a11099c06d39bccb34556acb1003615579adf191",
+        "updates": 100
+      },
+      "overlong": {
+        "step": 100,
+        "checkpoint": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/overlong/checkpoints/global_step_100/actor",
+        "validation_correct": 156,
+        "validation_sha256": "f1fc69b0dfd6efbabdd9d87033015416b0c33a3ace0dae32ecb3bda9ceb89601",
+        "updates": 100
+      },
+      "both": {
+        "step": 100,
+        "checkpoint": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/both/checkpoints/global_step_100/actor",
+        "validation_correct": 156,
+        "validation_sha256": "7c3ec77f89a94efa398ce7f7a239947e87df94683b11488c1630f46fa0790271",
+        "updates": 100
+      }
+    },
+    "best": {
+      "fixed8": {
+        "step": 100,
+        "checkpoint": "archive/mopd_weights/math-grpo80-fixed8-replay-3000-20261123-checkpoints/global_step_100/actor",
+        "validation_correct": 156,
+        "validation_sha256": "6cb0c41fde35e858e52351db8cab8159a88b948f200635846ce599284ee64149",
+        "updates": 100
+      },
+      "four_then_eight": {
+        "step": 50,
+        "checkpoint": "storage/mopd_outputs/math-grpo80-four-then-eight-3036-20261129/checkpoints/global_step_50/actor",
+        "validation_correct": 155,
+        "validation_sha256": "105cc7afb5cb9ce588eca8abdffa16094b787dacd6aa6a0768cbc82eb7b016ef",
+        "updates": 100
+      },
+      "token": {
+        "step": 100,
+        "checkpoint": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/token/checkpoints/global_step_100/actor",
+        "validation_correct": 157,
+        "validation_sha256": "f1126ff8dab2726d90d37c47a11099c06d39bccb34556acb1003615579adf191",
+        "updates": 100
+      },
+      "overlong": {
+        "step": 100,
+        "checkpoint": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/overlong/checkpoints/global_step_100/actor",
+        "validation_correct": 156,
+        "validation_sha256": "f1fc69b0dfd6efbabdd9d87033015416b0c33a3ace0dae32ecb3bda9ceb89601",
+        "updates": 100
+      },
+      "both": {
+        "step": 100,
+        "checkpoint": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/both/checkpoints/global_step_100/actor",
+        "validation_correct": 156,
+        "validation_sha256": "7c3ec77f89a94efa398ce7f7a239947e87df94683b11488c1630f46fa0790271",
+        "updates": 100
+      }
+    }
+  },
+  "training_audit_sha256": "28d310cd7472d13fc78290af664effa1f84b100b72f52d410ab927e5f6b717b8"
+}

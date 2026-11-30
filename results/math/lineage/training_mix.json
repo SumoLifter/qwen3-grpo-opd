@@ -1,0 +1,44 @@
+{
+  "mixed90": {
+    "draws": 4768,
+    "unique": 4768,
+    "unique_breakdown": {
+      "source": {
+        "gsm8k": 1735,
+        "big_math_level_1": 628,
+        "big_math_level_2": 1730,
+        "math_level_3": 385,
+        "math_level_1_2": 290
+      }
+    },
+    "draw_breakdown": {
+      "source": {
+        "gsm8k": 1735,
+        "big_math_level_1": 628,
+        "big_math_level_2": 1730,
+        "math_level_3": 385,
+        "math_level_1_2": 290
+      }
+    }
+  },
+  "adaptive64": {
+    "entered_replay": 662,
+    "sampled": 3000
+  },
+  "mixed_sft70": {
+    "rows": 1118,
+    "unique": 906,
+    "domain": {
+      "math": 800,
+      "code": 318
+    },
+    "math_topic": {
+      "number_theory": 160,
+      "geometry": 120,
+      "functions_precalculus": 160,
+      "algebra": 160,
+      "count_probability": 120,
+      "application": 80
+    }
+  }
+}

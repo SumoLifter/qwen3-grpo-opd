@@ -1,0 +1,24 @@
+{
+  "lost": {
+    "length": {
+      "n": 38,
+      "any_correct_box": 16,
+      "last_correct_box": 16,
+      "wait": 21,
+      "boxed": 18
+    },
+    "eos": {
+      "n": 40,
+      "any_correct_box": 38,
+      "last_correct_box": 38,
+      "wait": 2,
+      "boxed": 39
+    }
+  },
+  "official_or_last_box": {
+    "step0": 131,
+    "step550": 136,
+    "gained": 29,
+    "lost": 24
+  }
+}

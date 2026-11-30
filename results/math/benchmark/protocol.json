@@ -1,0 +1,121 @@
+{
+  "benchmarks": {
+    "gsm8k": {
+      "file": "data/benchmarks/gsm8k-test.jsonl",
+      "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+      "problems": 1319,
+      "max_tokens": 2048
+    },
+    "math-500": {
+      "file": "data/benchmarks/math500-test.jsonl",
+      "sha256": "35dc41080a3680858b27fa7e0533d2d547825316fc5dafe5d316f4ccc5a06132",
+      "problems": 500,
+      "max_tokens": 2048
+    },
+    "mbpp": {
+      "file": "data/benchmarks/mbpp-all.jsonl",
+      "sha256": "ccf64ceae9c5403bf50a044cb6d505bfd2a2963ee58338ba268fd65beab92a9f",
+      "problems": 974,
+      "max_tokens": 2048
+    },
+    "humaneval": {
+      "file": "data/benchmarks/HumanEval.jsonl",
+      "sha256": "1d49078ba3e2b196b9344535bef34a43021f038fad9561d6ee7c53450609a6a2",
+      "problems": 164,
+      "max_tokens": 2048
+    },
+    "livecodebench": {
+      "file": "data/benchmarks/ready/livecodebench.jsonl",
+      "sha256": "dc2d0b029ffa5a3bb815a79c867f70420479ed9ed68a78e574ee540c1eac194a",
+      "problems": 374,
+      "max_tokens": 2048
+    },
+    "aime24": {
+      "file": "data/benchmarks/ready/aime24.jsonl",
+      "sha256": "f903af3638d1907775482c58d6100ef0aa18a06347ca3b8054f451803f07deb3",
+      "problems": 30,
+      "max_tokens": 4096
+    },
+    "aime25": {
+      "file": "data/benchmarks/ready/aime25.jsonl",
+      "sha256": "83f9b0522ad98a52270776189685273dcd50e005ada7942dc4fd000ef7c50c97",
+      "problems": 30,
+      "max_tokens": 4096
+    },
+    "amc23": {
+      "file": "data/benchmarks/ready/amc23.jsonl",
+      "sha256": "49618a740c6d57ee82aa1433995b32c089b9ecc2894c7c7dfd34e8f8972f6762",
+      "problems": 40,
+      "max_tokens": 4096
+    }
+  },
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "enable_thinking": false,
+    "dtype": "float16"
+  },
+  "scheduler": "one shared multiprocessing queue, 3 GPU workers, interleaved 8-problem microbatches; dynamic pull; TP1",
+  "max_model_len": 6144,
+  "batch_size": 8,
+  "tokenizer": "project/outputs/lowmix-ordered-init",
+  "lcb_protocol": "LCB-stdin-12-lite internal protocol, not official full LCB",
+  "mbpp_protocol": "tested signature and test_setup_code; see ../mbpp_audit.json",
+  "source_evaluator_sha256": "031e215f543e902ed50070e8fc36694ffb0d9eaefc3de0b44d9a3ef17d15ab83",
+  "input_hashes": {
+    "storage/mopd_outputs/math-adaptive-step123-eightbench-3gpu-20261114/evaluate_shared_pool_3gpu.py": "1a1408caf401d1e85b9ac50be52d8488b3167f58237c1ef4fd80b8394788840a",
+    "storage/mopd_outputs/math-adaptive-step123-eightbench-3gpu-20261114/protocol-123.json": "2155b18df380f124d674cc7c081556bcb867c6b1e812385a30d8cd95c86b03f4",
+    "project/scripts/export_fp16.py": "5e257ef7c54c22d2d8feafcb7058ce2a9f18d3474ca267c525d2a6334aded11a",
+    "storage/mopd_outputs/t4-stage2-len2048-eightbench-20261108/mbpp_protocol.py": "38a8a50f734d02f903ae0e0250face683c98312005199f20e794485ea557c3d6",
+    "project/qwen3_mopd/evaluate.py": "f383e6624a7a0be45e3cf0ae87e22a0d1838123bbb17eb73c36a9f55d9d2b419",
+    "project/qwen3_mopd/benchmarks.py": "c0fd40a6608ea3b9018b919d5d0e5c5d2679f62c1c2cb8d89cc95dd69550d8cc",
+    "project/qwen3_mopd/vllm_backend.py": "610c12fd02bee27d3b2f8048e23e346359a056bd86e15377e57e353d760f0235",
+    "project/qwen3_mopd/prompting.py": "103e3034e3074c44394e8babc7653184b26fc283a2f3ce6c08c51249cf3c8dae",
+    "project/qwen3_mopd/chat_types.py": "550fbc50032c72d25485e23503096776f27e72772cf4b4a63396cefca8b26796",
+    "project/qwen3_mopd/math_grader.py": "b26240537c8010d7744811c06c0a3ff4caaef19d1ab9628af46ae427218727c2",
+    "project/qwen3_mopd/code_grader.py": "0f4a68e4ff9709dbd7e109355e946f09c0edf11b3cffd02006340f7f1b63974b",
+    "project/qwen3_mopd/code_sandbox.py": "3f4fba37bf1bf1c927a5af587e3d7754d05e7700e4ed2320fc2e92d7727542a2",
+    "project/qwen3_mopd/grpo_reward.py": "61e849ab59eec6cd486994db8cea15ac4fb20d28593ff0e21b360d6e81a5e537",
+    "project/outputs/lowmix-ordered-init/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "project/outputs/lowmix-ordered-init/tokenizer_config.json": "8bddde84b8ec7163b1ba539d51a31683b254f7dd666c1e3c1a090f8f94379278",
+    "project/outputs/lowmix-ordered-init/generation_config.json": "503f827f3cac8f8acf4b4a5e5fe75b1495ac521586823e74b1144186e4c22526"
+  },
+  "reuse_fixed8": {
+    "step": 100,
+    "directory": "storage/mopd_outputs/math-grpo80-replay-step100-eightbench-20261124/step-100-eightbench",
+    "results": {
+      "gsm8k": {
+        "correct": 1075,
+        "sha256": "bcb598477aacf71f336b1ca185420df189a4105f107288f961d8280e33e5bff1"
+      },
+      "math-500": {
+        "correct": 302,
+        "sha256": "bfce24fbc6d6628523d6e22f00bd7469e49d436b1d7779cc9b480fde4f0f7001"
+      },
+      "mbpp": {
+        "correct": 486,
+        "sha256": "fcc87d30bb5526c2a8d804a5070c3c6dc0daa0e5550a2d4a8eab44db794e39ca"
+      },
+      "humaneval": {
+        "correct": 90,
+        "sha256": "2eed38e9f9c98397c5ffd9d11dc9238c47cdc836506e40a2f8ffd8c5ac0f69f0"
+      },
+      "livecodebench": {
+        "correct": 44,
+        "sha256": "d187ac69e573405c4cd91be85cbb5c1bd26ace990e7e45dfb9aed8b28815a9be"
+      },
+      "aime24": {
+        "correct": 3,
+        "sha256": "45159fdb8fecf44f4670618728054d6d70790a01f68162ce5a5d8ef9b33a2742"
+      },
+      "aime25": {
+        "correct": 1,
+        "sha256": "465700d3df4d09840990c58a09f4e925f1ad345e9515dee859cff1efa30c584c"
+      },
+      "amc23": {
+        "correct": 13,
+        "sha256": "446edd7395c8e5bd2d18f8053a4cdd932bb156877a3c7d593d34475475d9247f"
+      }
+    }
+  }
+}

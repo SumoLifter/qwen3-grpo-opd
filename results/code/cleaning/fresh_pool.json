@@ -1,0 +1,16 @@
+{
+  "planned_base": 17340,
+  "included": 16275,
+  "counts": {
+    "train/stdin/APPS": 35,
+    "train/function/APPS": 223,
+    "train/stdin/CodeContests": 44,
+    "train/stdin/verifiable_code": 52,
+    "train/stdin/TACO": 1463,
+    "train/function/TACO": 1,
+    "train/function/KodCode": 14193,
+    "validation/function/APPS": 114,
+    "validation/function/KodCode": 150
+  },
+  "train_validation_ids_disjoint": true
+}

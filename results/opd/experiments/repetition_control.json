@@ -1,0 +1,32 @@
+{
+  "source": {
+    "strict": 66,
+    "natural512": 50,
+    "natural1024": 63,
+    "natural2048": 66,
+    "cap": 17,
+    "n": 150,
+    "mean_length": 762.2733333333333,
+    "median_length": 513.0
+  },
+  "resume": {
+    "strict": 67,
+    "natural512": 50,
+    "natural1024": 63,
+    "natural2048": 67,
+    "cap": 15,
+    "n": 150,
+    "mean_length": 756.4133333333333,
+    "median_length": 513.0
+  },
+  "repeated": {
+    "strict": 67,
+    "natural512": 51,
+    "natural1024": 63,
+    "natural2048": 67,
+    "cap": 7,
+    "n": 150,
+    "mean_length": 710.3266666666667,
+    "median_length": 505.0
+  }
+}

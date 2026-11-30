@@ -1,0 +1,8 @@
+{
+  "training_step": 217,
+  "samples": 8,
+  "original_correct": 0,
+  "filtered_exact_correct": 0.0,
+  "repaired_semantic_correct": 2.0,
+  "legal_tests": 59
+}

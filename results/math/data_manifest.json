@@ -1,0 +1,20 @@
+{
+  "bank": "storage/mopd_outputs/math-grpo80-fixed8-replay-20261123/expanded_3000/train_bank.jsonl",
+  "bank_sha256": "cd06e6471e74b7aea1abde0d3c0a2fe88ab02c6c9a0ed2575590f2e6a6cb9852",
+  "train": "storage/mopd_outputs/math-grpo80-fixed8-replay-20261123/expanded_3000/train_replay.parquet",
+  "train_sha256": "e1917862fc09d58923699fc088ad4532d8dd13883f2a665e85491a8e50931608",
+  "validation": "storage/mopd_data/math_grpo_20261110_v1/domain_grpo_expanded_20261117_v1/final_curriculum_v4/validation_300.parquet",
+  "validation_sha256": "d9151501be6802e072fbd513bdf61ed1ad2a406256db76a0b56c6aa90bbf03a0",
+  "validation_rows": 300,
+  "train_rows": 3036,
+  "lane_counts": {
+    "main": 2212,
+    "rotation": 290,
+    "functions_precalculus": 284,
+    "application": 250
+  },
+  "max_prompt_tokens": {
+    "train": 406,
+    "validation": 355
+  }
+}

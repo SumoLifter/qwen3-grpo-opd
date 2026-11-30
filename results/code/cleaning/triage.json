@@ -1,0 +1,13 @@
+{
+  "rows": 12682,
+  "effective_reference": {
+    "execution_audited": 12573,
+    "reference_not_passed": 109
+  },
+  "triage_partition": {
+    "candidate_pending_final_admission": 10401,
+    "held": 2281
+  },
+  "verified_same_task_direct_pairs": 1852,
+  "unresolved_pairs_held": 386
+}

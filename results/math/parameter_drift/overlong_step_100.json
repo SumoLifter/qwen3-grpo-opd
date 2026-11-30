@@ -1,0 +1,16 @@
+{
+  "checkpoint": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/overlong/checkpoints/global_step_100",
+  "tensor_count": 310,
+  "parameter_elements": 1720574976,
+  "tied_head_counted_once": true,
+  "all_finite": true,
+  "source_stats_unchanged": true,
+  "base_checkpoint": "storage/mopd_outputs/domain-grpo-expanded-20261118/continuation/independent_eval80/model",
+  "references": {
+    "expanded_GRPO80": {
+      "relative_l2": 0.00015410289123666735,
+      "delta_l2": 0.395244225035169,
+      "base_l2": 2564.807330111431
+    }
+  }
+}

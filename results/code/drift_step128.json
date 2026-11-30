@@ -1,0 +1,11 @@
+{
+  "base": "storage/mopd_outputs/sft-teacher-lowmix",
+  "dtype": "float32",
+  "tensor_count": 310,
+  "elements": 1720574976,
+  "tied_embeddings_counted_once": true,
+  "all_finite": true,
+  "relative_l2": {
+    "step128": 0.00018380752531298676
+  }
+}

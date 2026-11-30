@@ -1,0 +1,86 @@
+{
+  "model": "storage/mopd_outputs/t4-stage2-len2048-baselines-20261108/models/lowmix",
+  "checkpoint_source": "storage/mopd_outputs/sft-teacher-lowmix",
+  "gpus": 4,
+  "matched_prompt_rows_per_model": 3431,
+  "protocol_sha256": "e9556c0f096f759fa23ce655c60a9683db48bcd6d0cf0cebcd232f5e0ccc571e",
+  "manifest_sha256": "b955290a5256a5142552bb317d44cb7a2bf313e0ecdecf32bacd093859a24f5d",
+  "summary_sha256": "3af53b9499299ebbbb33234c408ab03fe1bdd1f0dcb84313c442374eba7b5176",
+  "benchmarks": {
+    "gsm8k": {
+      "correct": 842,
+      "total": 1319,
+      "truncated": 9,
+      "raw_sha256": "061b0484200d7b3fbc7f89b8eea4e85f54bcf70e1b807fbfea3e3cf644622b39"
+    },
+    "math-500": {
+      "correct": 297,
+      "total": 500,
+      "truncated": 22,
+      "raw_sha256": "7f30baea92a32e3a9da7854ee40ba8a1492c72b9f3aed1297da81eea239f0856"
+    },
+    "amc23": {
+      "correct": 9,
+      "total": 40,
+      "truncated": 4,
+      "raw_sha256": "bcac6e02885c50fd65565b2ae9ca6424af7c41c4daceecf6f15baa63bb55d42c"
+    },
+    "aime24": {
+      "correct": 1,
+      "total": 30,
+      "truncated": 4,
+      "raw_sha256": "3d2c5258d0644564ed4fb7e7d3285c1fcf47411811c17ecbf60ab278bdb4cceb"
+    },
+    "aime25": {
+      "correct": 1,
+      "total": 30,
+      "truncated": 2,
+      "raw_sha256": "55e464a890602167bc449db11b6ac353d38eb4b990838d3d21fa5375fd404e74"
+    },
+    "mbpp": {
+      "correct": 478,
+      "total": 974,
+      "truncated": 9,
+      "raw_sha256": "89725143553cfe1cc03649cf7804fc36dfd4a4e5b4deab20a54f8ae78dee1b1f"
+    },
+    "humaneval": {
+      "correct": 78,
+      "total": 164,
+      "truncated": 41,
+      "raw_sha256": "4e034340614cc3722965c86f1c1f887e35c4675e98298bb82fd289d2a21509f7"
+    },
+    "livecodebench": {
+      "correct": 35,
+      "total": 374,
+      "truncated": 67,
+      "raw_sha256": "b4cbd209dfd45ff7c845858cd1afdc5f05848ed921ebe8d16ee4f4fc399fc65a"
+    }
+  },
+  "aggregates": {
+    "math": {
+      "correct": 1150,
+      "total": 1919,
+      "truncated": 41
+    },
+    "non_gsm_math": {
+      "correct": 308,
+      "total": 600,
+      "truncated": 32
+    },
+    "contest": {
+      "correct": 11,
+      "total": 100,
+      "truncated": 10
+    },
+    "code": {
+      "correct": 591,
+      "total": 1512,
+      "truncated": 117
+    },
+    "all": {
+      "correct": 1741,
+      "total": 3431,
+      "truncated": 158
+    }
+  }
+}

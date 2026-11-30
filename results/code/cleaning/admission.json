@@ -1,0 +1,32 @@
+{
+  "candidate_rows": 10401,
+  "train_rows": 7753,
+  "validation_rows": 400,
+  "disposition_counts": {
+    "admitted_binary": 7753,
+    "held_at_screen": 1552,
+    "held_at_replay": 269,
+    "duplicate_of_admitted": 827
+  },
+  "replay_reason_counts": {
+    "constant_matches_all_cases": 172,
+    "reference_error": 20,
+    "reference_failed": 15,
+    "reference_timeout": 4,
+    "negative_accepted": 58
+  },
+  "admitted_by_kind": {
+    "function": 1085,
+    "stdin": 3660,
+    "assertions": 3008
+  },
+  "admitted_by_source": {
+    "TACO": 1417,
+    "verifiable_code": 3107,
+    "codecontests_plus": 20,
+    "rstar_seed": 201,
+    "OpenCodeInstruct": 3008
+  },
+  "train_validation_id_overlap": 0,
+  "validation_sha256": "ddd73902872cb9d3d37bbb0fc5d6bf9ca5596f2a9112eba72bcbe7d7702dccca"
+}

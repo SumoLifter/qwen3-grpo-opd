@@ -1,0 +1,34 @@
+{
+  "total_rollouts": 61952,
+  "total_groups": 7744,
+  "total_steps": 242,
+  "original_recorded_correct": 21334.0,
+  "original_group_buckets": {
+    "mixed": 1806,
+    "all_wrong": 4179,
+    "all_correct": 1759
+  },
+  "interface_rollouts": {
+    "assertions": 24040,
+    "function": 8664,
+    "stdin": 29248
+  },
+  "trajectory_counts": {
+    "completed": 61952,
+    "no_reliable_corrected_reward": 16,
+    "confirmed_false_negative_on_reviewed_legal_suite": 10,
+    "execution_sensitive_correction_unresolved": 3
+  },
+  "reviewed_bucket_transitions": {
+    "mixed->mixed": 1,
+    "mixed->all_correct": 1,
+    "all_wrong->mixed": 1
+  },
+  "confirmed_misjudge_task_advantage_changed_rows": 24,
+  "confirmed_misjudge_task_advantage_sign_changed_rows": 19,
+  "confirmed_misjudge_affected_optimizer_steps": [
+    24,
+    197,
+    217
+  ]
+}

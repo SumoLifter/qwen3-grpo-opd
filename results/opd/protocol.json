@@ -1,0 +1,13 @@
+{
+  "purpose": "One update from canonical Math SFT75, shared historical step-1 24-by-8 frozen continuation bank, sole manipulated variable is the loss.",
+  "norm": "Mean over response tokens, uniform mean over 192 sequences including real emitted EOS, no length/cutoff weighting for either arm. FP32 parameters, FP16 autocast, common static gradient scale, gradient norm clip 1, fresh FP32 AdamW LR 1e-6.",
+  "branches": {
+    "grpo": "Original per-group standardized binary rewards and clipped PG evaluated at old=current, r=1. Reference regularizer has zero gradient at the common initial point.",
+    "opd": "Original Qwen3-14B top-20 teacher probability renormalized over those 20; full-vocab student log-softmax, shared sequence aggregation."
+  },
+  "readouts": {
+    "validation": "300 fixed validation records, same scorer and common greedy 2048. Primary natural correct at 1024, strict, natural512, length and caps. Report per-question paired differences and intervals.",
+    "forks": "Prior blind math edits on 24 training questions at fixed shared states. Six pre-labeled decisive first tokens are primary, 24 full marked spans descriptive. Direction means log p corrected token minus log p erroneous token, FP32, 0.0001 nats dead zone."
+  },
+  "stopping": "Exactly one update per arm. A drop of at least 9/300 in either strict or natural@1024 triggers the established degradation rule. Additional directional diagnostics apply; no second step is scheduled."
+}

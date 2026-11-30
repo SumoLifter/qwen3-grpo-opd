@@ -1,0 +1,86 @@
+{
+  "8b_pipeline": {
+    "pct_less_step_time": 19.241000228527483,
+    "exact_responses_per_step": [
+      24,
+      18
+    ],
+    "token_throughput_speedup": 1.1866387120765944,
+    "baseline": {
+      "weight_sync": 1.4091705344617367,
+      "generation": 40.18021657131612,
+      "teacher_scoring": 31.16892429254949,
+      "teacher_engine": 22.256164791062474,
+      "forward_backward": 21.093321004882455,
+      "optimizer": 5.5541306007653475,
+      "update_total": 28.349624579772353,
+      "step_total": 101.50754962675273
+    },
+    "candidate": {
+      "weight_sync": 1.4141089878976345,
+      "generation": 40.13471990823746,
+      "teacher_scoring": 13.303483268246055,
+      "teacher_engine": 22.265293100848794,
+      "forward_backward": 19.754087099805474,
+      "optimizer": 5.547729924321175,
+      "update_total": 27.050337333232164,
+      "step_total": 81.97648177109659
+    }
+  },
+  "14b_pipeline": {
+    "pct_less_step_time": 14.112326022699284,
+    "exact_responses_per_step": [
+      24,
+      19
+    ],
+    "token_throughput_speedup": 1.1829986040897496,
+    "baseline": {
+      "weight_sync": 1.4055667389184237,
+      "generation": 39.69533101655543,
+      "teacher_scoring": 25.64234130643308,
+      "teacher_engine": 21.585708806291223,
+      "forward_backward": 20.891003968194127,
+      "optimizer": 5.603816483169794,
+      "update_total": 28.27354099228978,
+      "step_total": 95.40355377271771
+    },
+    "candidate": {
+      "weight_sync": 1.3918271604925394,
+      "generation": 40.25701593607664,
+      "teacher_scoring": 13.224316380918026,
+      "teacher_engine": 23.606531754136086,
+      "forward_backward": 19.733915904536843,
+      "optimizer": 5.530371583998203,
+      "update_total": 27.001111054793,
+      "step_total": 81.93989322707057
+    }
+  },
+  "14b_loss_only": {
+    "pct_less_step_time": -0.5487190826880761,
+    "exact_responses_per_step": [
+      24,
+      21
+    ],
+    "token_throughput_speedup": 1.0030370288848556,
+    "baseline": {
+      "weight_sync": 1.4055667389184237,
+      "generation": 39.69533101655543,
+      "teacher_scoring": 25.64234130643308,
+      "teacher_engine": 21.585708806291223,
+      "forward_backward": 20.891003968194127,
+      "optimizer": 5.603816483169794,
+      "update_total": 28.27354099228978,
+      "step_total": 95.40355377271771
+    },
+    "candidate": {
+      "weight_sync": 1.4135593492537737,
+      "generation": 40.103709410876036,
+      "teacher_scoring": 26.175671627745032,
+      "teacher_engine": 21.90267893485725,
+      "forward_backward": 20.56302816234529,
+      "optimizer": 5.5599339455366135,
+      "update_total": 27.845284454524517,
+      "step_total": 95.9270512778312
+    }
+  }
+}

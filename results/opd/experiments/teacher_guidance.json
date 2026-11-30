@@ -1,0 +1,99 @@
+{
+  "counts": {
+    "clean/bare": {
+      "n": 21,
+      "categories": {
+        "V": 20,
+        "H": 1
+      },
+      "sound": 20,
+      "strict": 21,
+      "format_only": [],
+      "false_positive": [
+        20
+      ]
+    },
+    "clean/check": {
+      "n": 21,
+      "categories": {
+        "V": 18,
+        "X": 2,
+        "H": 1
+      },
+      "sound": 18,
+      "strict": 19,
+      "format_only": [],
+      "false_positive": [
+        20
+      ]
+    },
+    "clean/key": {
+      "n": 21,
+      "categories": {
+        "V": 18,
+        "X": 2,
+        "H": 1
+      },
+      "sound": 18,
+      "strict": 18,
+      "format_only": [
+        5
+      ],
+      "false_positive": [
+        20
+      ]
+    },
+    "error/bare": {
+      "n": 21,
+      "categories": {
+        "R": 7,
+        "X": 7,
+        "B": 4,
+        "L": 1,
+        "H": 1,
+        "I": 1
+      },
+      "sound": 11,
+      "strict": 12,
+      "format_only": [],
+      "false_positive": [
+        20
+      ]
+    },
+    "error/check": {
+      "n": 21,
+      "categories": {
+        "X": 11,
+        "R": 6,
+        "B": 3,
+        "I": 1
+      },
+      "sound": 9,
+      "strict": 8,
+      "format_only": [
+        5
+      ],
+      "false_positive": []
+    },
+    "error/key": {
+      "n": 21,
+      "categories": {
+        "R": 8,
+        "X": 6,
+        "B": 4,
+        "H": 2,
+        "I": 1
+      },
+      "sound": 12,
+      "strict": 12,
+      "format_only": [
+        4,
+        5
+      ],
+      "false_positive": [
+        8,
+        20
+      ]
+    }
+  }
+}

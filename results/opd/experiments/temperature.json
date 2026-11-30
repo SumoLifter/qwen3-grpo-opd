@@ -1,0 +1,122 @@
+{
+  "main": {
+    "0": {
+      "low_temp": {
+        "n": 300,
+        "strict": 144,
+        "natural512": 111,
+        "natural1024": 143,
+        "caps": 21,
+        "mean_tokens": 695.8133333333334
+      },
+      "archived_temp1": {
+        "n": 300,
+        "strict": 144,
+        "natural512": 111,
+        "natural1024": 143,
+        "caps": 21,
+        "mean_tokens": 695.8133333333334
+      }
+    },
+    "10": {
+      "low_temp": {
+        "n": 300,
+        "strict": 142,
+        "natural512": 103,
+        "natural1024": 139,
+        "caps": 28,
+        "mean_tokens": 726.05
+      },
+      "archived_temp1": {
+        "n": 300,
+        "strict": 145,
+        "natural512": 107,
+        "natural1024": 142,
+        "caps": 37,
+        "mean_tokens": 769.9
+      }
+    },
+    "20": {
+      "low_temp": {
+        "n": 300,
+        "strict": 142,
+        "natural512": 99,
+        "natural1024": 137,
+        "caps": 33,
+        "mean_tokens": 744.6466666666666
+      },
+      "archived_temp1": {
+        "n": 300,
+        "strict": 141,
+        "natural512": 103,
+        "natural1024": 136,
+        "caps": 33,
+        "mean_tokens": 734.8733333333333
+      }
+    },
+    "30": {
+      "low_temp": {
+        "n": 300,
+        "strict": 130,
+        "natural512": 103,
+        "natural1024": 127,
+        "caps": 81,
+        "mean_tokens": 938.34
+      },
+      "archived_temp1": {
+        "n": 300,
+        "strict": 130,
+        "natural512": 99,
+        "natural1024": 129,
+        "caps": 65,
+        "mean_tokens": 870.23
+      }
+    }
+  },
+  "training_first_30_steps": {
+    "low_temp": {
+      "n": 720,
+      "correct": 342,
+      "natural1024": 304,
+      "capped": 57,
+      "mean_response_tokens": 806.7166666666667,
+      "mean_per_step_correct_weight": 0.4563154316284332,
+      "mean_distillation_ce": 0.6502382933995463,
+      "mean_gradient_norm": 6.9344289064407345,
+      "mean_student_sampled_entropy": 0.2784328823288282,
+      "total_teacher_scored_tokens": 580836,
+      "update_wall_seconds": 1317.967562649399
+    },
+    "archived_temp1": {
+      "n": 720,
+      "correct": 191,
+      "natural1024": 173,
+      "capped": 79,
+      "mean_response_tokens": 867.9541666666667,
+      "mean_per_step_correct_weight": 0.23334011195040644,
+      "mean_distillation_ce": 0.9639448876399205,
+      "mean_gradient_norm": 6.477267583211263,
+      "mean_student_sampled_entropy": 0.6959072331587474,
+      "total_teacher_scored_tokens": 624927,
+      "update_wall_seconds": 1344.8071759771556
+    }
+  },
+  "fresh": {
+    "start": {
+      "n": 101,
+      "strict": 55,
+      "natural512": 37,
+      "natural1024": 55,
+      "caps": 7,
+      "mean_tokens": 689.960396039604
+    },
+    "step30": {
+      "n": 101,
+      "strict": 56,
+      "natural512": 44,
+      "natural1024": 53,
+      "caps": 19,
+      "mean_tokens": 782.3663366336634
+    }
+  }
+}

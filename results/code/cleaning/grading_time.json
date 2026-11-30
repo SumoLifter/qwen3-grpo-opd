@@ -1,0 +1,13 @@
+{
+  "samples": 256,
+  "positive": 100.0,
+  "source_steps": [
+    150
+  ],
+  "historical_serial_reward_seconds": 533.068,
+  "seconds": {
+    "16": 52.71234743390232
+  },
+  "stdin_cases_checked": 1053,
+  "identical_scores_flags_and_reward_placement": true
+}

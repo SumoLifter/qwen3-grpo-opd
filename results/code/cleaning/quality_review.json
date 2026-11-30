@@ -1,0 +1,17 @@
+{
+  "union_stdin": 5250,
+  "current_stdin": 4748,
+  "historical_used_stdin": 3656,
+  "current_statuses": {
+    "screened_pending_contract": 3230,
+    "hold_for_review": 1484,
+    "quarantine_original": 21,
+    "admitted_repaired_revision": 13
+  },
+  "union_statuses": {
+    "screened_pending_contract": 3500,
+    "hold_for_review": 1715,
+    "quarantine_original": 22,
+    "admitted_repaired_revision": 13
+  }
+}

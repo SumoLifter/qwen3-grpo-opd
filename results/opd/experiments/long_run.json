@@ -1,0 +1,19 @@
+{
+  "all": {
+    "n": 300,
+    "step0": {
+      "correct": 129,
+      "truncated": 30,
+      "mean_tokens": 617.5633333333334
+    },
+    "step550": {
+      "correct": 63,
+      "truncated": 174,
+      "mean_tokens": 1363.3533333333332
+    },
+    "gained": 12,
+    "lost": 78
+  },
+  "max_tokens": 2048,
+  "temperature": 0
+}

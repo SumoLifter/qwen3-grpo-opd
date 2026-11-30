@@ -1,0 +1,56 @@
+{
+  "table": [
+    {
+      "name": "Step242",
+      "old": 290,
+      "new": 35,
+      "benchmarks": {
+        "humaneval": 95,
+        "mbpp": 509,
+        "livecodebench": 91
+      }
+    },
+    {
+      "name": "S48",
+      "step": 3,
+      "guardrail_passed": false,
+      "old": 281,
+      "new": 33,
+      "benchmarks": {
+        "humaneval": 107,
+        "mbpp": 486,
+        "livecodebench": 69
+      },
+      "relative_l2": 0.00010079430951058037
+    },
+    {
+      "name": "S128",
+      "step": 8,
+      "guardrail_passed": false,
+      "old": 264,
+      "new": 27,
+      "benchmarks": {
+        "humaneval": 105,
+        "mbpp": 471,
+        "livecodebench": 56
+      },
+      "relative_l2": 0.00018673275540415383
+    },
+    {
+      "name": "S256",
+      "step": 16,
+      "guardrail_passed": false,
+      "old": 257,
+      "new": 19,
+      "benchmarks": {
+        "humaneval": 90,
+        "mbpp": 471,
+        "livecodebench": 39
+      },
+      "relative_l2": 0.0002866534280033136
+    }
+  ],
+  "validation_questions": 521,
+  "benchmark_questions_per_version": 3431,
+  "nested_training_verified": true
+}

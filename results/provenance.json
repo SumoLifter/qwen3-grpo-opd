@@ -1,0 +1,782 @@
+{
+  "configs/both.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/both/launch.json",
+    "source_sha256": "ee8279a73266cf667c9847bc777fb536e838f8e9665032971baa4d8eab8710c8",
+    "release_sha256": "85fb5f7f33befb31664cb3da400c44cf176bd03130d4d3d6eee21448f9ea1be3"
+  },
+  "configs/fixed8.json": {
+    "source": "storage/mopd_outputs/math-grpo80-fixed8-replay-20261123/expanded_3000/launch.json",
+    "source_sha256": "5b7fca7351d334e108af6195b7e6d6a1d1ab3724ef3b334f2bb1626ac45ddcb9",
+    "release_sha256": "7b5cd9dc2277bed74fead335aa498c1ef8789b61fe9e23e16cf1f98c8cb16846"
+  },
+  "configs/four_then_eight.json": {
+    "source": "storage/mopd_outputs/math-grpo80-four-then-eight-3036-20261129/launch.json",
+    "source_sha256": "a2de5618080b9a78a170a4f0427dc19edee0b98d1a8ea9bbd9a62d00e6623409",
+    "release_sha256": "fee9ba4a83723ac7431867fc71967197beae5ba380c164d890c1259657221128"
+  },
+  "configs/overlong.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/overlong/launch.json",
+    "source_sha256": "f3ee7ab6bba50f987fcfa34200b06f6805f537b8ad8818c5df361b99a103d96a",
+    "release_sha256": "7a1a82df94d35f0dc76728acf4fbd2c3a46231480c5adda3378e34689ede687e"
+  },
+  "configs/token.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/token/launch.json",
+    "source_sha256": "0c6c0259091fd864233c91217265516185da44fb81cd97343bedd182f5e9cd10",
+    "release_sha256": "b7ba1f87eb8889d9011d6f7b90239a091cac09761a48209ab6f322893cd24922"
+  },
+  "controls/code/binary_reward.py": {
+    "source": "storage/mopd_outputs/code-grpo-binary-mixed-r2-20261109/binary_reward.py",
+    "source_sha256": "1b09923bacbdfbb6db59bf8dc6bffa16ae1b6bc9270472900bc2afda1c954fd7",
+    "release_sha256": "63dcadc17c4121f812ba9fbeb4df0c1a9d9cb525f2f74859e53d88f2c22c19d1"
+  },
+  "controls/opd/freeze_and_score.py": {
+    "source": "project/analysis/opd_grpo_loss_ab_20261126/freeze_and_score.py",
+    "source_sha256": "2ce0bb09e8e182540c4c4b2992e8b0888249ad038c194080172d5fabd5f29608",
+    "release_sha256": "fa37955c8cef91b0481d5c5c88c6040080b2a8a35b778bb7722c288a2cd5b25d"
+  },
+  "controls/opd/teacher_server.py": {
+    "source": "project/opd_training_search_20261126/runner/teacher_server.py",
+    "source_sha256": "2c012fef3c07410630e3b597b776ac9d88df46193c9a7a4f25313811bb795199",
+    "release_sha256": "0f70440f114bade6da46d0945748590cd2edcaa49c7083f076f0c17d70dcbef8"
+  },
+  "controls/opd/update.py": {
+    "source": "project/analysis/opd_grpo_loss_ab_20261126/update.py",
+    "source_sha256": "3bb0a9e3129f537e4d374872a80f68341fc9aa37b2ca01d63fe3ad01b525b8a1",
+    "release_sha256": "3bb0a9e3129f537e4d374872a80f68341fc9aa37b2ca01d63fe3ad01b525b8a1"
+  },
+  "evaluation/evaluate_shared_pool_3gpu.py": {
+    "source": "storage/mopd_outputs/math-adaptive-step123-eightbench-3gpu-20261114/evaluate_shared_pool_3gpu.py",
+    "source_sha256": "1a1408caf401d1e85b9ac50be52d8488b3167f58237c1ef4fd80b8394788840a",
+    "release_sha256": "d96752741d3f872414f293db8b739cbb720fef87d7995f6af6eea070e7dec5be"
+  },
+  "evaluation/mbpp_protocol.py": {
+    "source": "storage/mopd_outputs/t4-stage2-len2048-eightbench-20261108/mbpp_protocol.py",
+    "source_sha256": "38a8a50f734d02f903ae0e0250face683c98312005199f20e794485ea557c3d6",
+    "release_sha256": "38a8a50f734d02f903ae0e0250face683c98312005199f20e794485ea557c3d6"
+  },
+  "qwen3_mopd/__init__.py": {
+    "source": "project/qwen3_mopd/__init__.py",
+    "source_sha256": "3446150bd45ff2889954595ec0bb8aad90543655f9681bcdd8bfcab187a69ad8",
+    "release_sha256": "3446150bd45ff2889954595ec0bb8aad90543655f9681bcdd8bfcab187a69ad8"
+  },
+  "qwen3_mopd/ablation_grpo/__init__.py": {
+    "source": "project/qwen3_mopd/ablation_grpo/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "qwen3_mopd/ablation_grpo/actor.py": {
+    "source": "project/qwen3_mopd/ablation_grpo/actor.py",
+    "source_sha256": "ad060c8c630b5f715be546449239026e77314cfbcfd3abffa49215a80b6b7ca5",
+    "release_sha256": "32696f4a23f08ead176206ce5d0c0d1dcc4e1307c698b9f196373eab15e3d819"
+  },
+  "qwen3_mopd/ablation_grpo/budget.py": {
+    "source": "project/qwen3_mopd/ablation_grpo/budget.py",
+    "source_sha256": "11e3b4874ef5d696f4b2cced7c839c25cd8333e095985fdc8584a6750f8c39ab",
+    "release_sha256": "11e3b4874ef5d696f4b2cced7c839c25cd8333e095985fdc8584a6750f8c39ab"
+  },
+  "qwen3_mopd/ablation_grpo/rollout.py": {
+    "source": "project/qwen3_mopd/ablation_grpo/rollout.py",
+    "source_sha256": "1342307848a0742fcfd5c3396689aaf24f00af9cff3b1721fbb19bf9c9561a79",
+    "release_sha256": "3f8c721fdca48ccbc0a1419741e20c8d629a3bdcd50673edd529a3972ef7c107"
+  },
+  "qwen3_mopd/ablation_grpo/sampling.py": {
+    "source": "project/qwen3_mopd/ablation_grpo/sampling.py",
+    "source_sha256": "fd8b9d9fd9401a5e055c40fa196d3af72356b114dda59c3a426234a0097b69fb",
+    "release_sha256": "fd8b9d9fd9401a5e055c40fa196d3af72356b114dda59c3a426234a0097b69fb"
+  },
+  "qwen3_mopd/ablation_grpo/workers.py": {
+    "source": "project/qwen3_mopd/ablation_grpo/workers.py",
+    "source_sha256": "95136a7c32baec4932250c00ba7611b7f4d6fcd6d28288aff44d249da3580f1b",
+    "release_sha256": "c6724355fc4d775f83167afd5faeeb4a249d0457f2101a129c3ad648ae116abe"
+  },
+  "qwen3_mopd/benchmark_prep.py": {
+    "source": "project/qwen3_mopd/benchmark_prep.py",
+    "source_sha256": "f55ba4852218eb593ac3148ef16fd298f7990c507bd8057595babf705c508e86",
+    "release_sha256": "f55ba4852218eb593ac3148ef16fd298f7990c507bd8057595babf705c508e86"
+  },
+  "qwen3_mopd/benchmarks.py": {
+    "source": "project/qwen3_mopd/benchmarks.py",
+    "source_sha256": "c0fd40a6608ea3b9018b919d5d0e5c5d2679f62c1c2cb8d89cc95dd69550d8cc",
+    "release_sha256": "c0fd40a6608ea3b9018b919d5d0e5c5d2679f62c1c2cb8d89cc95dd69550d8cc"
+  },
+  "qwen3_mopd/chat_types.py": {
+    "source": "project/qwen3_mopd/chat_types.py",
+    "source_sha256": "550fbc50032c72d25485e23503096776f27e72772cf4b4a63396cefca8b26796",
+    "release_sha256": "550fbc50032c72d25485e23503096776f27e72772cf4b4a63396cefca8b26796"
+  },
+  "qwen3_mopd/code_grader.py": {
+    "source": "project/qwen3_mopd/code_grader.py",
+    "source_sha256": "0f4a68e4ff9709dbd7e109355e946f09c0edf11b3cffd02006340f7f1b63974b",
+    "release_sha256": "0f4a68e4ff9709dbd7e109355e946f09c0edf11b3cffd02006340f7f1b63974b"
+  },
+  "qwen3_mopd/code_sandbox.py": {
+    "source": "project/qwen3_mopd/code_sandbox.py",
+    "source_sha256": "3f4fba37bf1bf1c927a5af587e3d7754d05e7700e4ed2320fc2e92d7727542a2",
+    "release_sha256": "3f4fba37bf1bf1c927a5af587e3d7754d05e7700e4ed2320fc2e92d7727542a2"
+  },
+  "qwen3_mopd/data_prep.py": {
+    "source": "project/qwen3_mopd/data_prep.py",
+    "source_sha256": "6f2c7372c27ad243f71c3dd4b66c3c5e00c015378b9a7a87432f7858b2577452",
+    "release_sha256": "6f2c7372c27ad243f71c3dd4b66c3c5e00c015378b9a7a87432f7858b2577452"
+  },
+  "qwen3_mopd/evaluate.py": {
+    "source": "project/qwen3_mopd/evaluate.py",
+    "source_sha256": "f383e6624a7a0be45e3cf0ae87e22a0d1838123bbb17eb73c36a9f55d9d2b419",
+    "release_sha256": "f383e6624a7a0be45e3cf0ae87e22a0d1838123bbb17eb73c36a9f55d9d2b419"
+  },
+  "qwen3_mopd/grpo_data.py": {
+    "source": "project/qwen3_mopd/grpo_data.py",
+    "source_sha256": "9787fc3b3675be04547a7409e02e8ea807a7fbd88efaf3b6170516017da12e59",
+    "release_sha256": "9787fc3b3675be04547a7409e02e8ea807a7fbd88efaf3b6170516017da12e59"
+  },
+  "qwen3_mopd/grpo_reward.py": {
+    "source": "project/qwen3_mopd/grpo_reward.py",
+    "source_sha256": "61e849ab59eec6cd486994db8cea15ac4fb20d28593ff0e21b360d6e81a5e537",
+    "release_sha256": "61e849ab59eec6cd486994db8cea15ac4fb20d28593ff0e21b360d6e81a5e537"
+  },
+  "qwen3_mopd/math_curriculum_reward.py": {
+    "source": "project/qwen3_mopd/math_curriculum_reward.py",
+    "source_sha256": "5fd378944bb8992118a5355ffdae049c50443404c81620f9305e3b2eae33fb85",
+    "release_sha256": "5fd378944bb8992118a5355ffdae049c50443404c81620f9305e3b2eae33fb85"
+  },
+  "qwen3_mopd/math_curriculum_reward_v2.py": {
+    "source": "project/qwen3_mopd/math_curriculum_reward_v2.py",
+    "source_sha256": "e6720168bfcb6327bd29fcbce946bd46824a71d50d4c110f1a4e35c653096ba6",
+    "release_sha256": "e6720168bfcb6327bd29fcbce946bd46824a71d50d4c110f1a4e35c653096ba6"
+  },
+  "qwen3_mopd/math_grader.py": {
+    "source": "project/qwen3_mopd/math_grader.py",
+    "source_sha256": "b26240537c8010d7744811c06c0a3ff4caaef19d1ab9628af46ae427218727c2",
+    "release_sha256": "b26240537c8010d7744811c06c0a3ff4caaef19d1ab9628af46ae427218727c2"
+  },
+  "qwen3_mopd/math_grpo80_dapo_ablation_20261129/__init__.py": {
+    "source": "project/qwen3_mopd/math_grpo80_dapo_ablation_20261129/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "qwen3_mopd/math_grpo80_dapo_ablation_20261129/checkpoint_retention.py": {
+    "source": "project/qwen3_mopd/math_grpo80_dapo_ablation_20261129/checkpoint_retention.py",
+    "source_sha256": "69b0651775fde48ab577cc905c1018ed2a73f73e20cb8f4fe3a9efb9d33da467",
+    "release_sha256": "69b0651775fde48ab577cc905c1018ed2a73f73e20cb8f4fe3a9efb9d33da467"
+  },
+  "qwen3_mopd/math_grpo80_dapo_ablation_20261129/main.py": {
+    "source": "project/qwen3_mopd/math_grpo80_dapo_ablation_20261129/main.py",
+    "source_sha256": "0f91baea26ec5417f9b11035068a21902c103f5f18ce2454eb4bd82c315c6918",
+    "release_sha256": "337ef719e8cd755489f810272db688c88137f256bb0109c9ccc2fbbc5c3268fa"
+  },
+  "qwen3_mopd/math_grpo80_dapo_ablation_20261129/objectives.py": {
+    "source": "project/qwen3_mopd/math_grpo80_dapo_ablation_20261129/objectives.py",
+    "source_sha256": "fe4162000d9d4b04f7c1e4dc4cff95ffa04be0541c0de01a7db270e644606b9a",
+    "release_sha256": "fe4162000d9d4b04f7c1e4dc4cff95ffa04be0541c0de01a7db270e644606b9a"
+  },
+  "qwen3_mopd/math_grpo80_dapo_ablation_20261129/post_update_probe.py": {
+    "source": "project/qwen3_mopd/math_grpo80_dapo_ablation_20261129/post_update_probe.py",
+    "source_sha256": "d564b4ddcad02f59bfc0e9e4450a6f0c781e32777e1624e04838b197bcccc07b",
+    "release_sha256": "d564b4ddcad02f59bfc0e9e4450a6f0c781e32777e1624e04838b197bcccc07b"
+  },
+  "qwen3_mopd/math_grpo80_dapo_ablation_20261129/recovery.py": {
+    "source": "project/qwen3_mopd/math_grpo80_dapo_ablation_20261129/recovery.py",
+    "source_sha256": "c892c8611581b842e9d3045f5268f0486e5c004c5e809088d0212773b675f91e",
+    "release_sha256": "c892c8611581b842e9d3045f5268f0486e5c004c5e809088d0212773b675f91e"
+  },
+  "qwen3_mopd/math_grpo80_dapo_ablation_20261129/resume_optimizer.py": {
+    "source": "project/qwen3_mopd/math_grpo80_dapo_ablation_20261129/resume_optimizer.py",
+    "source_sha256": "c25b0854dac8cc301bbc4ace44caefd278d002c8b938affd31113da2438c8688",
+    "release_sha256": "c25b0854dac8cc301bbc4ace44caefd278d002c8b938affd31113da2438c8688"
+  },
+  "qwen3_mopd/math_grpo80_dapo_ablation_20261129/reward.py": {
+    "source": "project/qwen3_mopd/math_grpo80_dapo_ablation_20261129/reward.py",
+    "source_sha256": "9b110a3a642324b285381995c95400bbb63df4ce721b8c8bac9018113b5682b3",
+    "release_sha256": "9b110a3a642324b285381995c95400bbb63df4ce721b8c8bac9018113b5682b3"
+  },
+  "qwen3_mopd/math_grpo80_dapo_ablation_20261129/reward_metadata_v11.py": {
+    "source": "project/qwen3_mopd/math_grpo80_dapo_ablation_20261129/reward_metadata_v11.py",
+    "source_sha256": "7274403cdfb4e47cda415d2420aee8c53d01e45eb3ec2f7d69387114a3ceed06",
+    "release_sha256": "7274403cdfb4e47cda415d2420aee8c53d01e45eb3ec2f7d69387114a3ceed06"
+  },
+  "qwen3_mopd/math_grpo80_dapo_ablation_20261129/sampling.py": {
+    "source": "project/qwen3_mopd/math_grpo80_dapo_ablation_20261129/sampling.py",
+    "source_sha256": "316850c8fe56ce114fe9f3c38478b5e515e6dd582c5597ddd378278dbbb5d7eb",
+    "release_sha256": "316850c8fe56ce114fe9f3c38478b5e515e6dd582c5597ddd378278dbbb5d7eb"
+  },
+  "qwen3_mopd/math_grpo80_dapo_ablation_20261129/token_actor.py": {
+    "source": "project/qwen3_mopd/math_grpo80_dapo_ablation_20261129/token_actor.py",
+    "source_sha256": "7b347058240e6a968fdab3407a8ddaf662d8709f4969c53b38f6d8ed76447b71",
+    "release_sha256": "7b347058240e6a968fdab3407a8ddaf662d8709f4969c53b38f6d8ed76447b71"
+  },
+  "qwen3_mopd/math_grpo80_dapo_ablation_20261129/trainer.py": {
+    "source": "project/qwen3_mopd/math_grpo80_dapo_ablation_20261129/trainer.py",
+    "source_sha256": "f984e65523953643d3751cc0792fb1f30137b98898410917894a8516f2b7c159",
+    "release_sha256": "f984e65523953643d3751cc0792fb1f30137b98898410917894a8516f2b7c159"
+  },
+  "qwen3_mopd/math_grpo80_dapo_ablation_20261129/trajectory.py": {
+    "source": "project/qwen3_mopd/math_grpo80_dapo_ablation_20261129/trajectory.py",
+    "source_sha256": "6cb3388bc451169eba1cf2b5c7c4721fa5b517d6239aa97653dabb3a3a470eea",
+    "release_sha256": "6cb3388bc451169eba1cf2b5c7c4721fa5b517d6239aa97653dabb3a3a470eea"
+  },
+  "qwen3_mopd/math_grpo80_dapo_ablation_20261129/workers.py": {
+    "source": "project/qwen3_mopd/math_grpo80_dapo_ablation_20261129/workers.py",
+    "source_sha256": "b29f971d369a670cee3e7df3346f76525a7f239e502ccf057bff612d3406c8f4",
+    "release_sha256": "b29f971d369a670cee3e7df3346f76525a7f239e502ccf057bff612d3406c8f4"
+  },
+  "qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/__init__.py": {
+    "source": "project/qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/checkpoint_retention.py": {
+    "source": "project/qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/checkpoint_retention.py",
+    "source_sha256": "69b0651775fde48ab577cc905c1018ed2a73f73e20cb8f4fe3a9efb9d33da467",
+    "release_sha256": "69b0651775fde48ab577cc905c1018ed2a73f73e20cb8f4fe3a9efb9d33da467"
+  },
+  "qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/main.py": {
+    "source": "project/qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/main.py",
+    "source_sha256": "fe83c2ca68c2f5568a01826dd3703ec5c107aa36dae3d29d00db32cf35ce738d",
+    "release_sha256": "2128105951d6fcbac0467f664ae93e57113ed63ef8b84f4cb54a0b2218981a73"
+  },
+  "qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/post_update_probe.py": {
+    "source": "project/qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/post_update_probe.py",
+    "source_sha256": "d564b4ddcad02f59bfc0e9e4450a6f0c781e32777e1624e04838b197bcccc07b",
+    "release_sha256": "d564b4ddcad02f59bfc0e9e4450a6f0c781e32777e1624e04838b197bcccc07b"
+  },
+  "qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/recovery.py": {
+    "source": "project/qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/recovery.py",
+    "source_sha256": "c892c8611581b842e9d3045f5268f0486e5c004c5e809088d0212773b675f91e",
+    "release_sha256": "c892c8611581b842e9d3045f5268f0486e5c004c5e809088d0212773b675f91e"
+  },
+  "qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/resume_optimizer.py": {
+    "source": "project/qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/resume_optimizer.py",
+    "source_sha256": "c25b0854dac8cc301bbc4ace44caefd278d002c8b938affd31113da2438c8688",
+    "release_sha256": "c25b0854dac8cc301bbc4ace44caefd278d002c8b938affd31113da2438c8688"
+  },
+  "qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/reward.py": {
+    "source": "project/qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/reward.py",
+    "source_sha256": "9b110a3a642324b285381995c95400bbb63df4ce721b8c8bac9018113b5682b3",
+    "release_sha256": "9b110a3a642324b285381995c95400bbb63df4ce721b8c8bac9018113b5682b3"
+  },
+  "qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/reward_metadata_v11.py": {
+    "source": "project/qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/reward_metadata_v11.py",
+    "source_sha256": "7274403cdfb4e47cda415d2420aee8c53d01e45eb3ec2f7d69387114a3ceed06",
+    "release_sha256": "7274403cdfb4e47cda415d2420aee8c53d01e45eb3ec2f7d69387114a3ceed06"
+  },
+  "qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/sampling.py": {
+    "source": "project/qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/sampling.py",
+    "source_sha256": "316850c8fe56ce114fe9f3c38478b5e515e6dd582c5597ddd378278dbbb5d7eb",
+    "release_sha256": "316850c8fe56ce114fe9f3c38478b5e515e6dd582c5597ddd378278dbbb5d7eb"
+  },
+  "qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/trainer.py": {
+    "source": "project/qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/trainer.py",
+    "source_sha256": "854aafa0c1bdd3332ba75fe1e2368aad744e2cc0a9e27ff4e3c5d74e8a91f8b1",
+    "release_sha256": "854aafa0c1bdd3332ba75fe1e2368aad744e2cc0a9e27ff4e3c5d74e8a91f8b1"
+  },
+  "qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/trajectory.py": {
+    "source": "project/qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/trajectory.py",
+    "source_sha256": "6cb3388bc451169eba1cf2b5c7c4721fa5b517d6239aa97653dabb3a3a470eea",
+    "release_sha256": "6cb3388bc451169eba1cf2b5c7c4721fa5b517d6239aa97653dabb3a3a470eea"
+  },
+  "qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/workers.py": {
+    "source": "project/qwen3_mopd/math_grpo80_fixed8_replay_3000_20261123/workers.py",
+    "source_sha256": "245f4a657d8acc62076639d3612d4cc132b3750297725e26ac9227706e2a35b7",
+    "release_sha256": "245f4a657d8acc62076639d3612d4cc132b3750297725e26ac9227706e2a35b7"
+  },
+  "qwen3_mopd/math_grpo80_four_then_eight_20261129/__init__.py": {
+    "source": "project/qwen3_mopd/math_grpo80_four_then_eight_20261129/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "qwen3_mopd/math_grpo80_four_then_eight_20261129/adaptive.py": {
+    "source": "project/qwen3_mopd/math_grpo80_four_then_eight_20261129/adaptive.py",
+    "source_sha256": "7ea02c3d90b722cc0aab3b97075ae80e6360f50a109d66f7e15bfb4595ce6e4e",
+    "release_sha256": "7ea02c3d90b722cc0aab3b97075ae80e6360f50a109d66f7e15bfb4595ce6e4e"
+  },
+  "qwen3_mopd/math_grpo80_four_then_eight_20261129/checkpoint_retention.py": {
+    "source": "project/qwen3_mopd/math_grpo80_four_then_eight_20261129/checkpoint_retention.py",
+    "source_sha256": "69b0651775fde48ab577cc905c1018ed2a73f73e20cb8f4fe3a9efb9d33da467",
+    "release_sha256": "69b0651775fde48ab577cc905c1018ed2a73f73e20cb8f4fe3a9efb9d33da467"
+  },
+  "qwen3_mopd/math_grpo80_four_then_eight_20261129/main.py": {
+    "source": "project/qwen3_mopd/math_grpo80_four_then_eight_20261129/main.py",
+    "source_sha256": "da875da0fa6586601e69b468778d874c22264ea9f5455e6cad9f516e86dc9dd1",
+    "release_sha256": "79df37b58ea5eb301edc30fdb19195c5a329ca1f6d1942baa6d72c47872e8b70"
+  },
+  "qwen3_mopd/math_grpo80_four_then_eight_20261129/post_update_probe.py": {
+    "source": "project/qwen3_mopd/math_grpo80_four_then_eight_20261129/post_update_probe.py",
+    "source_sha256": "d564b4ddcad02f59bfc0e9e4450a6f0c781e32777e1624e04838b197bcccc07b",
+    "release_sha256": "d564b4ddcad02f59bfc0e9e4450a6f0c781e32777e1624e04838b197bcccc07b"
+  },
+  "qwen3_mopd/math_grpo80_four_then_eight_20261129/recovery.py": {
+    "source": "project/qwen3_mopd/math_grpo80_four_then_eight_20261129/recovery.py",
+    "source_sha256": "c892c8611581b842e9d3045f5268f0486e5c004c5e809088d0212773b675f91e",
+    "release_sha256": "c892c8611581b842e9d3045f5268f0486e5c004c5e809088d0212773b675f91e"
+  },
+  "qwen3_mopd/math_grpo80_four_then_eight_20261129/resume_optimizer.py": {
+    "source": "project/qwen3_mopd/math_grpo80_four_then_eight_20261129/resume_optimizer.py",
+    "source_sha256": "c25b0854dac8cc301bbc4ace44caefd278d002c8b938affd31113da2438c8688",
+    "release_sha256": "c25b0854dac8cc301bbc4ace44caefd278d002c8b938affd31113da2438c8688"
+  },
+  "qwen3_mopd/math_grpo80_four_then_eight_20261129/reward.py": {
+    "source": "project/qwen3_mopd/math_grpo80_four_then_eight_20261129/reward.py",
+    "source_sha256": "9b110a3a642324b285381995c95400bbb63df4ce721b8c8bac9018113b5682b3",
+    "release_sha256": "9b110a3a642324b285381995c95400bbb63df4ce721b8c8bac9018113b5682b3"
+  },
+  "qwen3_mopd/math_grpo80_four_then_eight_20261129/reward_metadata_v11.py": {
+    "source": "project/qwen3_mopd/math_grpo80_four_then_eight_20261129/reward_metadata_v11.py",
+    "source_sha256": "7274403cdfb4e47cda415d2420aee8c53d01e45eb3ec2f7d69387114a3ceed06",
+    "release_sha256": "7274403cdfb4e47cda415d2420aee8c53d01e45eb3ec2f7d69387114a3ceed06"
+  },
+  "qwen3_mopd/math_grpo80_four_then_eight_20261129/sampling.py": {
+    "source": "project/qwen3_mopd/math_grpo80_four_then_eight_20261129/sampling.py",
+    "source_sha256": "316850c8fe56ce114fe9f3c38478b5e515e6dd582c5597ddd378278dbbb5d7eb",
+    "release_sha256": "316850c8fe56ce114fe9f3c38478b5e515e6dd582c5597ddd378278dbbb5d7eb"
+  },
+  "qwen3_mopd/math_grpo80_four_then_eight_20261129/trainer.py": {
+    "source": "project/qwen3_mopd/math_grpo80_four_then_eight_20261129/trainer.py",
+    "source_sha256": "c7ecd8eb3affcd00b4cf456395eae3d77e1c570d04eccbc09a9c10f16837cc50",
+    "release_sha256": "c7ecd8eb3affcd00b4cf456395eae3d77e1c570d04eccbc09a9c10f16837cc50"
+  },
+  "qwen3_mopd/math_grpo80_four_then_eight_20261129/trajectory.py": {
+    "source": "project/qwen3_mopd/math_grpo80_four_then_eight_20261129/trajectory.py",
+    "source_sha256": "db58d41a10709748b157804dedaf0267343dfe390c63a8498db5dbe9c3ee6a05",
+    "release_sha256": "db58d41a10709748b157804dedaf0267343dfe390c63a8498db5dbe9c3ee6a05"
+  },
+  "qwen3_mopd/math_grpo80_four_then_eight_20261129/workers.py": {
+    "source": "project/qwen3_mopd/math_grpo80_four_then_eight_20261129/workers.py",
+    "source_sha256": "3b6d08d11b9d9ea835ac7be5217ff70d27262d3b45410c44c784caf349d995ee",
+    "release_sha256": "3b6d08d11b9d9ea835ac7be5217ff70d27262d3b45410c44c784caf349d995ee"
+  },
+  "qwen3_mopd/math_rational_reward.py": {
+    "source": "project/qwen3_mopd/math_rational_reward.py",
+    "source_sha256": "283266640b45bacfd197d03a97b40d87e2da12917ae9e9f1ee0816f629d95314",
+    "release_sha256": "283266640b45bacfd197d03a97b40d87e2da12917ae9e9f1ee0816f629d95314"
+  },
+  "qwen3_mopd/math_specialized_fixed8_20261123/__init__.py": {
+    "source": "project/qwen3_mopd/math_specialized_fixed8_20261123/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "qwen3_mopd/math_specialized_fixed8_20261123/sampling.py": {
+    "source": "project/qwen3_mopd/math_specialized_fixed8_20261123/sampling.py",
+    "source_sha256": "006d6f2aa17405a26fb84b4dd6b360ac65ba3bbc4d94bb5773048c1cab482b5e",
+    "release_sha256": "006d6f2aa17405a26fb84b4dd6b360ac65ba3bbc4d94bb5773048c1cab482b5e"
+  },
+  "qwen3_mopd/math_symbolic_reward.py": {
+    "source": "project/qwen3_mopd/math_symbolic_reward.py",
+    "source_sha256": "355215269c9ddcaf764d70524618e21fa0837b73cb30bdb8654c4f8d738342ee",
+    "release_sha256": "355215269c9ddcaf764d70524618e21fa0837b73cb30bdb8654c4f8d738342ee"
+  },
+  "qwen3_mopd/muon.py": {
+    "source": "project/qwen3_mopd/muon.py",
+    "source_sha256": "279e07dc313ec0ca2e162444e01dbe6c757cfb820e181c78f1739bfd9456ab35",
+    "release_sha256": "279e07dc313ec0ca2e162444e01dbe6c757cfb820e181c78f1739bfd9456ab35"
+  },
+  "qwen3_mopd/opd.py": {
+    "source": "project/qwen3_mopd/opd.py",
+    "source_sha256": "f2a5193000e0053f348b67cf962ee905a52bf739d4e762bbc11139b8c6fb3afc",
+    "release_sha256": "f2a5193000e0053f348b67cf962ee905a52bf739d4e762bbc11139b8c6fb3afc"
+  },
+  "qwen3_mopd/ordered_reward.py": {
+    "source": "project/qwen3_mopd/ordered_reward.py",
+    "source_sha256": "fb3d6c9441d2fd6f8db273ad2658bd198a1eae2a5406a26999e3e93f280041b7",
+    "release_sha256": "97ee6db46b255f6eada5df6cda4762af8de47420c64a481cec003d04e78cb62f"
+  },
+  "qwen3_mopd/prompting.py": {
+    "source": "project/qwen3_mopd/prompting.py",
+    "source_sha256": "103e3034e3074c44394e8babc7653184b26fc283a2f3ce6c08c51249cf3c8dae",
+    "release_sha256": "103e3034e3074c44394e8babc7653184b26fc283a2f3ce6c08c51249cf3c8dae"
+  },
+  "qwen3_mopd/sft.py": {
+    "source": "project/qwen3_mopd/sft.py",
+    "source_sha256": "b1e5c94dd4486e2889158e6b94da1c8bb9d89cb586399095930b650eac37a588",
+    "release_sha256": "b1e5c94dd4486e2889158e6b94da1c8bb9d89cb586399095930b650eac37a588"
+  },
+  "qwen3_mopd/siliconflow.py": {
+    "source": "project/qwen3_mopd/siliconflow.py",
+    "source_sha256": "41fa72a831f42392564d65d0f3bc68e8247d2545fe5930869f3e71fd7c2e7a26",
+    "release_sha256": "41fa72a831f42392564d65d0f3bc68e8247d2545fe5930869f3e71fd7c2e7a26"
+  },
+  "qwen3_mopd/vllm_backend.py": {
+    "source": "project/qwen3_mopd/vllm_backend.py",
+    "source_sha256": "610c12fd02bee27d3b2f8048e23e346359a056bd86e15377e57e353d760f0235",
+    "release_sha256": "610c12fd02bee27d3b2f8048e23e346359a056bd86e15377e57e353d760f0235"
+  },
+  "results/code/benchmarks.json": {
+    "source": "storage/mopd_outputs/code-grpo-r2-allckpt-eightbench-20261110/benchmarks_verified.json",
+    "source_sha256": "6eaf386246eeb0ee01b4974be43086fcbba29fa1ab88e65ac4e5f206ad0369f4",
+    "release_sha256": "23746c8a846eaedb50d9c95698c8b9c4e0dbe98d9614e65925643c19bd6afc31"
+  },
+  "results/code/protocol.json": {
+    "source": "storage/mopd_outputs/code-grpo-r2-allckpt-eightbench-20261110/eval_protocol.json",
+    "source_sha256": "117f05b4dd0a5c0e9d3ccac45686483b1ec361e4c10a0cfa0a1523d56dfc6a99",
+    "release_sha256": "ec2d3a1d5b47b791265de7ae97cbe6b807d0845b398c168a9845c7e71fd233b8"
+  },
+  "results/code/selection.json": {
+    "source": "storage/mopd_outputs/code-grpo-r2-allckpt-eightbench-20261110/selection.json",
+    "source_sha256": "ab3a0108b53b0c073f6dc3aae2b48b8f31b0d9535eded0601719dbcd1b8d5056",
+    "release_sha256": "0a19ff4ad788a96317ad9dd31a34551ea9f468df754d3bfff61c0ee77b195f42"
+  },
+  "results/math/GRPO80_FINAL_REPORT.md": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/GRPO80_FINAL_REPORT.md",
+    "source_sha256": "5489f6fbe873e5c40806d87b000daa86c3f6d7eab818a5fce6adf521a93d21bd",
+    "release_sha256": "5489f6fbe873e5c40806d87b000daa86c3f6d7eab818a5fce6adf521a93d21bd"
+  },
+  "results/math/benchmark/GRPO80_BENCHMARK_COMPARISON.md": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/benchmark/GRPO80_BENCHMARK_COMPARISON.md",
+    "source_sha256": "4f99a97f2bae4d372a2f3cf40c7fa5addf819d6bb59b325d80d66a094e95a35d",
+    "release_sha256": "4f99a97f2bae4d372a2f3cf40c7fa5addf819d6bb59b325d80d66a094e95a35d"
+  },
+  "results/math/benchmark/benchmark_comparison.png": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/benchmark/benchmark_comparison.png",
+    "source_sha256": "0ea6ddcdbd5d94b99ae6b0065defafb4c9c1b43e37adc19875225135e97af68c",
+    "release_sha256": "0ea6ddcdbd5d94b99ae6b0065defafb4c9c1b43e37adc19875225135e97af68c"
+  },
+  "results/math/benchmark/benchmark_final_step.png": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/benchmark/benchmark_final_step.png",
+    "source_sha256": "bab128f7a9541b28d7b05801c3be6d4c2c8d1e0e652f252921492d84f510059e",
+    "release_sha256": "bab128f7a9541b28d7b05801c3be6d4c2c8d1e0e652f252921492d84f510059e"
+  },
+  "results/math/benchmark/comparison.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/benchmark/comparison.json",
+    "source_sha256": "bd25194a1f4496779d03cb6b37736806dd548c4a53f2cc926b3acf31a8411fae",
+    "release_sha256": "b8f9675b03e26f66bf2a3bb21fcea6c167852f531ec9bec28517e191d30b0a61"
+  },
+  "results/math/benchmark/protocol.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/benchmark/protocol.json",
+    "source_sha256": "e9556c0f096f759fa23ce655c60a9683db48bcd6d0cf0cebcd232f5e0ccc571e",
+    "release_sha256": "12513f9477b80f96753468b5762ae967a459d76dd63b2334e88855c054f7f608"
+  },
+  "results/math/benchmark/selection_before_benchmark.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/benchmark/selection_before_benchmark.json",
+    "source_sha256": "79317eb76841c542ec2c197a795ef136c6c4fd5299c5431f3875646b7b7c3e83",
+    "release_sha256": "4daf87eb6b54ccf00dee2a0260aea06596ce8c460bbd3bcc71066b5287055f24"
+  },
+  "results/math/data_manifest.json": {
+    "source": "storage/mopd_outputs/math-grpo80-fixed8-replay-20261123/expanded_3000/data_manifest.json",
+    "source_sha256": "f91ba781f451fb57ec46f1f4360ad5ffa402e3c06bc7e9b79358ea612e5778b9",
+    "release_sha256": "1467bb59b95617df317622abef41d34987903b064cce578971ff911edcafbae7"
+  },
+  "results/math/final_audit_with_drift.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/final_audit_with_drift.json",
+    "source_sha256": "664cdb02b5cd165083c93abd218f7067a35f9129330eb74718fceeb4c4dca69f",
+    "release_sha256": "5b1337ec6d1dea40b723a8be173b8fe9ae4425838150a65acc018a0519d2c669"
+  },
+  "results/math/parameter_drift/both_step_100.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/parameter_drift/both_step_100.json",
+    "source_sha256": "1dba06a5b01fb58931634b152b161d2f4a400cfa886e889fd602f197b8295c02",
+    "release_sha256": "3ce2f07d7aec4a01175b508422f046c542b923f63652f902c5fc8a3a73e95603"
+  },
+  "results/math/parameter_drift/both_step_30.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/parameter_drift/both_step_30.json",
+    "source_sha256": "341e055c2f590cb3a9910e17a78955004ad5e61db08bb717b192e8e7e52120af",
+    "release_sha256": "0696d6d5c11180b64e66a384bd167da0e84f7546e034a70e1816c143ade12a31"
+  },
+  "results/math/parameter_drift/both_step_60.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/parameter_drift/both_step_60.json",
+    "source_sha256": "ffb0caf01bdbb4d2ad919d300ef64ed5cc2689d00529f98a3b62e87e2537e5a6",
+    "release_sha256": "ff4fc0d07ea24180b820d4acb64d214f581cd8342df2c157310c3d7ca1b96859"
+  },
+  "results/math/parameter_drift/both_step_80.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/parameter_drift/both_step_80.json",
+    "source_sha256": "44e184c64d7fd6233f3b536347c906be9874e31fd3997765a04105cf9cbce145",
+    "release_sha256": "2c99d0450dbd8f9cab865d58e129aa8a8459bfed65b90520ce9a010612a5210a"
+  },
+  "results/math/parameter_drift/fixed8_step_100.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/parameter_drift/fixed8_step_100.json",
+    "source_sha256": "778c14946268299f6cc6375e040dbee7fecacadd909a122c93cc866fec7c6cee",
+    "release_sha256": "7f7508341bb7486aefd9477ef0c5a8f5fa3085685e246d36f85d44c64bff5b06"
+  },
+  "results/math/parameter_drift/four_then_eight_step_100.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/parameter_drift/four_then_eight_step_100.json",
+    "source_sha256": "9d99267f886b70dc6efdd4cf6971273bcded32ae35a8da572af1672a530db7ba",
+    "release_sha256": "2f79516468c1a783ff00b7275dbcc0d3c334650ed9d4d89cbce455ccac44dd54"
+  },
+  "results/math/parameter_drift/four_then_eight_step_50.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/parameter_drift/four_then_eight_step_50.json",
+    "source_sha256": "22668d47031fab3a06898a63a942261e38cf6ca1090c94a86b6d66cc3b200bb5",
+    "release_sha256": "bc8b165b073bb115d8a02f1a8e7d9fb43bb2bb956eef376387ff11de000213dd"
+  },
+  "results/math/parameter_drift/overlong_step_100.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/parameter_drift/overlong_step_100.json",
+    "source_sha256": "00caf1e4e67fc1ae1dd0ab7f6754afeb815ea9e8e2644ef1fe687bd61aacff52",
+    "release_sha256": "9ef3ad63941d8fa66ec8c15594e58ec2a101bffe9a20601347cd3a0ddbdd9faa"
+  },
+  "results/math/parameter_drift/token_step_100.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/parameter_drift/token_step_100.json",
+    "source_sha256": "0824959d1c6294e733c44d061049c93bc371040571f3c2e7bacff48b1b8efcd7",
+    "release_sha256": "e8a678e016cf629b7673e5141919ce4f7093fed3ad52a2acb1c58fafe3ec8ee0"
+  },
+  "results/math/parameter_drift/token_step_20.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/parameter_drift/token_step_20.json",
+    "source_sha256": "72ad5108a97267fdc0bf753507ba060495bcf3b12cc60c6258d02a9ec6132af0",
+    "release_sha256": "086ab69e906aa07ce9dc2dac18a67421640dcba18904e2dbe8f1503e144a1ac5"
+  },
+  "results/math/parameter_drift/token_step_30.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/parameter_drift/token_step_30.json",
+    "source_sha256": "d0c09f9786b5729bf3182ff0d8e30ad7360294b96198ee2e552cdcf645cbe608",
+    "release_sha256": "3c9f1c659593ab18ca91f4abf86c42468ca0d820748cd8142df6d36f1ce35c58"
+  },
+  "results/math/parameter_drift/token_step_40.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/parameter_drift/token_step_40.json",
+    "source_sha256": "23cc489315160f9fc7da57f84ff7de29944cc8400c0486baff37eae5260b17ea",
+    "release_sha256": "7a711709f851c07ae948195543bb8efbaef0f0652d4aa2211878129b5d13fd48"
+  },
+  "results/math/parameter_drift/token_step_50.json": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/parameter_drift/token_step_50.json",
+    "source_sha256": "9a09b3e5c77422969c8492729289fdcc7432a30f22f87ecc7372590cd2b7afd0",
+    "release_sha256": "b6a9ab72d71793ff285c24c251cbf52aea13b4908a387a975fbefad2f270a516"
+  },
+  "results/math/training_dynamics.png": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/training_dynamics.png",
+    "source_sha256": "a20dd8c18c4ff68ab9ba9ce2289dd76af6dcaee6cc5e2be7d02ba6a0449d66a7",
+    "release_sha256": "a20dd8c18c4ff68ab9ba9ce2289dd76af6dcaee6cc5e2be7d02ba6a0449d66a7"
+  },
+  "results/math/upstream_report.md": {
+    "source": "project/GRPO_EXPANDED_FINAL_20261119.md",
+    "source_sha256": "efdbe7b026861531cb87b489f8bf70f567e3fb4a42cbf7b7a6ab8fbf10242bae",
+    "release_sha256": "2158874145a1a1ec4435fb42007566d6410f44f2e49530d8beae31f517568b71"
+  },
+  "results/math/validation_comparison.png": {
+    "source": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/validation_comparison.png",
+    "source_sha256": "1f2801e8a15ca62183533997c5db66660cf7e60d28c6c7fd9099c5001f0f72ec",
+    "release_sha256": "1f2801e8a15ca62183533997c5db66660cf7e60d28c6c7fd9099c5001f0f72ec"
+  },
+  "results/opd/protocol.json": {
+    "source": "project/analysis/opd_grpo_loss_ab_20261126/protocol.json",
+    "source_sha256": "4cb3dc12db5abae713db82d2e9b5122f4f3187673c203a1479979962beed9ee4",
+    "release_sha256": "4cb3dc12db5abae713db82d2e9b5122f4f3187673c203a1479979962beed9ee4"
+  },
+  "results/opd/result.json": {
+    "source": "project/analysis/opd_grpo_loss_ab_20261126/result.json",
+    "source_sha256": "bc67a56c7bd97960fb97a5fb4b47724470d745ab72aa6f7dd8f0d7b39ba904d7",
+    "release_sha256": "7d69d12584c29fae7a55566906f8a95328e0aac93ad6022c76b89c78935a29ac"
+  },
+  "scripts/export_fp16.py": {
+    "source": "project/scripts/export_fp16.py",
+    "source_sha256": "5e257ef7c54c22d2d8feafcb7058ce2a9f18d3474ca267c525d2a6334aded11a",
+    "release_sha256": "5e257ef7c54c22d2d8feafcb7058ce2a9f18d3474ca267c525d2a6334aded11a"
+  },
+  "scripts/run_math_grpo80_dapo_ablation_20261129.sh": {
+    "source": "project/scripts/run_math_grpo80_dapo_ablation_20261129.sh",
+    "source_sha256": "ab6c9bd9110b7b25d973147d5f8bcd358e9e3434c25b528bf7a48a1923b84347",
+    "release_sha256": "92bbbfbd23ff63eb4a4c7facdefa1cebe45569a3f695324446611b4726e1ee01"
+  },
+  "scripts/run_math_grpo80_fixed8_replay_3000_20261123.sh": {
+    "source": "project/scripts/run_math_grpo80_fixed8_replay_3000_20261123.sh",
+    "source_sha256": "fdc16f2f2f1c301303649bf469fb2df363919a462f610a49ea31700d64ead53e",
+    "release_sha256": "b14b04bb5e53215d9475dd28ff91a311cb3e0c15ae58fc6eeb64659ad42ba4ca"
+  },
+  "scripts/run_math_grpo80_four_then_eight_20261129.sh": {
+    "source": "project/scripts/run_math_grpo80_four_then_eight_20261129.sh",
+    "source_sha256": "dbf9e0902c2ce4feb6b8a6fd9f8f0b63ab3d0305eca8836f53a6b5c900d71465",
+    "release_sha256": "02f7b43f4d2970fced8f29b602f37eb5ea7ae5cb4c136a85cd8e6e7bdf9e7163"
+  },
+  "third_party/verl-LICENSE.txt": {
+    "source": "storage/conda_envs/mopd/lib/python3.11/site-packages/verl-0.4.1.dist-info/LICENSE",
+    "source_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "release_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "controls/opd/teacher_client.py": {
+    "source": "project/opd_training_search_20261126/runner/train_mixed_opd.py",
+    "source_sha256": "df3f18b9e4722b555268124781731d1389cf88da81305abe18e70b4866a64f49",
+    "release_sha256": "25c55501d70277ee705eec8ef6d8663c1ccc626da9768083b400f050390d8184"
+  },
+  "controls/opd/teacher_scores.py": {
+    "source": "project/opd_training_search_20261126/runner/smoke_e1.py",
+    "source_sha256": "4e8f7826107501e9d4db5c92c2992f956872ba3fa08034881527392f17cf1568",
+    "release_sha256": "0f72dabd25ce6a88d0f1a0438721f005b71ccc06d4234bd02436d72a1418303e"
+  },
+  "results/math/benchmark/benchmark_with_upstream.png": {
+    "source": "local/analysis/grpo80_dapo_ablation_20261129/benchmark/benchmark_with_upstream.png",
+    "source_sha256": "41fa00c8da5601cef6359773ac3a0470241791fe7c884a3ab1027260667b3d73",
+    "release_sha256": "41fa00c8da5601cef6359773ac3a0470241791fe7c884a3ab1027260667b3d73"
+  },
+  "results/math/benchmark/official_reference_matched.json": {
+    "source": "local/analysis/grpo80_dapo_ablation_20261129/benchmark/official_reference_matched.json",
+    "source_sha256": "a35ae256f7a10e28f9644f40bb5dfda99336c240b2f8809081b71c8741ecb219",
+    "release_sha256": "5c70b21e759678ee120b6d1ae9b1772fbaf0cb5d519b29c1f6cd7ddf4f51cd4d"
+  },
+  "results/math/benchmark/lowmix_start_matched.json": {
+    "source": "local/analysis/grpo80_dapo_ablation_20261129/benchmark/lowmix_start_matched.json",
+    "source_sha256": "cd23ae15a829e4d2b6dedb3fdfa6d2ccaa43ca4ae7cd75d6bbee2380d6aec1e3",
+    "release_sha256": "dc29b9a4389a866f8462c07c509abcbe9bfd4fd0235f97b1729597e2b3faa23f"
+  },
+  "results/math/response_analysis/GRPO80_RESPONSE_ANALYSIS.md": {
+    "source": "local/analysis/grpo80_dapo_ablation_20261129/response_analysis/GRPO80_RESPONSE_ANALYSIS.md",
+    "source_sha256": "0447aa873272c8d8aa27848568a6c345c20d17a8248a8b2eb40b1a3fc0c6616f",
+    "release_sha256": "9ef1e5474d35bcf98db6c39a65aae32f4fb2647aee523cd625ed52ea034e3856"
+  },
+  "results/math/response_analysis/response_statistics.json": {
+    "source": "local/analysis/grpo80_dapo_ablation_20261129/response_analysis/response_statistics.json",
+    "source_sha256": "58341e9d47e780eeba81308c7a13ab566ce000fa78ebd5a310e9e3a95c635ed5",
+    "release_sha256": "595d9276d1a384fb3f09cd7cc16fd7e678df73510e984c0919114894ffeeeda2"
+  },
+  "results/math/response_analysis/paired_response_differences.png": {
+    "source": "local/analysis/grpo80_dapo_ablation_20261129/response_analysis/paired_response_differences.png",
+    "source_sha256": "51f9f4cc38abf61ddb53b29c04de2c3c896ac2e4ef1e6b3fc745e873d8e8f3ab",
+    "release_sha256": "51f9f4cc38abf61ddb53b29c04de2c3c896ac2e4ef1e6b3fc745e873d8e8f3ab"
+  },
+  "results/math/response_analysis/failure_modes.png": {
+    "source": "local/analysis/grpo80_dapo_ablation_20261129/response_analysis/failure_modes.png",
+    "source_sha256": "b7d2acc2367391bb3c0f294853e66f2608127e5cd4fbd951f59663ea79e7029f",
+    "release_sha256": "b7d2acc2367391bb3c0f294853e66f2608127e5cd4fbd951f59663ea79e7029f"
+  },
+  "results/math/response_analysis/training_signals.png": {
+    "source": "local/analysis/grpo80_dapo_ablation_20261129/response_analysis/training_signals.png",
+    "source_sha256": "3fe4470ce039d9f95a75f5fca619dba9483489524ea55335d3164f8a0d065646",
+    "release_sha256": "3fe4470ce039d9f95a75f5fca619dba9483489524ea55335d3164f8a0d065646"
+  },
+  "controls/code/score_rollouts.py": {
+    "source": "local/mopd-portable/reference/grpo_code_r2/score_rollouts.py",
+    "source_sha256": "993b9c5dc78ee34df90022a1ce15a3f3339daf43b40267b4f5ddc40fdca4e444",
+    "release_sha256": "5cf9daeb0a1969c74659c9fe7b7ec92ab3f5a51d008f06f2d287459fa73f7841"
+  },
+  "results/code/drift_step64.json": {
+    "source": "local/analysis/code_grpo_first_pass_eightbench_20261110/drift_step64.json",
+    "source_sha256": "534894fa7ab6cf761eda44833440e4be89b49f7779d23bc5223c1f22af356a9b",
+    "release_sha256": "f0fc859a2a15b95986f7411564c35951bdb4571b869d83e76a4c28ad3cc58cfc"
+  },
+  "results/code/drift_step128.json": {
+    "source": "local/analysis/code_grpo_first_pass_eightbench_20261110/drift_step128.json",
+    "source_sha256": "e2763f7d0ff7e0755f9550532765866a0dc5025594d7a4de42f765f710107936",
+    "release_sha256": "41d7fdc7a4125890856291516d59105246c38183879e0442314f4900b626155e"
+  },
+  "results/code/drift_step192.json": {
+    "source": "local/analysis/code_grpo_first_pass_eightbench_20261110/drift_step192.json",
+    "source_sha256": "271ea85766bbe12a2fa8c666c6de3f4b1a57e1f71ec7c6f122b511153e14933f",
+    "release_sha256": "a1223fca04c7bcb1002847ecfe2c155b0394e99517641678fadb838a2974b0d3"
+  },
+  "results/code/drift_step242.json": {
+    "source": "local/analysis/code_grpo_first_pass_eightbench_20261110/drift_step242.json",
+    "source_sha256": "5451e5b5cf1fd54631a49e337dc2f1e0247fc1dcf0042d865dafa0cd0b293fe6",
+    "release_sha256": "09a787b36957f0c503bd8d9e18f79c7dacba9a0ced4b719c67dee4ea7307ff5f"
+  },
+  "results/code/cleaning/triage.json": {
+    "source": "project/data/code_triage_v3_20261106/consolidated_summary.json",
+    "source_sha256": "6875c8d2b62d16838ff6d2c6c41217785740d74afb286911ccf07b266e9def31",
+    "release_sha256": "7855f91f5a5a8afc16265697280ebfa060f3a132bda51b2a7189639eaee30786"
+  },
+  "results/code/cleaning/admission.json": {
+    "source": "storage/mopd_outputs/code-grpo-admission-20261109-r2/manifest.json",
+    "source_sha256": "8e2e2fc50d280fddfbdfa7e59feab3c786878b3baf4e11622936a160f2f4220b",
+    "release_sha256": "a78e0378975a5fa3e9be658cea1e17fa10ac8d138d3fb0cbfc35379fc35e8db0"
+  },
+  "results/code/cleaning/repaired_tasks.json": {
+    "source": "storage/mopd_data/code_repair_release_20261111/summary.json",
+    "source_sha256": "1ce88fc46003333f55787c31854e2bd3f3b5056fb0fed2ae0f36fb301191efd3",
+    "release_sha256": "a589adbbe4485590b0dbb55b7981635e10be3ba617c251293e7abdc7e06cc83b"
+  },
+  "results/code/cleaning/quality_review.json": {
+    "source": "storage/mopd_data/code_repair_release_20261111/pool_summary.json",
+    "source_sha256": "f36e301d06659ec24c50ae5c4cc6c5ae2df700e460dbad0951588aefeab6e42f",
+    "release_sha256": "3e9c6125f83ad27355ca7da2100089bccbc56abfae79142c803291e85434c9ac"
+  },
+  "results/code/cleaning/training_replay.json": {
+    "source": "storage/mopd_data/code_training_rollout_regrade_20261111/summary.json",
+    "source_sha256": "0333f682456afe75dce7329e66893df8f10f0b91f4dab44af169f306712e20aa",
+    "release_sha256": "481a4a2d87d1eab9bc28716f4a488532934768741e7413c962cfc8604994e35b"
+  },
+  "results/code/cleaning/fresh_pool.json": {
+    "source": "local/analysis/code_fresh_progress_20261111/progress_verified.json",
+    "source_sha256": "023e61f54ecc78a51beb5883ff0526b2243b728e2a27074a136e2dec4985f3e0",
+    "release_sha256": "e3393c654d37216108becc9e59d3e010db32927c098a9d360fc6f8773124b668"
+  },
+  "results/code/cleaning/grading_time.json": {
+    "source": "local/analysis/code_reward_parallel_20261110/benchmark_step_150_w16.json",
+    "source_sha256": "77430a8eb104d959857281b124dd6c04fb88beabce831ebd46c8d3d93a256281",
+    "release_sha256": "4cb5eff214959cbdf4aece872918a9880cf56fb7ed490d4af97eee3b379b8e29"
+  },
+  "results/code/cleaning/sft_retention.json": {
+    "source": "local/analysis/code_rs_s256_20261112/scaling_48_128_256/comparison_verified.json",
+    "source_sha256": "bb665099edbb627bd5d028872da237e3048f2cde8e88ddddbf6cf5c91fa6761e",
+    "release_sha256": "e1a142b17bcf5192806c53e7247586043b9f1a3f0b0ddffadfed079067729989"
+  },
+  "results/math/lineage/specialist_sft.json": {
+    "source": "local/analysis/grpo_domain_20261116/weak_math_sft_epoch75_20261119/regression_diagnosis/evidence_summary.json",
+    "source_sha256": "be90cd3f4ebce918b60e19c56ec6b574c638348e77fe530bdc6402b833ac4d78",
+    "release_sha256": "d865a1b180355a959f77792f9126978cd2860517cd15078e6537d43c538ad634"
+  },
+  "results/math/lineage/training_mix.json": {
+    "source": "local/analysis/grpo_domain_20261116/fixed8_curves_20261123/mainline_composition_20261123.json",
+    "source_sha256": "1f5f1dd19cd6b208083e2f73abd2d94cf91352d44a0f672274ad710c47765357",
+    "release_sha256": "be7a798812a09d23e43ecb12ae88579492a36ca8c534a7a21248342543c138ec"
+  },
+  "results/opd/experiments/mixed_step500.json": {
+    "source": "local/analysis/opd_e1_step500_20261109/validation_step500.json",
+    "source_sha256": "b1c7d3c89df2794ac1f0196704bb641a1b690fdd4742a1baeecd9e3f63a33f92",
+    "release_sha256": "61931284732c927cfe2542c9f05db00f92fc58978420b25227adfc913fbe78a7"
+  },
+  "results/opd/experiments/teacher_pipeline.json": {
+    "source": "local/analysis/grpo_domain_20261116/opd_efficiency_sft75_20261124/evidence/opd_pipeline_loss_comparison.json",
+    "source_sha256": "cbb26acbdbd5a11a0f5ff3fc9b7ea15c12c382df1e7aa80096477487559f4c16",
+    "release_sha256": "9cedd37ab77cef5e7551e183e7ea25da03cbc2f4d4a85192379e5a4cda95de72"
+  },
+  "results/opd/experiments/long_run.json": {
+    "source": "local/analysis/math_grpo_opd_pool_20261124/step550_validation.json",
+    "source_sha256": "4a78f44a3292fd631de583681ebe54324e13c5d74b47b2a0b342329ff391caaa",
+    "release_sha256": "86f749870b685919794d5707eee1812e6e137c1724d79429dce4057db2312caa"
+  },
+  "results/opd/experiments/answer_extraction.json": {
+    "source": "local/analysis/math_grpo_opd_pool_20261124/step550_attribution.json",
+    "source_sha256": "8ea6aa77063d1e809829df1a69c53bfece0c4318db8d8ca5bacfd013a6fe2421",
+    "release_sha256": "9602beae75d742108576978f60644ccd0220d55c8ff39dd8d0e3de6668a8b1ac"
+  },
+  "results/opd/experiments/stop_prefixes.json": {
+    "source": "local/analysis/opd_diagnosis_20261125/stop_ablation.json",
+    "source_sha256": "38424b32f864d0659977b1561ee700dcf1b19b74a127e80b9faa81dbf112b62e",
+    "release_sha256": "2bdf1607f46cfba52cf5a23dfba7662ef56c4d615525e5f752654eabfa2c7770"
+  },
+  "results/opd/experiments/aligned_replay.json": {
+    "source": "local/analysis/opd3036_live/diagnose_100.json",
+    "source_sha256": "998e7aaf29860d4cca0ea74fcafcfefea7a23d333866e5c93ee22b64be770261",
+    "release_sha256": "f5cd6b77f283c1e64f588112add990559c2b07f0422b9f0b16404b76db9a4bb5"
+  },
+  "results/opd/experiments/cutoff_weight.json": {
+    "source": "local/analysis/opd3036_cut025_20261125/postmortem_behavior.json",
+    "source_sha256": "122f649b8549bd8a0290e70125ec893c000b6d6bc2e34b5203bc089773851cba",
+    "release_sha256": "4bb2d755ec2c62f2edb2db7b83e8109e8a775597f1f77ac837754cc3cccbc698"
+  },
+  "results/opd/experiments/cutoff_stop.json": {
+    "source": "local/analysis/opd3036_cut025_20261125/manual_stop_receipt.json",
+    "source_sha256": "fdf83b4e170ac78b396279da079996c98a527ea571448576a359c6f2af6e3b78",
+    "release_sha256": "2ab3a76ab62aa09b0cf9a32a144fe9d82b93d863b799eb9848daffa9bb61a69f"
+  },
+  "results/opd/experiments/temperature.json": {
+    "source": "local/analysis/opd_training_search_20261126/comparison.json",
+    "source_sha256": "076519ccac9f1c2290497330bf52225559c9e88e7a784e310286daf837953b7f",
+    "release_sha256": "6f086de57791be3ef8851e6201b654110d3b26aa0dd1fce1947f898f9f9a3423"
+  },
+  "results/opd/experiments/teacher_guidance.json": {
+    "source": "local/analysis/opd_repair_overnight_20261125/guidance/results.json",
+    "source_sha256": "185739aa67c4850c7407e256a4856656462325a147052a5fd596fb58348f135c",
+    "release_sha256": "0822e7ce25f30e3e4fd0c455dcc4993075f5187472caf381ba4daacab44ff21b"
+  },
+  "results/opd/experiments/one_step_direction.json": {
+    "source": "local/analysis/opd_grpo_loss_ab_20261126/update_direction.json",
+    "source_sha256": "c673a7a74144db7a7d00cd8614c6e6599d4f034eed49ebe46f9699e3ac3ef03f",
+    "release_sha256": "4291f45ecd089556a89c689ffef2077e7d90da574fcaf36fe2ff5370fe2298fd"
+  },
+  "results/opd/experiments/candidate_selection.json": {
+    "source": "local/analysis/opd_repair_overnight_20261125/siblings/siblings_judged.json",
+    "source_sha256": "dba387352cb05d31556bd53aa415161feeb1fdc12162b91ffd925fdfa5ce3cf3",
+    "release_sha256": "dd5b4049be2fdae309adaf78b9f0786f42ba8d1df2fbb328e31f86000c608320"
+  },
+  "results/opd/experiments/repetition_control.json": {
+    "source": "local/analysis/opd_repair_overnight_20261125/reserve/summary.json",
+    "source_sha256": "b19f1ccefe56045840d9bafe7a459a1a786a13a6239c536a259702003283910d",
+    "release_sha256": "037c80a25236f488976a1034fc4d0fca867f5fe7beed5d10de7d37b67b21e364"
+  },
+  "results/opd/experiments/reviewed_examples.json": {
+    "source": "local/analysis/opd_training_search_20261126/reviewed_sft_preflight.json",
+    "source_sha256": "9b9558b9483d201a3acaac0236a3dbc357302e826837e488587157dbf9407669",
+    "release_sha256": "cde966e487c198060ede18d20cca5022d3c78533671bd31a712171b1ad104e89"
+  },
+  "results/code/cleaning/training_case217.json": {
+    "source": "local/analysis/code_repair_release_20261111/actual_training_step217_recheck.json",
+    "source_sha256": "7295d28f5591606bfeace04c0a1a74dfc54be269e8acf011963653ac5bc5f156",
+    "release_sha256": "5ccb33a28c9f2612bc39a418e8b3f7f10fb3e45eebe44676c1655fde02ec8258"
+  },
+  "results/code/cleaning/checker_only.json": {
+    "source": "local/analysis/code_repair_release_20261111/input_filter_vs_checker_effects.jsonl",
+    "source_sha256": "0a71d690ee711929910914bfda550f841330ad547550287417625ea667712b29",
+    "release_sha256": "44f31587e6416ca4e52319c52044ee4b3bb96ae4d2f326936f15d249bc8f3cb7"
+  }
+}

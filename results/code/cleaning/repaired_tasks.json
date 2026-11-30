@@ -1,0 +1,12 @@
+{
+  "original_semantic_tasks": 14,
+  "original_tasks_with_input_violations": 12,
+  "admitted_repaired_tasks": 13,
+  "excluded_invalid_case_count": 277,
+  "retained_original_case_count": 1514,
+  "generated_case_count": 63,
+  "reference_cases": 1577,
+  "reference_failures": 0,
+  "student_answers": 104,
+  "student_correct": 4.0
+}

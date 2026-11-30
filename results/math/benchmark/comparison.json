@@ -1,0 +1,1189 @@
+{
+  "by_role": {
+    "end": {
+      "fixed8": {
+        "selection": {
+          "step": 100,
+          "checkpoint": "archive/mopd_weights/math-grpo80-fixed8-replay-3000-20261123-checkpoints/global_step_100/actor",
+          "validation_correct": 156,
+          "validation_sha256": "6cb0c41fde35e858e52351db8cab8159a88b948f200635846ce599284ee64149",
+          "updates": 100
+        },
+        "directory": "storage/mopd_outputs/math-grpo80-replay-step100-eightbench-20261124/step-100-eightbench",
+        "benchmarks": {
+          "gsm8k": {
+            "total": 1319,
+            "correct": 1075,
+            "truncated": 9,
+            "mean_completion_tokens": 336.800606520091,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "bcb598477aacf71f336b1ca185420df189a4105f107288f961d8280e33e5bff1"
+          },
+          "math-500": {
+            "total": 500,
+            "correct": 302,
+            "truncated": 33,
+            "mean_completion_tokens": 702.75,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "bfce24fbc6d6628523d6e22f00bd7469e49d436b1d7779cc9b480fde4f0f7001"
+          },
+          "mbpp": {
+            "total": 974,
+            "correct": 486,
+            "truncated": 7,
+            "mean_completion_tokens": 152.6642710472279,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "fcc87d30bb5526c2a8d804a5070c3c6dc0daa0e5550a2d4a8eab44db794e39ca"
+          },
+          "humaneval": {
+            "total": 164,
+            "correct": 90,
+            "truncated": 22,
+            "mean_completion_tokens": 419.4878048780488,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "2eed38e9f9c98397c5ffd9d11dc9238c47cdc836506e40a2f8ffd8c5ac0f69f0"
+          },
+          "livecodebench": {
+            "total": 374,
+            "correct": 44,
+            "truncated": 68,
+            "mean_completion_tokens": 449.61229946524065,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "d187ac69e573405c4cd91be85cbb5c1bd26ace990e7e45dfb9aed8b28815a9be"
+          },
+          "aime24": {
+            "total": 30,
+            "correct": 3,
+            "truncated": 4,
+            "mean_completion_tokens": 1367.8666666666666,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "45159fdb8fecf44f4670618728054d6d70790a01f68162ce5a5d8ef9b33a2742"
+          },
+          "aime25": {
+            "total": 30,
+            "correct": 1,
+            "truncated": 6,
+            "mean_completion_tokens": 1496.3333333333333,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "465700d3df4d09840990c58a09f4e925f1ad345e9515dee859cff1efa30c584c"
+          },
+          "amc23": {
+            "total": 40,
+            "correct": 13,
+            "truncated": 4,
+            "mean_completion_tokens": 1105.675,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "446edd7395c8e5bd2d18f8053a4cdd932bb156877a3c7d593d34475475d9247f"
+          }
+        },
+        "aggregates": {
+          "math": {
+            "correct": 1394,
+            "total": 1919,
+            "truncated": 56,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0
+          },
+          "code": {
+            "correct": 620,
+            "total": 1512,
+            "truncated": 97,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0
+          },
+          "all": {
+            "correct": 2014,
+            "total": 3431,
+            "truncated": 153,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0
+          }
+        }
+      },
+      "four_then_eight": {
+        "selection": {
+          "step": 100,
+          "checkpoint": "storage/mopd_outputs/math-grpo80-four-then-eight-3036-20261129/checkpoints/global_step_100/actor",
+          "validation_correct": 153,
+          "validation_sha256": "e3c85146a4d8a676fd3c289b527d373b36fc145c6798bbbe3c99b4e054df366c",
+          "updates": 100
+        },
+        "directory": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/benchmark/four_then_eight/step-100/eightbench",
+        "benchmarks": {
+          "gsm8k": {
+            "total": 1319,
+            "correct": 1096,
+            "truncated": 4,
+            "mean_completion_tokens": 323.9969673995451,
+            "gained_vs_fixed8": 72,
+            "lost_vs_fixed8": 51,
+            "paired_exact_pvalue": 0.07090166737501423,
+            "raw_sha256": "95288e8e9ece37cbb2e498677b919464ab76a88a38b0cc3005e8defba7d2123b"
+          },
+          "math-500": {
+            "total": 500,
+            "correct": 299,
+            "truncated": 36,
+            "mean_completion_tokens": 684.74,
+            "gained_vs_fixed8": 39,
+            "lost_vs_fixed8": 42,
+            "paired_exact_pvalue": 0.8243132151052077,
+            "raw_sha256": "66579929034ef58c940d1de13c455e2f993c8821369bff8d297d45c64b369c9b"
+          },
+          "mbpp": {
+            "total": 974,
+            "correct": 484,
+            "truncated": 5,
+            "mean_completion_tokens": 145.63141683778235,
+            "gained_vs_fixed8": 10,
+            "lost_vs_fixed8": 12,
+            "paired_exact_pvalue": 0.8318119049072266,
+            "raw_sha256": "fd9890d3933ae9ca0ad05523bda0619d4a7ad4863b16b0242bde459579cb19a0"
+          },
+          "humaneval": {
+            "total": 164,
+            "correct": 84,
+            "truncated": 27,
+            "mean_completion_tokens": 480.1341463414634,
+            "gained_vs_fixed8": 2,
+            "lost_vs_fixed8": 8,
+            "paired_exact_pvalue": 0.109375,
+            "raw_sha256": "673db6d4705afaef7d594fa8ac87cfd26469a8794a2a067d02cafd24b2d26675"
+          },
+          "livecodebench": {
+            "total": 374,
+            "correct": 42,
+            "truncated": 72,
+            "mean_completion_tokens": 474.3582887700535,
+            "gained_vs_fixed8": 1,
+            "lost_vs_fixed8": 3,
+            "paired_exact_pvalue": 0.625,
+            "raw_sha256": "72999dc789655b120b108669ef870f0a304a2f57a473bde611cc541577ae7298"
+          },
+          "aime24": {
+            "total": 30,
+            "correct": 1,
+            "truncated": 6,
+            "mean_completion_tokens": 1562.8,
+            "gained_vs_fixed8": 1,
+            "lost_vs_fixed8": 3,
+            "paired_exact_pvalue": 0.625,
+            "raw_sha256": "aace17254563bedd0beb965d3de8244029232afe7b326f6811563a3bcf566287"
+          },
+          "aime25": {
+            "total": 30,
+            "correct": 1,
+            "truncated": 4,
+            "mean_completion_tokens": 1264.8,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "6607a8925b788f31529c56f17197768077e9a3a762ba01cbddce5a9d7001a256"
+          },
+          "amc23": {
+            "total": 40,
+            "correct": 13,
+            "truncated": 5,
+            "mean_completion_tokens": 1155,
+            "gained_vs_fixed8": 4,
+            "lost_vs_fixed8": 4,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "fbda034ef3fa3510f3c791903764f88742c25bc67eccfdf1a3aff3233070006c"
+          }
+        },
+        "aggregates": {
+          "math": {
+            "correct": 1410,
+            "total": 1919,
+            "truncated": 55,
+            "gained_vs_fixed8": 116,
+            "lost_vs_fixed8": 100,
+            "paired_exact_pvalue": 0.3074274987279483
+          },
+          "code": {
+            "correct": 610,
+            "total": 1512,
+            "truncated": 104,
+            "gained_vs_fixed8": 13,
+            "lost_vs_fixed8": 23,
+            "paired_exact_pvalue": 0.13249816396273673
+          },
+          "all": {
+            "correct": 2020,
+            "total": 3431,
+            "truncated": 159,
+            "gained_vs_fixed8": 129,
+            "lost_vs_fixed8": 123,
+            "paired_exact_pvalue": 0.7528558242758772
+          }
+        }
+      },
+      "token": {
+        "selection": {
+          "step": 100,
+          "checkpoint": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/token/checkpoints/global_step_100/actor",
+          "validation_correct": 157,
+          "validation_sha256": "f1126ff8dab2726d90d37c47a11099c06d39bccb34556acb1003615579adf191",
+          "updates": 100
+        },
+        "directory": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/benchmark/token/step-100/eightbench",
+        "benchmarks": {
+          "gsm8k": {
+            "total": 1319,
+            "correct": 1084,
+            "truncated": 4,
+            "mean_completion_tokens": 317.89310083396515,
+            "gained_vs_fixed8": 64,
+            "lost_vs_fixed8": 55,
+            "paired_exact_pvalue": 0.46348817662276415,
+            "raw_sha256": "9672baf17061bf9119c8d32e14adcb6858a5c76e971f1a7317bd482a2c63ecef"
+          },
+          "math-500": {
+            "total": 500,
+            "correct": 306,
+            "truncated": 28,
+            "mean_completion_tokens": 682.694,
+            "gained_vs_fixed8": 38,
+            "lost_vs_fixed8": 34,
+            "paired_exact_pvalue": 0.723948145746914,
+            "raw_sha256": "de5076944eccc44d883467685c78f56fd98abd29afaf9d6cc03aa087b23b9a34"
+          },
+          "mbpp": {
+            "total": 974,
+            "correct": 482,
+            "truncated": 8,
+            "mean_completion_tokens": 152.064681724846,
+            "gained_vs_fixed8": 14,
+            "lost_vs_fixed8": 18,
+            "paired_exact_pvalue": 0.5966148958541453,
+            "raw_sha256": "f9f06b7908d6859661219f4310d241b9f8ad150171fa4c6006f02879fded0e75"
+          },
+          "humaneval": {
+            "total": 164,
+            "correct": 89,
+            "truncated": 23,
+            "mean_completion_tokens": 436.2012195121951,
+            "gained_vs_fixed8": 4,
+            "lost_vs_fixed8": 5,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "eeb9ab9841f36537df852204ab912da3262a338002b9a2e3690a096b8b3cc0a5"
+          },
+          "livecodebench": {
+            "total": 374,
+            "correct": 41,
+            "truncated": 67,
+            "mean_completion_tokens": 440.79411764705884,
+            "gained_vs_fixed8": 2,
+            "lost_vs_fixed8": 5,
+            "paired_exact_pvalue": 0.453125,
+            "raw_sha256": "1e0f976bc5967926c68c849dcc9e4cee19372e3ca575c8141c92c2e5c27384b6"
+          },
+          "aime24": {
+            "total": 30,
+            "correct": 5,
+            "truncated": 3,
+            "mean_completion_tokens": 1241.9666666666667,
+            "gained_vs_fixed8": 2,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 0.5,
+            "raw_sha256": "034ee82cc916280471778b8841532ffa99ad27b2d7be37c195f687d4ccfd2ead"
+          },
+          "aime25": {
+            "total": 30,
+            "correct": 0,
+            "truncated": 1,
+            "mean_completion_tokens": 969.0333333333333,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 1,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "becfbac431134e0e74f302f1cae5718b775e457c143cf157548a7634f78a98e6"
+          },
+          "amc23": {
+            "total": 40,
+            "correct": 11,
+            "truncated": 2,
+            "mean_completion_tokens": 989.975,
+            "gained_vs_fixed8": 2,
+            "lost_vs_fixed8": 4,
+            "paired_exact_pvalue": 0.6875,
+            "raw_sha256": "f00f37ec4fa321a95c05b43c346c3b24375f45a13d280dfd04e8227ecac5b16a"
+          }
+        },
+        "aggregates": {
+          "math": {
+            "correct": 1406,
+            "total": 1919,
+            "truncated": 38,
+            "gained_vs_fixed8": 106,
+            "lost_vs_fixed8": 94,
+            "paired_exact_pvalue": 0.436753489551329
+          },
+          "code": {
+            "correct": 612,
+            "total": 1512,
+            "truncated": 98,
+            "gained_vs_fixed8": 20,
+            "lost_vs_fixed8": 28,
+            "paired_exact_pvalue": 0.31232680747326924
+          },
+          "all": {
+            "correct": 2018,
+            "total": 3431,
+            "truncated": 136,
+            "gained_vs_fixed8": 126,
+            "lost_vs_fixed8": 122,
+            "paired_exact_pvalue": 0.8489658192454096
+          }
+        }
+      },
+      "overlong": {
+        "selection": {
+          "step": 100,
+          "checkpoint": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/overlong/checkpoints/global_step_100/actor",
+          "validation_correct": 156,
+          "validation_sha256": "f1fc69b0dfd6efbabdd9d87033015416b0c33a3ace0dae32ecb3bda9ceb89601",
+          "updates": 100
+        },
+        "directory": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/benchmark/overlong/step-100/eightbench",
+        "benchmarks": {
+          "gsm8k": {
+            "total": 1319,
+            "correct": 1090,
+            "truncated": 7,
+            "mean_completion_tokens": 322.8680818802123,
+            "gained_vs_fixed8": 80,
+            "lost_vs_fixed8": 65,
+            "paired_exact_pvalue": 0.2448835934437572,
+            "raw_sha256": "716fb2cf787dee46e8412eb1f7a832d359db93fd54b53845b972afe2001561ad"
+          },
+          "math-500": {
+            "total": 500,
+            "correct": 300,
+            "truncated": 30,
+            "mean_completion_tokens": 658.256,
+            "gained_vs_fixed8": 38,
+            "lost_vs_fixed8": 40,
+            "paired_exact_pvalue": 0.9099464518745243,
+            "raw_sha256": "de47e2baf19d922bcf2efceb48305e69ff924e5b51754f6d49b8efecbdf865ae"
+          },
+          "mbpp": {
+            "total": 974,
+            "correct": 486,
+            "truncated": 6,
+            "mean_completion_tokens": 149.41273100616016,
+            "gained_vs_fixed8": 11,
+            "lost_vs_fixed8": 11,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "382f31019f055158aa529e5050c07e15c3868c8285d7b155baa21b480d8fba0d"
+          },
+          "humaneval": {
+            "total": 164,
+            "correct": 89,
+            "truncated": 23,
+            "mean_completion_tokens": 435.0426829268293,
+            "gained_vs_fixed8": 2,
+            "lost_vs_fixed8": 3,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "331767d4794053e4b9a2a8f00e6fc69f97bbe9db8dea8d65037db05b63b5fe6b"
+          },
+          "livecodebench": {
+            "total": 374,
+            "correct": 44,
+            "truncated": 74,
+            "mean_completion_tokens": 476.1336898395722,
+            "gained_vs_fixed8": 3,
+            "lost_vs_fixed8": 3,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "35a9361f14b1cd59a0972cf8f19eb675025b06dd370f4e6b8c19c6f5a3fe269e"
+          },
+          "aime24": {
+            "total": 30,
+            "correct": 4,
+            "truncated": 5,
+            "mean_completion_tokens": 1490.2333333333333,
+            "gained_vs_fixed8": 2,
+            "lost_vs_fixed8": 1,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "4a82ce7fa3e22e7c274f0dd1a1e408e3b69df9976ae60b1ea44421a65c5f05ca"
+          },
+          "aime25": {
+            "total": 30,
+            "correct": 1,
+            "truncated": 1,
+            "mean_completion_tokens": 950.2666666666667,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "d76d5faed396449759b5da57f071e46e55eb5b6e22acc4fe1a1f05ea9fb0fc41"
+          },
+          "amc23": {
+            "total": 40,
+            "correct": 14,
+            "truncated": 2,
+            "mean_completion_tokens": 954.2,
+            "gained_vs_fixed8": 4,
+            "lost_vs_fixed8": 3,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "65c87ec762720e742a81e345bcad13b788038bcad3e0cf05719d812fa831c721"
+          }
+        },
+        "aggregates": {
+          "math": {
+            "correct": 1409,
+            "total": 1919,
+            "truncated": 45,
+            "gained_vs_fixed8": 124,
+            "lost_vs_fixed8": 109,
+            "paired_exact_pvalue": 0.3590816087705513
+          },
+          "code": {
+            "correct": 619,
+            "total": 1512,
+            "truncated": 103,
+            "gained_vs_fixed8": 16,
+            "lost_vs_fixed8": 17,
+            "paired_exact_pvalue": 1.0
+          },
+          "all": {
+            "correct": 2028,
+            "total": 3431,
+            "truncated": 148,
+            "gained_vs_fixed8": 140,
+            "lost_vs_fixed8": 126,
+            "paired_exact_pvalue": 0.4254575716579435
+          }
+        }
+      },
+      "both": {
+        "selection": {
+          "step": 100,
+          "checkpoint": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/both/checkpoints/global_step_100/actor",
+          "validation_correct": 156,
+          "validation_sha256": "7c3ec77f89a94efa398ce7f7a239947e87df94683b11488c1630f46fa0790271",
+          "updates": 100
+        },
+        "directory": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/benchmark/both/step-100/eightbench",
+        "benchmarks": {
+          "gsm8k": {
+            "total": 1319,
+            "correct": 1089,
+            "truncated": 4,
+            "mean_completion_tokens": 317.7778620166793,
+            "gained_vs_fixed8": 75,
+            "lost_vs_fixed8": 61,
+            "paired_exact_pvalue": 0.2648929904058214,
+            "raw_sha256": "4e1f43e034ad8da39a6783eacdb1640efced9af7fa2339af6df4765fc89c5cf9"
+          },
+          "math-500": {
+            "total": 500,
+            "correct": 301,
+            "truncated": 32,
+            "mean_completion_tokens": 663.558,
+            "gained_vs_fixed8": 37,
+            "lost_vs_fixed8": 38,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "4021c095f610c3126b1d86d2ebce785fedc7c2f75742b5fbfc99c267c1d7d68f"
+          },
+          "mbpp": {
+            "total": 974,
+            "correct": 485,
+            "truncated": 8,
+            "mean_completion_tokens": 150.2710472279261,
+            "gained_vs_fixed8": 11,
+            "lost_vs_fixed8": 12,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "f80b7aa9c1bf914f4f541d526b532921fbe57235736b32559376dcbb3c7b7850"
+          },
+          "humaneval": {
+            "total": 164,
+            "correct": 86,
+            "truncated": 24,
+            "mean_completion_tokens": 443.2134146341463,
+            "gained_vs_fixed8": 5,
+            "lost_vs_fixed8": 9,
+            "paired_exact_pvalue": 0.4239501953125,
+            "raw_sha256": "10e61aec116434c1a6d5ee31e2e9a993542c2b95beb46371569baff1b5512364"
+          },
+          "livecodebench": {
+            "total": 374,
+            "correct": 44,
+            "truncated": 69,
+            "mean_completion_tokens": 445.7566844919786,
+            "gained_vs_fixed8": 4,
+            "lost_vs_fixed8": 4,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "19d474dc724aa8d461a8ba555bd2804c8abf7b13e0ae978dfda4106d0b5177a5"
+          },
+          "aime24": {
+            "total": 30,
+            "correct": 3,
+            "truncated": 5,
+            "mean_completion_tokens": 1406.6,
+            "gained_vs_fixed8": 2,
+            "lost_vs_fixed8": 2,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "7c65ca509a774503f36aeb7ef276f992ff6606f132288cbc33884858251f7183"
+          },
+          "aime25": {
+            "total": 30,
+            "correct": 1,
+            "truncated": 4,
+            "mean_completion_tokens": 1283.3666666666666,
+            "gained_vs_fixed8": 1,
+            "lost_vs_fixed8": 1,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "8d3d83c0836e636147deb85cd15c275595319189bc35de98db5b332b12420c8f"
+          },
+          "amc23": {
+            "total": 40,
+            "correct": 14,
+            "truncated": 3,
+            "mean_completion_tokens": 998.8,
+            "gained_vs_fixed8": 4,
+            "lost_vs_fixed8": 3,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "397e836e525c8d887afbff4721b3ccb374353434501cf7b6ecb4761764d296c8"
+          }
+        },
+        "aggregates": {
+          "math": {
+            "correct": 1408,
+            "total": 1919,
+            "truncated": 48,
+            "gained_vs_fixed8": 119,
+            "lost_vs_fixed8": 105,
+            "paired_exact_pvalue": 0.38511100043646007
+          },
+          "code": {
+            "correct": 615,
+            "total": 1512,
+            "truncated": 101,
+            "gained_vs_fixed8": 20,
+            "lost_vs_fixed8": 25,
+            "paired_exact_pvalue": 0.5514843298025198
+          },
+          "all": {
+            "correct": 2023,
+            "total": 3431,
+            "truncated": 149,
+            "gained_vs_fixed8": 139,
+            "lost_vs_fixed8": 130,
+            "paired_exact_pvalue": 0.6257959069947966
+          }
+        }
+      }
+    },
+    "best": {
+      "fixed8": {
+        "selection": {
+          "step": 100,
+          "checkpoint": "archive/mopd_weights/math-grpo80-fixed8-replay-3000-20261123-checkpoints/global_step_100/actor",
+          "validation_correct": 156,
+          "validation_sha256": "6cb0c41fde35e858e52351db8cab8159a88b948f200635846ce599284ee64149",
+          "updates": 100
+        },
+        "directory": "storage/mopd_outputs/math-grpo80-replay-step100-eightbench-20261124/step-100-eightbench",
+        "benchmarks": {
+          "gsm8k": {
+            "total": 1319,
+            "correct": 1075,
+            "truncated": 9,
+            "mean_completion_tokens": 336.800606520091,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "bcb598477aacf71f336b1ca185420df189a4105f107288f961d8280e33e5bff1"
+          },
+          "math-500": {
+            "total": 500,
+            "correct": 302,
+            "truncated": 33,
+            "mean_completion_tokens": 702.75,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "bfce24fbc6d6628523d6e22f00bd7469e49d436b1d7779cc9b480fde4f0f7001"
+          },
+          "mbpp": {
+            "total": 974,
+            "correct": 486,
+            "truncated": 7,
+            "mean_completion_tokens": 152.6642710472279,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "fcc87d30bb5526c2a8d804a5070c3c6dc0daa0e5550a2d4a8eab44db794e39ca"
+          },
+          "humaneval": {
+            "total": 164,
+            "correct": 90,
+            "truncated": 22,
+            "mean_completion_tokens": 419.4878048780488,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "2eed38e9f9c98397c5ffd9d11dc9238c47cdc836506e40a2f8ffd8c5ac0f69f0"
+          },
+          "livecodebench": {
+            "total": 374,
+            "correct": 44,
+            "truncated": 68,
+            "mean_completion_tokens": 449.61229946524065,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "d187ac69e573405c4cd91be85cbb5c1bd26ace990e7e45dfb9aed8b28815a9be"
+          },
+          "aime24": {
+            "total": 30,
+            "correct": 3,
+            "truncated": 4,
+            "mean_completion_tokens": 1367.8666666666666,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "45159fdb8fecf44f4670618728054d6d70790a01f68162ce5a5d8ef9b33a2742"
+          },
+          "aime25": {
+            "total": 30,
+            "correct": 1,
+            "truncated": 6,
+            "mean_completion_tokens": 1496.3333333333333,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "465700d3df4d09840990c58a09f4e925f1ad345e9515dee859cff1efa30c584c"
+          },
+          "amc23": {
+            "total": 40,
+            "correct": 13,
+            "truncated": 4,
+            "mean_completion_tokens": 1105.675,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "446edd7395c8e5bd2d18f8053a4cdd932bb156877a3c7d593d34475475d9247f"
+          }
+        },
+        "aggregates": {
+          "math": {
+            "correct": 1394,
+            "total": 1919,
+            "truncated": 56,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0
+          },
+          "code": {
+            "correct": 620,
+            "total": 1512,
+            "truncated": 97,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0
+          },
+          "all": {
+            "correct": 2014,
+            "total": 3431,
+            "truncated": 153,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0
+          }
+        }
+      },
+      "four_then_eight": {
+        "selection": {
+          "step": 50,
+          "checkpoint": "storage/mopd_outputs/math-grpo80-four-then-eight-3036-20261129/checkpoints/global_step_50/actor",
+          "validation_correct": 155,
+          "validation_sha256": "105cc7afb5cb9ce588eca8abdffa16094b787dacd6aa6a0768cbc82eb7b016ef",
+          "updates": 100
+        },
+        "directory": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/benchmark/four_then_eight/step-50/eightbench",
+        "benchmarks": {
+          "gsm8k": {
+            "total": 1319,
+            "correct": 1094,
+            "truncated": 4,
+            "mean_completion_tokens": 317.63002274450344,
+            "gained_vs_fixed8": 70,
+            "lost_vs_fixed8": 51,
+            "paired_exact_pvalue": 0.10136765353309228,
+            "raw_sha256": "614ed87e09fe6f98da0e94a6857b6303f5e9ce37571d7040818d10590841b31f"
+          },
+          "math-500": {
+            "total": 500,
+            "correct": 308,
+            "truncated": 29,
+            "mean_completion_tokens": 664.596,
+            "gained_vs_fixed8": 39,
+            "lost_vs_fixed8": 33,
+            "paired_exact_pvalue": 0.5559977177609708,
+            "raw_sha256": "1fd7be9d4c9fab30c61ca95b0400f4804336afc13b6990510f7d47861bce26fd"
+          },
+          "mbpp": {
+            "total": 974,
+            "correct": 486,
+            "truncated": 5,
+            "mean_completion_tokens": 145.90862422997947,
+            "gained_vs_fixed8": 10,
+            "lost_vs_fixed8": 10,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "7b15e24c2b2b07cdc91af4b6a7687d4b9af0511fdcb0a31ec7e260ee09c8c841"
+          },
+          "humaneval": {
+            "total": 164,
+            "correct": 87,
+            "truncated": 22,
+            "mean_completion_tokens": 423.469512195122,
+            "gained_vs_fixed8": 1,
+            "lost_vs_fixed8": 4,
+            "paired_exact_pvalue": 0.375,
+            "raw_sha256": "5fc13588fc8d7609559f58224f7a444ded3709fb80fa369329c4b7015e3259a1"
+          },
+          "livecodebench": {
+            "total": 374,
+            "correct": 43,
+            "truncated": 70,
+            "mean_completion_tokens": 463.04545454545456,
+            "gained_vs_fixed8": 1,
+            "lost_vs_fixed8": 2,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "cc101e98034c042873c3f4cb01d7eee7deb0f63c8f289b3012ef2fcc62defbf8"
+          },
+          "aime24": {
+            "total": 30,
+            "correct": 1,
+            "truncated": 5,
+            "mean_completion_tokens": 1421.6666666666667,
+            "gained_vs_fixed8": 1,
+            "lost_vs_fixed8": 3,
+            "paired_exact_pvalue": 0.625,
+            "raw_sha256": "14b1250acede7045c97ff7805c25b04489a6781bd2310c8a4958826e152f39a8"
+          },
+          "aime25": {
+            "total": 30,
+            "correct": 1,
+            "truncated": 2,
+            "mean_completion_tokens": 1165.5,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "991c8934e751235bf4359a06de375b135de49fcc045f3ee6c5d2847507a6fecd"
+          },
+          "amc23": {
+            "total": 40,
+            "correct": 14,
+            "truncated": 3,
+            "mean_completion_tokens": 995.75,
+            "gained_vs_fixed8": 4,
+            "lost_vs_fixed8": 3,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "dc69fe872bbdc3b05ab74986b41b0861dce2518ae5e4456c0e334e060b88626a"
+          }
+        },
+        "aggregates": {
+          "math": {
+            "correct": 1418,
+            "total": 1919,
+            "truncated": 43,
+            "gained_vs_fixed8": 114,
+            "lost_vs_fixed8": 90,
+            "paired_exact_pvalue": 0.10709882141588893
+          },
+          "code": {
+            "correct": 616,
+            "total": 1512,
+            "truncated": 97,
+            "gained_vs_fixed8": 12,
+            "lost_vs_fixed8": 16,
+            "paired_exact_pvalue": 0.5715881884098053
+          },
+          "all": {
+            "correct": 2034,
+            "total": 3431,
+            "truncated": 140,
+            "gained_vs_fixed8": 126,
+            "lost_vs_fixed8": 106,
+            "paired_exact_pvalue": 0.21215615907855717
+          }
+        }
+      },
+      "token": {
+        "selection": {
+          "step": 100,
+          "checkpoint": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/token/checkpoints/global_step_100/actor",
+          "validation_correct": 157,
+          "validation_sha256": "f1126ff8dab2726d90d37c47a11099c06d39bccb34556acb1003615579adf191",
+          "updates": 100
+        },
+        "directory": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/benchmark/token/step-100/eightbench",
+        "benchmarks": {
+          "gsm8k": {
+            "total": 1319,
+            "correct": 1084,
+            "truncated": 4,
+            "mean_completion_tokens": 317.89310083396515,
+            "gained_vs_fixed8": 64,
+            "lost_vs_fixed8": 55,
+            "paired_exact_pvalue": 0.46348817662276415,
+            "raw_sha256": "9672baf17061bf9119c8d32e14adcb6858a5c76e971f1a7317bd482a2c63ecef"
+          },
+          "math-500": {
+            "total": 500,
+            "correct": 306,
+            "truncated": 28,
+            "mean_completion_tokens": 682.694,
+            "gained_vs_fixed8": 38,
+            "lost_vs_fixed8": 34,
+            "paired_exact_pvalue": 0.723948145746914,
+            "raw_sha256": "de5076944eccc44d883467685c78f56fd98abd29afaf9d6cc03aa087b23b9a34"
+          },
+          "mbpp": {
+            "total": 974,
+            "correct": 482,
+            "truncated": 8,
+            "mean_completion_tokens": 152.064681724846,
+            "gained_vs_fixed8": 14,
+            "lost_vs_fixed8": 18,
+            "paired_exact_pvalue": 0.5966148958541453,
+            "raw_sha256": "f9f06b7908d6859661219f4310d241b9f8ad150171fa4c6006f02879fded0e75"
+          },
+          "humaneval": {
+            "total": 164,
+            "correct": 89,
+            "truncated": 23,
+            "mean_completion_tokens": 436.2012195121951,
+            "gained_vs_fixed8": 4,
+            "lost_vs_fixed8": 5,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "eeb9ab9841f36537df852204ab912da3262a338002b9a2e3690a096b8b3cc0a5"
+          },
+          "livecodebench": {
+            "total": 374,
+            "correct": 41,
+            "truncated": 67,
+            "mean_completion_tokens": 440.79411764705884,
+            "gained_vs_fixed8": 2,
+            "lost_vs_fixed8": 5,
+            "paired_exact_pvalue": 0.453125,
+            "raw_sha256": "1e0f976bc5967926c68c849dcc9e4cee19372e3ca575c8141c92c2e5c27384b6"
+          },
+          "aime24": {
+            "total": 30,
+            "correct": 5,
+            "truncated": 3,
+            "mean_completion_tokens": 1241.9666666666667,
+            "gained_vs_fixed8": 2,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 0.5,
+            "raw_sha256": "034ee82cc916280471778b8841532ffa99ad27b2d7be37c195f687d4ccfd2ead"
+          },
+          "aime25": {
+            "total": 30,
+            "correct": 0,
+            "truncated": 1,
+            "mean_completion_tokens": 969.0333333333333,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 1,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "becfbac431134e0e74f302f1cae5718b775e457c143cf157548a7634f78a98e6"
+          },
+          "amc23": {
+            "total": 40,
+            "correct": 11,
+            "truncated": 2,
+            "mean_completion_tokens": 989.975,
+            "gained_vs_fixed8": 2,
+            "lost_vs_fixed8": 4,
+            "paired_exact_pvalue": 0.6875,
+            "raw_sha256": "f00f37ec4fa321a95c05b43c346c3b24375f45a13d280dfd04e8227ecac5b16a"
+          }
+        },
+        "aggregates": {
+          "math": {
+            "correct": 1406,
+            "total": 1919,
+            "truncated": 38,
+            "gained_vs_fixed8": 106,
+            "lost_vs_fixed8": 94,
+            "paired_exact_pvalue": 0.436753489551329
+          },
+          "code": {
+            "correct": 612,
+            "total": 1512,
+            "truncated": 98,
+            "gained_vs_fixed8": 20,
+            "lost_vs_fixed8": 28,
+            "paired_exact_pvalue": 0.31232680747326924
+          },
+          "all": {
+            "correct": 2018,
+            "total": 3431,
+            "truncated": 136,
+            "gained_vs_fixed8": 126,
+            "lost_vs_fixed8": 122,
+            "paired_exact_pvalue": 0.8489658192454096
+          }
+        }
+      },
+      "overlong": {
+        "selection": {
+          "step": 100,
+          "checkpoint": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/overlong/checkpoints/global_step_100/actor",
+          "validation_correct": 156,
+          "validation_sha256": "f1fc69b0dfd6efbabdd9d87033015416b0c33a3ace0dae32ecb3bda9ceb89601",
+          "updates": 100
+        },
+        "directory": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/benchmark/overlong/step-100/eightbench",
+        "benchmarks": {
+          "gsm8k": {
+            "total": 1319,
+            "correct": 1090,
+            "truncated": 7,
+            "mean_completion_tokens": 322.8680818802123,
+            "gained_vs_fixed8": 80,
+            "lost_vs_fixed8": 65,
+            "paired_exact_pvalue": 0.2448835934437572,
+            "raw_sha256": "716fb2cf787dee46e8412eb1f7a832d359db93fd54b53845b972afe2001561ad"
+          },
+          "math-500": {
+            "total": 500,
+            "correct": 300,
+            "truncated": 30,
+            "mean_completion_tokens": 658.256,
+            "gained_vs_fixed8": 38,
+            "lost_vs_fixed8": 40,
+            "paired_exact_pvalue": 0.9099464518745243,
+            "raw_sha256": "de47e2baf19d922bcf2efceb48305e69ff924e5b51754f6d49b8efecbdf865ae"
+          },
+          "mbpp": {
+            "total": 974,
+            "correct": 486,
+            "truncated": 6,
+            "mean_completion_tokens": 149.41273100616016,
+            "gained_vs_fixed8": 11,
+            "lost_vs_fixed8": 11,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "382f31019f055158aa529e5050c07e15c3868c8285d7b155baa21b480d8fba0d"
+          },
+          "humaneval": {
+            "total": 164,
+            "correct": 89,
+            "truncated": 23,
+            "mean_completion_tokens": 435.0426829268293,
+            "gained_vs_fixed8": 2,
+            "lost_vs_fixed8": 3,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "331767d4794053e4b9a2a8f00e6fc69f97bbe9db8dea8d65037db05b63b5fe6b"
+          },
+          "livecodebench": {
+            "total": 374,
+            "correct": 44,
+            "truncated": 74,
+            "mean_completion_tokens": 476.1336898395722,
+            "gained_vs_fixed8": 3,
+            "lost_vs_fixed8": 3,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "35a9361f14b1cd59a0972cf8f19eb675025b06dd370f4e6b8c19c6f5a3fe269e"
+          },
+          "aime24": {
+            "total": 30,
+            "correct": 4,
+            "truncated": 5,
+            "mean_completion_tokens": 1490.2333333333333,
+            "gained_vs_fixed8": 2,
+            "lost_vs_fixed8": 1,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "4a82ce7fa3e22e7c274f0dd1a1e408e3b69df9976ae60b1ea44421a65c5f05ca"
+          },
+          "aime25": {
+            "total": 30,
+            "correct": 1,
+            "truncated": 1,
+            "mean_completion_tokens": 950.2666666666667,
+            "gained_vs_fixed8": 0,
+            "lost_vs_fixed8": 0,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "d76d5faed396449759b5da57f071e46e55eb5b6e22acc4fe1a1f05ea9fb0fc41"
+          },
+          "amc23": {
+            "total": 40,
+            "correct": 14,
+            "truncated": 2,
+            "mean_completion_tokens": 954.2,
+            "gained_vs_fixed8": 4,
+            "lost_vs_fixed8": 3,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "65c87ec762720e742a81e345bcad13b788038bcad3e0cf05719d812fa831c721"
+          }
+        },
+        "aggregates": {
+          "math": {
+            "correct": 1409,
+            "total": 1919,
+            "truncated": 45,
+            "gained_vs_fixed8": 124,
+            "lost_vs_fixed8": 109,
+            "paired_exact_pvalue": 0.3590816087705513
+          },
+          "code": {
+            "correct": 619,
+            "total": 1512,
+            "truncated": 103,
+            "gained_vs_fixed8": 16,
+            "lost_vs_fixed8": 17,
+            "paired_exact_pvalue": 1.0
+          },
+          "all": {
+            "correct": 2028,
+            "total": 3431,
+            "truncated": 148,
+            "gained_vs_fixed8": 140,
+            "lost_vs_fixed8": 126,
+            "paired_exact_pvalue": 0.4254575716579435
+          }
+        }
+      },
+      "both": {
+        "selection": {
+          "step": 100,
+          "checkpoint": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/both/checkpoints/global_step_100/actor",
+          "validation_correct": 156,
+          "validation_sha256": "7c3ec77f89a94efa398ce7f7a239947e87df94683b11488c1630f46fa0790271",
+          "updates": 100
+        },
+        "directory": "storage/mopd_outputs/math-grpo80-dapo-ablation-3036-20261129/benchmark/both/step-100/eightbench",
+        "benchmarks": {
+          "gsm8k": {
+            "total": 1319,
+            "correct": 1089,
+            "truncated": 4,
+            "mean_completion_tokens": 317.7778620166793,
+            "gained_vs_fixed8": 75,
+            "lost_vs_fixed8": 61,
+            "paired_exact_pvalue": 0.2648929904058214,
+            "raw_sha256": "4e1f43e034ad8da39a6783eacdb1640efced9af7fa2339af6df4765fc89c5cf9"
+          },
+          "math-500": {
+            "total": 500,
+            "correct": 301,
+            "truncated": 32,
+            "mean_completion_tokens": 663.558,
+            "gained_vs_fixed8": 37,
+            "lost_vs_fixed8": 38,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "4021c095f610c3126b1d86d2ebce785fedc7c2f75742b5fbfc99c267c1d7d68f"
+          },
+          "mbpp": {
+            "total": 974,
+            "correct": 485,
+            "truncated": 8,
+            "mean_completion_tokens": 150.2710472279261,
+            "gained_vs_fixed8": 11,
+            "lost_vs_fixed8": 12,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "f80b7aa9c1bf914f4f541d526b532921fbe57235736b32559376dcbb3c7b7850"
+          },
+          "humaneval": {
+            "total": 164,
+            "correct": 86,
+            "truncated": 24,
+            "mean_completion_tokens": 443.2134146341463,
+            "gained_vs_fixed8": 5,
+            "lost_vs_fixed8": 9,
+            "paired_exact_pvalue": 0.4239501953125,
+            "raw_sha256": "10e61aec116434c1a6d5ee31e2e9a993542c2b95beb46371569baff1b5512364"
+          },
+          "livecodebench": {
+            "total": 374,
+            "correct": 44,
+            "truncated": 69,
+            "mean_completion_tokens": 445.7566844919786,
+            "gained_vs_fixed8": 4,
+            "lost_vs_fixed8": 4,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "19d474dc724aa8d461a8ba555bd2804c8abf7b13e0ae978dfda4106d0b5177a5"
+          },
+          "aime24": {
+            "total": 30,
+            "correct": 3,
+            "truncated": 5,
+            "mean_completion_tokens": 1406.6,
+            "gained_vs_fixed8": 2,
+            "lost_vs_fixed8": 2,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "7c65ca509a774503f36aeb7ef276f992ff6606f132288cbc33884858251f7183"
+          },
+          "aime25": {
+            "total": 30,
+            "correct": 1,
+            "truncated": 4,
+            "mean_completion_tokens": 1283.3666666666666,
+            "gained_vs_fixed8": 1,
+            "lost_vs_fixed8": 1,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "8d3d83c0836e636147deb85cd15c275595319189bc35de98db5b332b12420c8f"
+          },
+          "amc23": {
+            "total": 40,
+            "correct": 14,
+            "truncated": 3,
+            "mean_completion_tokens": 998.8,
+            "gained_vs_fixed8": 4,
+            "lost_vs_fixed8": 3,
+            "paired_exact_pvalue": 1.0,
+            "raw_sha256": "397e836e525c8d887afbff4721b3ccb374353434501cf7b6ecb4761764d296c8"
+          }
+        },
+        "aggregates": {
+          "math": {
+            "correct": 1408,
+            "total": 1919,
+            "truncated": 48,
+            "gained_vs_fixed8": 119,
+            "lost_vs_fixed8": 105,
+            "paired_exact_pvalue": 0.38511100043646007
+          },
+          "code": {
+            "correct": 615,
+            "total": 1512,
+            "truncated": 101,
+            "gained_vs_fixed8": 20,
+            "lost_vs_fixed8": 25,
+            "paired_exact_pvalue": 0.5514843298025198
+          },
+          "all": {
+            "correct": 2023,
+            "total": 3431,
+            "truncated": 149,
+            "gained_vs_fixed8": 139,
+            "lost_vs_fixed8": 130,
+            "paired_exact_pvalue": 0.6257959069947966
+          }
+        }
+      }
+    }
+  },
+  "unique_checkpoints": 6
+}

@@ -1,0 +1,14 @@
+{
+  "global_step": 500,
+  "domains": {
+    "math": {
+      "n": 500,
+      "mean_score": 0.346
+    },
+    "code": {
+      "n": 400,
+      "mean_score": 0.6725
+    }
+  },
+  "grader_errors": 0
+}

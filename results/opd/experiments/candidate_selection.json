@@ -1,0 +1,188 @@
+{
+  "n": 120,
+  "draws": 960,
+  "selections": {
+    "first": {
+      "n": 120,
+      "correct": 62,
+      "natural_correct": 62,
+      "natural_correct512": 31,
+      "mean_selected_len": 668.3916666666667
+    },
+    "shortest": {
+      "n": 120,
+      "correct": 58,
+      "natural_correct": 58,
+      "natural_correct512": 46,
+      "mean_selected_len": 424.09166666666664
+    },
+    "shortest_natural_extractable": {
+      "n": 120,
+      "correct": 60,
+      "natural_correct": 60,
+      "natural_correct512": 47,
+      "mean_selected_len": 425.9916666666667
+    },
+    "vote": {
+      "n": 120,
+      "correct": 88,
+      "natural_correct": 88,
+      "natural_correct512": 39,
+      "mean_selected_len": 661.075
+    },
+    "student": {
+      "n": 120,
+      "correct": 68,
+      "natural_correct": 68,
+      "natural_correct512": 30,
+      "mean_selected_len": 773.8666666666667
+    },
+    "student_natural_extractable": {
+      "n": 120,
+      "correct": 73,
+      "natural_correct": 73,
+      "natural_correct512": 33,
+      "mean_selected_len": 707.75
+    },
+    "teacher": {
+      "n": 120,
+      "correct": 63,
+      "natural_correct": 63,
+      "natural_correct512": 20,
+      "mean_selected_len": 906.7083333333334
+    },
+    "teacher_natural_extractable": {
+      "n": 120,
+      "correct": 67,
+      "natural_correct": 67,
+      "natural_correct512": 22,
+      "mean_selected_len": 834.3416666666667
+    },
+    "ratio": {
+      "n": 120,
+      "correct": 58,
+      "natural_correct": 58,
+      "natural_correct512": 17,
+      "mean_selected_len": 925.9583333333334
+    },
+    "ratio_natural_extractable": {
+      "n": 120,
+      "correct": 63,
+      "natural_correct": 63,
+      "natural_correct512": 19,
+      "mean_selected_len": 842.5416666666666
+    },
+    "teacher_sum": {
+      "n": 120,
+      "correct": 83,
+      "natural_correct": 83,
+      "natural_correct512": 44,
+      "mean_selected_len": 535.0833333333334
+    },
+    "teacher_sum_natural_extractable": {
+      "n": 120,
+      "correct": 84,
+      "natural_correct": 84,
+      "natural_correct512": 45,
+      "mean_selected_len": 528.9833333333333
+    },
+    "teacher_after32": {
+      "n": 120,
+      "correct": 68,
+      "natural_correct": 68,
+      "natural_correct512": 24,
+      "mean_selected_len": 851.5083333333333
+    },
+    "teacher_after32_natural_extractable": {
+      "n": 120,
+      "correct": 71,
+      "natural_correct": 71,
+      "natural_correct512": 26,
+      "mean_selected_len": 787.0833333333334
+    },
+    "rank20_fraction": {
+      "n": 120,
+      "correct": 65,
+      "natural_correct": 65,
+      "natural_correct512": 30,
+      "mean_selected_len": 784.1583333333333
+    },
+    "rank20_fraction_natural_extractable": {
+      "n": 120,
+      "correct": 69,
+      "natural_correct": 69,
+      "natural_correct512": 32,
+      "mean_selected_len": 729.8583333333333
+    },
+    "bottom_decile": {
+      "n": 120,
+      "correct": 62,
+      "natural_correct": 62,
+      "natural_correct512": 19,
+      "mean_selected_len": 916.1916666666667
+    },
+    "bottom_decile_natural_extractable": {
+      "n": 120,
+      "correct": 66,
+      "natural_correct": 66,
+      "natural_correct512": 21,
+      "mean_selected_len": 842.1166666666667
+    },
+    "judge": {
+      "n": 120,
+      "correct": 96,
+      "natural_correct": 96,
+      "natural_correct512": 38,
+      "mean_selected_len": 638.1416666666667
+    },
+    "judge_natural_extractable": {
+      "n": 120,
+      "correct": 98,
+      "natural_correct": 98,
+      "natural_correct512": 40,
+      "mean_selected_len": 641.6
+    },
+    "judge_a": {
+      "n": 120,
+      "correct": 94,
+      "natural_correct": 94,
+      "natural_correct512": 37,
+      "mean_selected_len": 631.4666666666667
+    },
+    "judge_a_natural_extractable": {
+      "n": 120,
+      "correct": 96,
+      "natural_correct": 96,
+      "natural_correct512": 39,
+      "mean_selected_len": 632.1333333333333
+    },
+    "judge_b": {
+      "n": 120,
+      "correct": 96,
+      "natural_correct": 96,
+      "natural_correct512": 37,
+      "mean_selected_len": 655.2916666666666
+    },
+    "judge_b_natural_extractable": {
+      "n": 120,
+      "correct": 98,
+      "natural_correct": 98,
+      "natural_correct512": 39,
+      "mean_selected_len": 659.0166666666667
+    },
+    "vote_tie_judge": {
+      "n": 120,
+      "correct": 94,
+      "natural_correct": 94,
+      "natural_correct512": 37,
+      "mean_selected_len": 640.75
+    },
+    "oracle_shortest": {
+      "n": 120,
+      "correct": 113,
+      "natural_correct": 113,
+      "natural_correct512": 65,
+      "mean_selected_len": 511.84166666666664
+    }
+  }
+}

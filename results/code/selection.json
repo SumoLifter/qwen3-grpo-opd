@@ -1,0 +1,44 @@
+{
+  "training_finished_at": "2026-11-10T21:58:07+08:00",
+  "validation": {
+    "64": {
+      "correct": 283,
+      "total": 400,
+      "validation_file": "storage/mopd_outputs/code-grpo-binary-mixed-r2-20261109/training/validation/64.jsonl",
+      "validation_sha256": "7893b6a0d1b490f9a2ec1a30d8de2642f5245f5cb50ff72d14c280ea6d6fc6a4",
+      "actor": "storage/mopd_outputs/code-grpo-binary-mixed-r2-20261109/training/checkpoints/global_step_64/actor"
+    },
+    "128": {
+      "correct": 289,
+      "total": 400,
+      "validation_file": "storage/mopd_outputs/code-grpo-binary-mixed-r2-20261109/training/validation/128.jsonl",
+      "validation_sha256": "842fd80aede303aca16d4ebcda48a05838c662046cf5120326cfde66c01eda8f",
+      "actor": "storage/mopd_outputs/code-grpo-binary-mixed-r2-20261109/training/checkpoints/global_step_128/actor"
+    },
+    "192": {
+      "correct": 287,
+      "total": 400,
+      "validation_file": "storage/mopd_outputs/code-grpo-binary-mixed-r2-20261109/training/validation/192.jsonl",
+      "validation_sha256": "0d0196ec1487363f0bf4c7f20841a2f6fd0e67ad30c1dafa9dd144ff063d4a46",
+      "actor": "storage/mopd_outputs/code-grpo-binary-mixed-r2-20261109/training/checkpoints/global_step_192/actor"
+    },
+    "242": {
+      "correct": 292,
+      "total": 400,
+      "validation_file": "storage/mopd_outputs/code-grpo-binary-mixed-r2-20261109/training/validation/242.jsonl",
+      "validation_sha256": "701fdb7b092af998d47f75b228b20332230e48899fb833f3cc5bd7f8c82e8071",
+      "actor": "storage/mopd_outputs/code-grpo-binary-mixed-r2-20261109/training/checkpoints/global_step_242/actor"
+    }
+  },
+  "selected_step": 242,
+  "selection_rule": "Highest fixed validation pass count; use earliest step on ties.",
+  "benchmark_order": [
+    242,
+    64,
+    128,
+    192
+  ],
+  "benchmark_scope": "All first-pass saved checkpoints, fixed before benchmark evaluation.",
+  "training_receipt": "storage/mopd_outputs/code-grpo-binary-mixed-r2-20261109/parallel_resume/20261110-164036/final_checkpoint_verified.json",
+  "training_receipt_sha256": "f9fbd5f7effce6e398fc059211d4981e97a8151bbe996022699876f9cc3e8f10"
+}
