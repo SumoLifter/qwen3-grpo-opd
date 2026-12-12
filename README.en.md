@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 560px)" srcset="docs/assets/post-training-mobile.svg">
-  <img src="docs/assets/post-training.svg" width="100%" alt="Qwen3-1.7B · Math and Code Post-Training · GRPO, OPD, OPSD">
+  <img src="docs/assets/post-training.svg" width="100%" alt="Math and code post-training from Qwen3-1.7B-Base · SFT, GRPO, OPD, OPSD">
 </picture>
 
 <p align="center">
@@ -9,29 +9,33 @@
   <a href="docs/reproduction.md">Guide</a> · <a href="controls/opsd/update.py">Code</a>
 </p>
 
-**How can a model learn from math scores and code execution?** We trace Qwen3-1.7B from sampling and grading to parameter updates across group relative policy optimization (GRPO), on-policy distillation (OPD) and on-policy self-distillation (OPSD).
+We started from **Qwen3-1.7B-Base**, the pretrained checkpoint before any instruction tuning or reinforcement learning.
+
+Two stages of supervised fine-tuning (SFT) gave us a shared LowMix checkpoint. We then trained separate math and code models with group relative policy optimization (GRPO). We also explored on-policy distillation (OPD) for math and on-policy self-distillation (OPSD) with execution feedback for code.
 
 ## Results
 
 <picture>
   <source media="(max-width: 640px)" srcset="docs/assets/results-mobile.svg">
-  <img src="docs/assets/results.svg" width="100%" alt="Math GRPO 1,404 → 1,418 of 1,919. Code GRPO 591 → 695 and code OPSD 675 → 689 of 1,512.">
+  <img src="docs/assets/results.svg" width="100%" alt="Base → SFT v2.2 → LowMix SFT. Math GRPO 1,404 → 1,418 of 1,919. Code GRPO 591 → 695 and code OPSD 675 → 689 of 1,512.">
 </picture>
 
-The figures count solved tasks. Each gain is relative to its own starting checkpoint. We evaluated both GRPO runs on V100 in FP16. Code OPSD branched from GRPO step 192, with both checkpoints evaluated on H20 in BF16.
+Scores count solved tasks. Each gain is relative to the indicated checkpoint. We evaluated both GRPO runs on V100 in FP16. Code OPSD branched from GRPO step 192, with both checkpoints evaluated on H20 in BF16.
 
 <details>
 <summary><strong>V100 results across eight benchmarks</strong></summary>
 
 | Checkpoint | Math | Code |
 | :-- | --: | --: |
-| LowMix SFT, start of code GRPO | 1,150 | 591 |
+| LowMix SFT step 10, start of code GRPO | 1,150 | 591 |
 | Expanded GRPO step 80, start of the final math runs | 1,404 | 599 |
 | Math GRPO, staged sampling, step 50 | **1,418** | 616 |
 | Code GRPO, step 242 | 1,203 | **695** |
-| Official Qwen3-1.7B evaluated here | 1,420 | 633 |
+| Official post-trained Qwen3-1.7B, reference only | 1,420 | 633 |
 
-The five math sets contain 1,919 tasks and the three code sets contain 1,512. The validation-selected math checkpoint solved 14 more problems than its immediate parent (paired p = 0.295). Code GRPO started separately from LowMix SFT. [Comparison chart](results/math/benchmark/benchmark_with_upstream.png) · [Protocol](results/math/benchmark/protocol.json)
+We used 5,339 math and code examples for the first SFT stage and selected step 650 on validation data. We then fine-tuned on a set of 651 teacher demonstrations and selected LowMix step 10 as the starting point for both branches.
+
+The five math sets contain 1,919 tasks and the three code sets contain 1,512. The validation-selected math checkpoint solved 14 more problems than its immediate parent (paired p = 0.295). [Comparison chart](results/math/benchmark/benchmark_with_upstream.png) · [Protocol](results/math/benchmark/protocol.json)
 
 </details>
 

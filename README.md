@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 560px)" srcset="docs/assets/post-training-mobile.svg">
-  <img src="docs/assets/post-training.svg" width="100%" alt="Qwen3-1.7B · Math and Code Post-Training · GRPO, OPD, OPSD">
+  <img src="docs/assets/post-training.svg" width="100%" alt="从 Qwen3-1.7B-Base 开始的数学与代码后训练 · SFT、GRPO、OPD、OPSD">
 </picture>
 
 <p align="center">
@@ -9,29 +9,33 @@
   <a href="docs/reproduction.md">复现指南</a> · <a href="controls/opsd/update.py">核心代码</a>
 </p>
 
-**怎样把数学题的判分和程序的执行结果变成训练信号？** 我们用 Qwen3-1.7B 研究组内相对策略优化（GRPO）、在线策略蒸馏（OPD）和在线自蒸馏（OPSD），记录从采样、判分到参数更新的全过程。
+我们从 **Qwen3-1.7B-Base** 出发。此时模型只经过预训练，尚未做过指令微调或强化学习。
+
+经过两阶段监督微调（SFT），我们从同一份 LowMix 权重分别训练数学和代码模型。两者都采用组内相对策略优化（GRPO）。数学分支还探索了在线策略蒸馏（OPD），代码分支则用执行反馈做在线自蒸馏（OPSD）。
 
 ## 实验结果
 
 <picture>
   <source media="(max-width: 640px)" srcset="docs/assets/results-mobile.svg">
-  <img src="docs/assets/results.svg" width="100%" alt="数学 GRPO 1,404 → 1,418 / 1,919，代码 GRPO 591 → 695 / 1,512，代码 OPSD 675 → 689 / 1,512">
+  <img src="docs/assets/results.svg" width="100%" alt="Base → SFT v2.2 → LowMix SFT。数学 GRPO 1,404 → 1,418 / 1,919，代码 GRPO 591 → 695 / 1,512，代码 OPSD 675 → 689 / 1,512">
 </picture>
 
-图中数字是答对的题数，增量均相对各自的训练起点。两组 GRPO 在 V100 上用 FP16 评测。代码 OPSD 从 GRPO 第 192 步继续，起点和终点均在 H20 上用 BF16 评测。
+图中数字为答对的题数，增量以各项标注的检查点为参照。两组 GRPO 在 V100 上用 FP16 评测。代码 OPSD 从 GRPO 第 192 步继续，起点和终点均在 H20 上用 BF16 评测。
 
 <details>
 <summary><strong>查看 V100 八项评测与各训练起点</strong></summary>
 
 | 检查点 | 数学五项 | 代码三项 |
 | :-- | --: | --: |
-| LowMix SFT，代码 GRPO 起点 | 1,150 | 591 |
+| LowMix SFT 第 10 步，代码 GRPO 起点 | 1,150 | 591 |
 | 扩展 GRPO 第 80 步，末轮数学起点 | 1,404 | 599 |
 | 数学 GRPO，先答四次再按需补到八次，第 50 步 | **1,418** | 616 |
 | 代码 GRPO 第 242 步 | 1,203 | **695** |
-| 官方 Qwen3-1.7B，按本项目协议实测 | 1,420 | 633 |
+| 官方后训练版 Qwen3-1.7B，仅作对照 | 1,420 | 633 |
 
-数学五项合计 1,919 题，代码三项合计 1,512 题。按验证集选出的数学模型比末轮起点多答对 14 题，配对检验 p = 0.295。代码 GRPO 从 LowMix SFT 独立训练。[八项对照图](results/math/benchmark/benchmark_with_upstream.png) · [评测协议](results/math/benchmark/protocol.json)
+第一阶段用 5,339 条数学和代码示范做监督微调，按验证集选出第 650 步。第二阶段用 651 条教师示范继续微调，选出 LowMix 第 10 步作为两条路线的共同起点。
+
+数学五项合计 1,919 题，代码三项合计 1,512 题。按验证集选出的数学模型比末轮起点多答对 14 题，配对检验 p = 0.295。[八项对照图](results/math/benchmark/benchmark_with_upstream.png) · [评测协议](results/math/benchmark/protocol.json)
 
 </details>
 

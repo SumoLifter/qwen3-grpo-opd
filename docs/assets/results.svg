@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="948" height="142" viewBox="0 0 948 142" role="img" aria-labelledby="title desc">
-<title id="title">Matched evaluation by training path</title>
-<desc id="desc">Each result is paired with its own starting checkpoint, on the same hardware.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="948" height="198" viewBox="0 0 948 198" role="img" aria-labelledby="title desc">
+<title id="title">From Qwen3-1.7B-Base to math and code models</title>
+<desc id="desc">Shared training path from Base via SFT v2.2 (step 650) to LowMix SFT (step 10). Gains are relative to the individual baselines shown below.</desc>
 <style>
   .sans {font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif}
   .serif {font-family: Georgia, "Times New Roman", serif}
@@ -17,7 +17,17 @@
     .delta {fill:#ffac83}
     .rule {stroke:#404c5e}
   }
+
 </style>
+<g class="sans" font-size="18" text-anchor="middle">
+<text x="169" y="26" font-weight="600" class="delta">Qwen3-1.7B-Base</text>
+<text x="466" y="26" font-weight="500" class="text">SFT v2.2<tspan class="muted" dx="10" font-size="17">step 650</tspan></text>
+<text x="767" y="26" font-weight="500" class="text">LowMix SFT<tspan class="muted" dx="10" font-size="17">step 10</tspan></text>
+</g>
+<path d="M270 20H362m-6 -4 6 4-6 4" fill="none" stroke="#8295ad" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+<path d="M566 20H656m-6 -4 6 4-6 4" fill="none" stroke="#8295ad" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+<path d="M2 43H946" class="rule"/>
+<g transform="translate(0 56)">
 <text x="158" y="23" text-anchor="middle" class="navy sans" font-size="21" font-weight="600">Math GRPO</text>
 <text x="158" y="83" text-anchor="middle" class="serif text" font-size="54">1,418<tspan font-size="27" class="muted" dx="9" dy="-2">/ 1,919</tspan></text>
 <text x="158" y="120" class="sans muted" font-size="17.4" text-anchor="middle"><tspan class="delta" font-weight="bold">+14</tspan><tspan>  vs. GRPO 80 · V100</tspan></text>
@@ -29,4 +39,5 @@
 <text x="790" y="23" text-anchor="middle" class="navy sans" font-size="21" font-weight="600">Code OPSD</text>
 <text x="790" y="83" text-anchor="middle" class="serif text" font-size="54">689<tspan font-size="27" class="muted" dx="9" dy="-2">/ 1,512</tspan></text>
 <text x="790" y="120" class="sans muted" font-size="17.4" text-anchor="middle"><tspan class="delta" font-weight="bold">+14</tspan><tspan>  vs. GRPO 192 · H20</tspan></text>
+</g>
 </svg>
