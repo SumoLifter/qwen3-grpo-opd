@@ -1,10 +1,26 @@
-# Qwen3-1.7B 数学与代码后训练
+# Qwen3-1.7B 数学与代码后训练 · GRPO 与在线自蒸馏
 
 **中文** · [English](README.en.md)
 
-我们用 Qwen3-1.7B 做数学 GRPO，并用代码 GRPO 和在线策略蒸馏（OPD）作对照。我的主要工作是把每道题的采样、判分和实际参数更新串起来：当分数变化时，可以回到同一批回答，检查是什么造成了变化。
+我们用 Qwen3-1.7B 研究如何把数学题的判分和代码执行结果转化为训练信号。项目涵盖 GRPO 自适应采样、在线策略蒸馏（OPD）和带执行反馈的在线自蒸馏（OPSD），并把训练、验证选点和逐题评测串在一起。
 
-*English summary.* We traced individual answers through sampling, grading and training. Three experiments exposed the trade-offs between generating fewer answers, trusting code tests and imitating a stronger teacher. [Full English overview](README.en.md)
+## 代码自蒸馏 · H20 / BF16
+
+**在同一批 1,512 道代码题上，单次贪心作答的通过率从 44.64% 提至 45.57%，净增 14 题。** 模型在训练时利用同题过测程序和执行报错，推理时只需要题面。
+
+| 检查点 | HumanEval / 164 | MBPP / 974 | LCB 标准输入子集 / 374 | 共通过 / 1,512 | 触顶数 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 代码 GRPO 第 192 步，H20 重测 | 92 | 501 | 82 | 675 | 48 |
+| 混合难度自蒸馏 | 93 | 503 | 84 | 680 | 42 |
+| 执行反馈自蒸馏 D16 | **98** | **507** | **84** | **689** | **40** |
+
+D16 阶段让学生每题现场写四份程序，逐一执行测试。教师是学生的滑动平均副本，能看到过测解和可用报错。师生沿着学生实际生成的代码，逐个位置比较下一个 token 的分布。这样，即使四份程序都没通过，教师仍能借助预筛阶段验证过的解法提供指导。
+
+[训练流程与逐题对照](results/opsd/README.md) · [PyTorch 核心实现](controls/opsd/update.py) · [本地重算](scripts/check_opsd.py)
+
+## 数学与代码 GRPO · V100 / FP16
+
+下面是原有的八项评测。H20 自蒸馏从代码 GRPO 第 192 步分支开始，增益按 H20 同环境的起点计算。下表第 242 步是另一条训练路径的验证选点。
 
 | 哪个模型 | 数学五项 / 1,919 | 代码三项 / 1,512 |
 | --- | ---: | ---: |
@@ -16,7 +32,7 @@
 
 [各检查点的八榜对照图](results/math/benchmark/benchmark_with_upstream.png)
 
-## 三个实验发现
+## 采样、判分与蒸馏诊断
 
 **数学：少生成，为什么反而更慢？** 五组实验共用一个起点和 3,036 道候选题。我们让每题先答四次，只有四答全对或全错时才补到八次。与固定八答相比，100 步少生成 **35.9%** 的 token，但多轮调用让三张 V100 的总卡时从 **19.22 增到 20.99**。四补八的验证选点比直接起点多答对 14 道数学题，逐题配对差异未达显著（p = 0.295）。[训练复盘](docs/math-investigations.md) · [五组结果与耗时](results/math/GRPO80_FINAL_REPORT.md)
 
@@ -24,4 +40,4 @@
 
 **蒸馏：学生算出了答案，为什么还是丢分？** 在一轮 14B 教师蒸馏中，学生到第 550 步的严格正确数从 **129 降到 63/300**。对同一批输出读取最后一个完整答案框，结果却是 **131→136**，说明许多答案写对后仍继续生成。我们试过对齐提示和题序、降低触顶回答权重、降低采样温度，最后在相同的 192 条回答上只换训练损失：单步 OPD 比 GRPO 平均多写 **34 个 token**，正确率差异仍不确定。[OPD 尝试与结论](results/opd/experiments.md)
 
-在仓库根目录运行 `python -B scripts/check_results.py` 可校验文件并重算成绩。八项测试仅用于最终评测，表中选择的检查点均依据验证集。代码三项包含内部 LCB-stdin 子集。[评测协议](results/math/benchmark/protocol.json) · [复现说明](docs/reproduction.md) · [来源记录](results/provenance.json)
+在仓库根目录运行 `python -B scripts/check_results.py` 可校验文件并重算两套评测成绩。模型按验证集选取，代码三项包含固定的 LiveCodeBench 标准输入子集。[评测协议](results/math/benchmark/protocol.json) · [复现说明](docs/reproduction.md) · [来源记录](results/provenance.json)

@@ -1,0 +1,219 @@
+{
+  "mixed_1024": {
+    "selected": "mixed_1024",
+    "scores": {
+      "medium_256": [
+        18,
+        90,
+        0
+      ],
+      "medium_1024": [
+        15,
+        90,
+        1
+      ],
+      "mixed_1024": [
+        19,
+        91,
+        0
+      ]
+    },
+    "paired_validation_hashes": {
+      "medium_256": "665f936b14b75ffd9d74efc6aa865f9d39faf954937e5094dc79b22672641dd3",
+      "medium_1024": "dd7489149431e0a480af45736be4b8fc7e40e952195a96997c07890c31905cc5",
+      "mixed_1024": "8b7075636fc937b60c2d7fced71603b5fd477206e22e31824394b3ed09796fef"
+    }
+  },
+  "parent_extra": {
+    "n": 199,
+    "passed": 178,
+    "caps": 0,
+    "repeated": 0
+  },
+  "selected": "D_16",
+  "benchmark_use": "final reporting only",
+  "rule": "Among each arm's fixed 200-panel nominees, favor those with <=1 original-panel cap, no original-panel repeat, stdin mean below 180, original stdin>=19 and functions>=90, no combined-function deficit larger than one, and <=1 additional cap/repeat relative to the parent on validation-399. When none match, prefer keeping the safety thresholds and <=2 lost functions. Rank by total passed out of 399, then more functions, fewer repeats and caps, shorter stdin, earlier checkpoint, alphabetical arm. Report any failure to improve over the parent. Test sets excluded from this ranking.",
+  "rule_sha256": "1e089e0ce0da30409715b5d7de03aff3a156aed0693960bd8736da187c9138f6",
+  "rank": [
+    2,
+    287,
+    268,
+    0,
+    0,
+    -146.64,
+    -16
+  ],
+  "nominees": {
+    "A": {
+      "primary": {
+        "step": 16,
+        "stdin": 20,
+        "fn": 90,
+        "stdin_mean": 150.49,
+        "repeated": 0,
+        "caps": 0
+      },
+      "extra": {
+        "passed": 176,
+        "caps": 0,
+        "repeated": 0
+      }
+    },
+    "B": {
+      "primary": {
+        "step": 16,
+        "stdin": 19,
+        "fn": 90,
+        "stdin_mean": 153.61,
+        "repeated": 0,
+        "caps": 0
+      },
+      "extra": {
+        "passed": 178,
+        "caps": 0,
+        "repeated": 0
+      }
+    },
+    "C": {
+      "primary": {
+        "step": 16,
+        "stdin": 21,
+        "fn": 90,
+        "stdin_mean": 153.3,
+        "repeated": 0,
+        "caps": 0
+      },
+      "extra": {
+        "passed": 177,
+        "caps": 0,
+        "repeated": 0
+      }
+    },
+    "D": {
+      "primary": {
+        "step": 16,
+        "stdin": 19,
+        "fn": 91,
+        "stdin_mean": 146.64,
+        "repeated": 0,
+        "caps": 0
+      },
+      "extra": {
+        "passed": 177,
+        "caps": 0,
+        "repeated": 0
+      }
+    },
+    "E": {
+      "primary": {
+        "step": 48,
+        "stdin": 19,
+        "fn": 91,
+        "stdin_mean": 178.83,
+        "repeated": 0,
+        "caps": 0
+      },
+      "extra": {
+        "passed": 177,
+        "caps": 0,
+        "repeated": 0
+      }
+    },
+    "F": {
+      "primary": {
+        "step": 32,
+        "stdin": 20,
+        "fn": 91,
+        "stdin_mean": 171.35,
+        "repeated": 0,
+        "caps": 1
+      },
+      "extra": {
+        "passed": 176,
+        "caps": 0,
+        "repeated": 0
+      }
+    },
+    "G": {
+      "primary": {
+        "step": 16,
+        "stdin": 18,
+        "fn": 90,
+        "stdin_mean": 167.34,
+        "repeated": 1,
+        "caps": 2
+      },
+      "extra": {
+        "passed": 175,
+        "caps": 0,
+        "repeated": 0
+      }
+    },
+    "H": {
+      "primary": {
+        "step": 32,
+        "stdin": 21,
+        "fn": 91,
+        "stdin_mean": 201.71,
+        "repeated": 1,
+        "caps": 1
+      },
+      "extra": {
+        "passed": 179,
+        "caps": 0,
+        "repeated": 0
+      }
+    },
+    "I": {
+      "primary": {
+        "step": 16,
+        "stdin": 18,
+        "fn": 91,
+        "stdin_mean": 154.08,
+        "repeated": 0,
+        "caps": 0
+      },
+      "extra": {
+        "passed": 176,
+        "caps": 0,
+        "repeated": 0
+      }
+    },
+    "J": {
+      "primary": {
+        "step": 16,
+        "stdin": 20,
+        "fn": 89,
+        "stdin_mean": 142.27,
+        "repeated": 0,
+        "caps": 1
+      },
+      "extra": {
+        "passed": 177,
+        "caps": 0,
+        "repeated": 0
+      }
+    },
+    "K": {
+      "primary": {
+        "step": 16,
+        "stdin": 20,
+        "fn": 90,
+        "stdin_mean": 145.21,
+        "repeated": 0,
+        "caps": 0
+      },
+      "extra": {
+        "passed": 176,
+        "caps": 0,
+        "repeated": 0
+      }
+    }
+  },
+  "continuation": {
+    "selected": "D16_plus_32",
+    "rule": "Select exactly one continuation, no benchmark feedback. First require stdin>=19, functions>=90, stdin mean<180, caps<=1 and no repeats on 399. Fallback: no early stop flags and function>=89 on primary. Then maximize 399 total, primary total, stdin, minimize caps, repeats, then earlier step.",
+    "model_sha256": "62acc26e9dece4218d2a7989523c9649be7efb01ec3ecf0e994375c8e92dfac2",
+    "benchmark_use": "report only"
+  }
+}

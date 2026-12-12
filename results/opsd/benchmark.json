@@ -1,0 +1,177 @@
+{
+  "order": [
+    "step192",
+    "mixed_1024",
+    "D16",
+    "D16_plus_32"
+  ],
+  "protocol": {
+    "temperature": 0,
+    "top_p": 1,
+    "response_limit": 2048,
+    "max_model_len": 6144,
+    "dtype": "bfloat16",
+    "batch_size": 32,
+    "note": "HumanEval, MBPP-all, LCB-stdin-12-lite (up to 12 tests per problem), one greedy answer. Report only."
+  },
+  "suites": {
+    "humaneval": {
+      "patterns": {
+        "0000": 58,
+        "0001": 2,
+        "0010": 1,
+        "0011": 5,
+        "0100": 3,
+        "0110": 1,
+        "0111": 2,
+        "1000": 2,
+        "1001": 1,
+        "1010": 1,
+        "1011": 1,
+        "1110": 3,
+        "1111": 84
+      },
+      "tokens": [
+        110292,
+        103323,
+        96112,
+        92500
+      ],
+      "caps": [
+        40,
+        36,
+        32,
+        30
+      ],
+      "repeats": [
+        19,
+        16,
+        18,
+        12
+      ],
+      "n": 164,
+      "passes": [
+        92,
+        93,
+        98,
+        95
+      ]
+    },
+    "mbpp": {
+      "patterns": {
+        "0000": 452,
+        "0001": 4,
+        "0010": 7,
+        "0011": 3,
+        "0100": 1,
+        "0101": 2,
+        "0110": 1,
+        "0111": 3,
+        "1000": 3,
+        "1011": 2,
+        "1100": 1,
+        "1101": 4,
+        "1110": 4,
+        "1111": 487
+      },
+      "tokens": [
+        146917,
+        143784,
+        145607,
+        141814
+      ],
+      "caps": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "repeats": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "n": 974,
+      "passes": [
+        501,
+        503,
+        507,
+        505
+      ]
+    },
+    "livecodebench": {
+      "patterns": {
+        "0000": 278,
+        "0001": 5,
+        "0011": 4,
+        "0100": 1,
+        "0110": 1,
+        "0111": 3,
+        "1000": 1,
+        "1010": 1,
+        "1011": 1,
+        "1100": 4,
+        "1101": 1,
+        "1110": 2,
+        "1111": 72
+      },
+      "tokens": [
+        65031,
+        65863,
+        66762,
+        63656
+      ],
+      "caps": [
+        5,
+        5,
+        6,
+        4
+      ],
+      "repeats": [
+        5,
+        5,
+        6,
+        4
+      ],
+      "n": 374,
+      "passes": [
+        82,
+        84,
+        84,
+        86
+      ]
+    }
+  },
+  "description": "A bit is 1 for a passing program in the indicated column. Missing patterns have count zero. Token counts include capped outputs.",
+  "evaluator_sha256": "968cb1efb4936ba2bb9994358aa7a7131fd51bb8fe8327c4c8deba1c4169b8c1",
+  "rechecks": {
+    "d16": {
+      "questions": 81,
+      "answers": 243,
+      "differences": 0
+    },
+    "plus32": {
+      "questions": 103,
+      "answers": 412,
+      "differences": 0
+    }
+  },
+  "source_sha256": {
+    "d16": {
+      "paired_report.json": "3fe4cd0e447cb64cfc13a560ddc3f6236fe4f4a90db90762bfa348df4601f46c",
+      "selection.json": "5640fd74eac290cbe3372f48d143943b226f2d753961f54a351f7e0d62e5911e",
+      "tails.json": "58237eeb001d331c0ae8703940eb73c2402203bd0b1e8d73f6839cf6e192ddec",
+      "paired_questions.jsonl": "94715e733fcc891c4931736b53be75dba28f792c4667ff294be286c0703dcacb",
+      "rechecked_flips.json": "cc02b83d562c6ca4566dcdfedc257b8249b96fc80ff73338bb58f1bed49833a2"
+    },
+    "plus32": {
+      "paired_report.json": "13ee7a3fe95fbf96601d18136cfde121cffd460b7a7616a9b83c495c0f64a1bb",
+      "selection.json": "c960a14fbb3dc12a704768c079fc50a987344bb2cf5b3a62b7c8d4c424352795",
+      "tails.json": "3e792eaedcc03bff15364332d346abecd19cb4465d6c5bf087bb8b24786c330e",
+      "paired_questions.jsonl": "1efbe100e90252fe27f1fa54d922ac148ccac2031e0d7463c681bb69a39cc7d4",
+      "rechecked_flips.json": "fa6ebe9e85ea8d3a7eb48d1d07a01cecd09383063a9a96763d108f46e219d87d"
+    },
+    "d16_vs_continuation": "ccb39e52b1a67001df8e99c9a9e94666fbe828b8b1efda56b8471bb18cb93d85"
+  }
+}

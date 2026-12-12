@@ -778,5 +778,39 @@
     "source": "local/analysis/code_repair_release_20261111/input_filter_vs_checker_effects.jsonl",
     "source_sha256": "0a71d690ee711929910914bfda550f841330ad547550287417625ea667712b29",
     "release_sha256": "44f31587e6416ca4e52319c52044ee4b3bb96ae4d2f326936f15d249bc8f3cb7"
+  },
+  "controls/opsd/update.py": {
+    "source": "archive/opsd_feedback700/train_targeted.py",
+    "source_sha256": "1cfad967c6d319d7c770e1be36a139dd6f203d0468c3cfa3fafc1e883001f6c0",
+    "release_sha256": "b508c0572a538706751bbf711d5f09ef0284cc738463f56d2daae14805b31039",
+    "additional_sources": {
+      "archive/opsd_feedback700/targeted_teacher.py": "ca86d4babeee719fadc2b65e0c7ecb14658bcaecc6e15f1377a01e64ce156a4a",
+      "archive/opsd_feedback700/feedback.py": "25a1a8639d29041d2f81d5f45086960cee0f7e2632cbfd4876e597efd40d309a"
+    }
+  },
+  "results/opsd/benchmark.json": {
+    "source": "archive/opsd_feedback700/benchmark/paired_report.json",
+    "source_sha256": "3fe4cd0e447cb64cfc13a560ddc3f6236fe4f4a90db90762bfa348df4601f46c",
+    "release_sha256": "26fbc3a29627af541c75d5584137f1328ac11727c222b590f2be965f6d6cb981"
+  },
+  "results/opsd/selection.json": {
+    "source": "archive/opsd_feedback700/benchmark/selection.json",
+    "source_sha256": "5640fd74eac290cbe3372f48d143943b226f2d753961f54a351f7e0d62e5911e",
+    "release_sha256": "b35678faa139918865a26f48e7fed25dc56ee050da9c834a01a160f891d59b7a"
+  },
+  "results/opsd/training.json": {
+    "source": "archive/opsd_feedback700/arms/D/run_20261212_160800/train/metrics.jsonl",
+    "source_sha256": "3bb1bc4110e89a9f5d52ba4cad67a5ac0a636c6e9d2ee7fe9e814129865295e6",
+    "release_sha256": "873f96f0b797f1a143fcd92c22a2065c2ef1fbc4fe011fbe0a6dbc77df2e7739"
+  },
+  "results/opsd/prefix_probe.json": {
+    "source": "archive/opsd_feedback700/probe/prefix/summary.json",
+    "source_sha256": "1cfc650a86ff5d1726f9dc559f0ad93daf869920d6dbf975e1da1079c9aed253",
+    "release_sha256": "f89a60945cc2c22f7a4b14cac0332002a806228e666310a4b59ed66a356393d3"
+  },
+  "results/opsd/feedback.svg": {
+    "source": "archive/opsd_feedback700/target_shortlist_diagnostics.json",
+    "source_sha256": "41f2d9a79d9ea56583d1b1abbd25778ab3fac13a7fdd1fb82fcffcde4181cad5",
+    "release_sha256": "fc87acd17c2e695deccd7cb64369d78bd00d22e894fd8cec83827093a3583b59"
   }
 }

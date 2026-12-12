@@ -3,6 +3,11 @@ from pathlib import Path
 import hashlib
 import json
 
+if __package__:
+    from .check_opsd import verify as verify_opsd
+else:
+    from check_opsd import verify as verify_opsd
+
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results"
 MATH = ("gsm8k", "math-500", "amc23", "aime24", "aime25")
@@ -85,6 +90,7 @@ def main():
         require(ab["arms"][arm]["updates"] == 1 and ab["arms"][arm]["batch_hash"] == ab["input_hash"], arm)
     require(ab["exact_start_against_archived_OPD"] == 300, "paired validation")
     print("SFT75 / GRPO / OPD, strict validation:", [ab["matched_validation"][k]["strict"] for k in ("sft75","grpo","opd")], "/ 300")
+    verify_opsd()
     print(f"Verified {len(manifest)} source and result files.")
 
 

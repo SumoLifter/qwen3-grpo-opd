@@ -1,0 +1,116 @@
+{
+  "stdin": {
+    "0": {
+      "n": 24,
+      "passed": {
+        "both": 24,
+        "error": 12,
+        "plain": 12,
+        "solution": 24
+      }
+    },
+    "20": {
+      "n": 24,
+      "passed": {
+        "both": 14,
+        "error": 2,
+        "plain": 4,
+        "solution": 16
+      }
+    },
+    "50": {
+      "n": 24,
+      "passed": {
+        "both": 5,
+        "error": 4,
+        "plain": 4,
+        "solution": 5
+      }
+    },
+    "80": {
+      "n": 24,
+      "passed": {
+        "both": 2,
+        "error": 1,
+        "plain": 1,
+        "solution": 3
+      }
+    }
+  },
+  "function": {
+    "0": {
+      "n": 24,
+      "passed": {
+        "both": 24,
+        "error": 13,
+        "plain": 10,
+        "solution": 24
+      }
+    },
+    "20": {
+      "n": 24,
+      "passed": {
+        "both": 19,
+        "error": 9,
+        "plain": 10,
+        "solution": 19
+      }
+    },
+    "50": {
+      "n": 24,
+      "passed": {
+        "both": 13,
+        "error": 6,
+        "plain": 8,
+        "solution": 13
+      }
+    },
+    "80": {
+      "n": 24,
+      "passed": {
+        "both": 2,
+        "error": 0,
+        "plain": 0,
+        "solution": 2
+      }
+    }
+  },
+  "all": {
+    "0": {
+      "n": 48,
+      "passed": {
+        "both": 48,
+        "error": 25,
+        "plain": 22,
+        "solution": 48
+      }
+    },
+    "20": {
+      "n": 48,
+      "passed": {
+        "both": 33,
+        "error": 11,
+        "plain": 14,
+        "solution": 35
+      }
+    },
+    "50": {
+      "n": 48,
+      "passed": {
+        "both": 18,
+        "error": 10,
+        "plain": 12,
+        "solution": 18
+      }
+    },
+    "80": {
+      "n": 48,
+      "passed": {
+        "both": 4,
+        "error": 1,
+        "plain": 1,
+        "solution": 5
+      }
+    }
+  }
+}
