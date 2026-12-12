@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="948" height="142" viewBox="0 0 948 142" role="img" aria-labelledby="title desc">
+<title id="title">Matched evaluation by training path</title>
+<desc id="desc">Each result is paired with its own starting checkpoint, on the same hardware.</desc>
+<style>
+  .sans {font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif}
+  .serif {font-family: Georgia, "Times New Roman", serif}
+  .label {font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace}
+  .text {fill:#1f2937}
+  .navy {fill:#294d78}
+  .muted {fill:#526173}
+  .delta {fill:#a04420}
+  .rule {stroke:#ccd3dc}
+  @media (prefers-color-scheme: dark) {
+    .text {fill:#ebeff5}
+    .navy {fill:#adcaef}
+    .muted {fill:#a6b5c6}
+    .delta {fill:#ffac83}
+    .rule {stroke:#404c5e}
+  }
+</style>
+<text x="158" y="23" text-anchor="middle" class="navy sans" font-size="21" font-weight="600">Math GRPO</text>
+<text x="158" y="83" text-anchor="middle" class="serif text" font-size="54">1,418<tspan font-size="27" class="muted" dx="9" dy="-2">/ 1,919</tspan></text>
+<text x="158" y="120" class="sans muted" font-size="17.4" text-anchor="middle"><tspan class="delta" font-weight="bold">+14</tspan><tspan>  vs. GRPO 80 · V100</tspan></text>
+<path d="M316 9v122" class="rule"/>
+<text x="474" y="23" text-anchor="middle" class="navy sans" font-size="21" font-weight="600">Code GRPO</text>
+<text x="474" y="83" text-anchor="middle" class="serif text" font-size="54">695<tspan font-size="27" class="muted" dx="9" dy="-2">/ 1,512</tspan></text>
+<text x="474" y="120" class="sans muted" font-size="17.4" text-anchor="middle"><tspan class="delta" font-weight="bold">+104</tspan><tspan>  vs. LowMix SFT · V100</tspan></text>
+<path d="M632 9v122" class="rule"/>
+<text x="790" y="23" text-anchor="middle" class="navy sans" font-size="21" font-weight="600">Code OPSD</text>
+<text x="790" y="83" text-anchor="middle" class="serif text" font-size="54">689<tspan font-size="27" class="muted" dx="9" dy="-2">/ 1,512</tspan></text>
+<text x="790" y="120" class="sans muted" font-size="17.4" text-anchor="middle"><tspan class="delta" font-weight="bold">+14</tspan><tspan>  vs. GRPO 192 · H20</tspan></text>
+</svg>
