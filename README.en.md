@@ -62,25 +62,25 @@ The GRPO step 192 baseline, mixed-difficulty model and D16 solved **675 → 680 
 
 [Training method](results/opsd/README.en.md) · [PyTorch code](controls/opsd/update.py) · [Metrics](results/opsd/training.json) · [Verification](scripts/check_opsd.py)
 
-## Three training findings
+## Methods and experiments
 
-### Why did fewer tokens take longer?
+### Math GRPO · Adaptive sampling
 
-We sampled four answers per math problem and added four only when all four passed or all four failed. Over 100 steps, this produced **35.9% fewer tokens** than always sampling eight. The extra generation calls raised the cost from 19.22 to 20.99 GPU-hours on three V100s.
+We sample four answers per problem. If the group contains both correct and incorrect answers, GRPO can already compare them. We sample four more only when all four pass or all four fail. Over 100 updates, both adaptive and fixed eight-answer sampling supplied 2,400 groups with mixed rewards. Adaptive sampling generated **35.9% fewer tokens**.
 
-[Five-run comparison](results/math/GRPO80_FINAL_REPORT.md) · [Math analysis](docs/math-investigations.md)
+[Five-run comparison](results/math/GRPO80_FINAL_REPORT.md) · [Training curves](results/math/training_dynamics.png) · [One-step math OPD study](results/opd/README.md)
 
-### Did all eight programs really fail?
+### Code GRPO · Parallel grading and reward checks
 
-One task allowed multiple correct outputs. Changing only the checker took the same eight answers from **zero to four passes** on 59 tests. A separate replay of 61,952 training answers showed that grading errors flipped the signs of 19 group-relative advantages.
+Using reference solutions and negative controls, we selected **7,753 training problems** across stdin, function calls and assertions. In a replay of the same 256 programs, 16 parallel workers cut grading time **from 533.1 to 52.7 seconds**. Every score and reward position matched the serial run.
 
-[Screening 7,753 tasks](results/code/cleaning.md) · [Reward code](controls/code/binary_reward.py) · [Code results](results/code/README.md)
+[Data selection](results/code/cleaning.md) · [Grading code](controls/code/score_rollouts.py) · [Timing data](results/code/cleaning/grading_time.json)
 
-### What happened after the correct answer?
+### Code OPSD · Testing teacher feedback
 
-In a math OPD run with a 14B teacher, strict solves fell from 129 to 63 on 300 validation tasks. Reading the last complete answer box in the same responses showed an increase from 131 to 136. In a separate one-step comparison on 192 fixed trajectories, changing the loss from GRPO to OPD produced **34 more tokens** per answer on average.
+On 48 diagnostic tasks, we kept the first 20% of each program and asked the same 1.7B model to complete it. With only the problem statement as context, the model solved 14 tasks. With a passing program and error feedback, it solved **33**. During self-distillation, only the teacher sees this extra context. Deployment requires just the student.
 
-[Stopping behavior](results/opd/experiments.md) · [Paired update](results/opd/README.md)
+[Four prompt conditions](results/opsd/prefix_probe.json) · [How the teacher selects a reference](results/opsd/feedback.svg) · [Distillation code](controls/opsd/update.py)
 
 ## Verify locally
 

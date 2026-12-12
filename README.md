@@ -62,25 +62,25 @@ HumanEval 共 164 题，MBPP 全集 974 题。LiveCodeBench 取固定的 374 道
 
 [训练流程](results/opsd/README.md) · [PyTorch 实现](controls/opsd/update.py) · [分布指标](results/opsd/training.json) · [逐题核验](scripts/check_opsd.py)
 
-## 训练中发现的三个问题
+## 核心技术与实验验证
 
-### 生成得少，为什么训练更慢？
+### 数学 GRPO · 按需采样
 
-数学 GRPO 每题先答四次，全对或全错时才补到八次。与固定八答相比，100 步少生成了 **35.9% 的 token**。追加采样增加了调用次数，三张 V100 的总消耗从 19.22 增至 20.99 卡时。
+我们让模型每题先答四次，只在全对或全错时追加四次。与每题固定作答八次相比，这种策略在 100 步训练中同样提供了 2,400 个既有正确回答又有错误回答的题组，**生成的 token 数减少了 35.9%**。
 
-[五组采样对照](results/math/GRPO80_FINAL_REPORT.md) · [数学训练复盘](docs/math-investigations.md)
+[五组实验对照](results/math/GRPO80_FINAL_REPORT.md) · [训练曲线](results/math/training_dynamics.png) · [数学 OPD 单步对照](results/opd/README.md)
 
-### 八份程序都没通过，问题出在哪里？
+### 代码 GRPO · 并行判题与奖励校验
 
-一道允许多种正确输出的构造题，保留相同的八份程序和 59 个用例，只改判题逻辑，通过数就从 **0 变成 4**。重放 61,952 份训练回答后，发现误判改变了 19 份回答的组内优势符号。
+我们按标准输入、函数调用和断言三种方式组织测试，用参考解和负例筛出 **7,753 道训练题**。对同一批 256 份程序做判题回放，16 路并行将耗时从 **533.1 秒缩短到 52.7 秒**，每份程序的得分和奖励写入位置都与串行结果一致。
 
-[7,753 道训练题的筛选](results/code/cleaning.md) · [奖励实现](controls/code/binary_reward.py) · [代码评测](results/code/README.md)
+[题库筛选](results/code/cleaning.md) · [判题实现](controls/code/score_rollouts.py) · [计时记录](results/code/cleaning/grading_time.json)
 
-### 算对了，为什么还在写？
+### 代码 OPSD · 用接写实验验证教师反馈
 
-用 14B 教师做数学 OPD 时，300 道验证题按严格格式判分，正确数从 129 降至 63。读取相同输出里最后一个完整答案框，正确数却从 131 增至 136。另用同一批 192 份回答只换损失、各更新一步，OPD 比 GRPO 平均多生成 **34 个 token**。
+我们选取 48 道题，保留原程序前 20% 的代码，让同一个 1.7B 模型接着写。只提供题面时，接写结果有 14 道通过测试。再提供参考解和报错信息，通过数提高到 **33 道**。自蒸馏时，只有教师能看到这些额外信息，部署时只需加载学生模型。
 
-[终止行为分析](results/opd/experiments.md) · [单步损失对照](results/opd/README.md)
+[四种提示的接写结果](results/opsd/prefix_probe.json) · [教师如何选择参考解](results/opsd/feedback.svg) · [蒸馏实现](controls/opsd/update.py)
 
 ## 本地核验
 
