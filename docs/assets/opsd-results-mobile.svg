@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="402" viewBox="0 0 384 402" role="img" aria-labelledby="title desc">
+<title id="title">Code self-distillation (OPSD) results across 1,512 tasks</title>
+<desc id="desc">Total solved tasks rise from 675 to 680 and 689 (+14), with HumanEval +6, MBPP +6, LCB subset +2, mean length 213.1 to 204.0, and capped responses 48 to 40.</desc>
+<style>
+  .sans {font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif}
+  .serif {font-family: Georgia, "Times New Roman", serif}
+  .text {fill:#1f2937}
+  .navy {fill:#294d78}
+  .muted {fill:#526173}
+  .delta {fill:#a04420}
+  .delta-stroke {stroke:#bc5027}
+  .delta-fill {fill:#bc5027}
+  .dot-bg {fill:#ffffff}
+  .rule {stroke:#ccd3dc}
+  .track {fill:#e5ebf2}
+  .area {fill:#bc5027; fill-opacity:0.08}
+  @media (prefers-color-scheme: dark) {
+    .text {fill:#ebeff5}
+    .navy {fill:#adcaef}
+    .muted {fill:#a6b5c6}
+    .delta {fill:#ffac83}
+    .delta-stroke {stroke:#ff9a6e}
+    .delta-fill {fill:#ff9a6e}
+    .dot-bg {fill:#0d1117}
+    .rule {stroke:#404c5e}
+    .track {fill:#263244}
+    .area {fill:#ff9a6e; fill-opacity:0.12}
+  }
+</style>
+
+<!-- Header -->
+<path d="M2 18H22" class="delta-stroke" stroke-width="2.2"/>
+<text x="30" y="23" class="navy sans" font-size="13.5" font-weight="600" letter-spacing="1">CODE OPSD</text>
+<text x="380" y="23" text-anchor="end" class="sans muted" font-size="13">GRPO 192 → Mixed → <tspan class="delta" font-weight="600">OPSD</tspan></text>
+<path d="M2 36H382" class="rule"/>
+
+<!-- Section 1: Progression -->
+<text x="4" y="62" class="navy sans" font-size="16" font-weight="600">Solved Tasks<tspan class="muted" font-size="13.5" font-weight="normal" dx="5">/ 1,512</tspan></text>
+<text x="380" y="62" text-anchor="end" class="delta sans" font-size="17" font-weight="700">+14</text>
+
+<path d="M4 164H380" class="rule" stroke-dasharray="2 3"/>
+<path d="M48 146 L192 132 L336 108 L336 164 L48 164 Z" class="area"/>
+<path d="M48 146 L192 132 L336 108" fill="none" class="delta-stroke" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="48" cy="146" r="4.5" class="dot-bg delta-stroke" stroke-width="2"/>
+<circle cx="192" cy="132" r="4.2" class="delta-fill"/>
+<circle cx="336" cy="108" r="8.5" fill="none" class="delta-stroke" stroke-opacity="0.28" stroke-width="1.5"/>
+<circle cx="336" cy="108" r="5" class="delta-fill"/>
+
+<text x="48" y="130" text-anchor="middle" class="serif muted" font-size="18">675</text>
+<text x="192" y="116" text-anchor="middle" class="serif text" font-size="19">680</text>
+<text x="336" y="92" text-anchor="middle" class="serif text" font-size="23">689</text>
+
+<text x="48" y="184" text-anchor="middle" class="sans muted" font-size="12.5">GRPO 192</text>
+<text x="192" y="184" text-anchor="middle" class="sans muted" font-size="12.5">Mixed</text>
+<text x="336" y="184" text-anchor="middle" class="sans delta" font-size="12.5" font-weight="600">OPSD</text>
+<path d="M2 198H382" class="rule"/>
+
+<!-- Section 2: Benchmarks -->
+<g transform="translate(0 8)">
+  <text x="4" y="217" class="sans text" font-size="14.5" font-weight="500">HumanEval<tspan class="muted" font-size="12.5" font-weight="normal" dx="3">/ 164</tspan></text>
+  <text x="336" y="217" text-anchor="end" class="serif text" font-size="15.5"><tspan class="muted">92 → </tspan>98</text>
+  <text x="380" y="217" text-anchor="end" class="sans delta" font-size="14.5" font-weight="700">+6</text>
+  <rect x="4" y="225" width="376" height="5" rx="2.5" class="track"/>
+  <rect x="4" y="225" width="318" height="5" rx="2.5" class="delta-fill"/>
+
+  <text x="4" y="256" class="sans text" font-size="14.5" font-weight="500">MBPP<tspan class="muted" font-size="12.5" font-weight="normal" dx="3">/ 974</tspan></text>
+  <text x="336" y="256" text-anchor="end" class="serif text" font-size="15.5"><tspan class="muted">501 → </tspan>507</text>
+  <text x="380" y="256" text-anchor="end" class="sans delta" font-size="14.5" font-weight="700">+6</text>
+  <rect x="4" y="264" width="376" height="5" rx="2.5" class="track"/>
+  <rect x="4" y="264" width="318" height="5" rx="2.5" class="delta-fill"/>
+
+  <text x="4" y="295" class="sans text" font-size="14.5" font-weight="500">LCB subset<tspan class="muted" font-size="12.5" font-weight="normal" dx="3">/ 374</tspan></text>
+  <text x="336" y="295" text-anchor="end" class="serif text" font-size="15.5"><tspan class="muted">82 → </tspan>84</text>
+  <text x="380" y="295" text-anchor="end" class="sans delta" font-size="14.5" font-weight="700">+2</text>
+  <rect x="4" y="303" width="376" height="5" rx="2.5" class="track"/>
+  <rect x="4" y="303" width="106" height="5" rx="2.5" class="delta-fill"/>
+</g>
+<path d="M2 330H382" class="rule"/>
+
+<!-- Section 3: Shorter Outputs -->
+<g transform="translate(0 8)">
+  <text x="4" y="346" class="sans muted" font-size="13">Mean Length</text>
+  <text x="178" y="346" text-anchor="end" class="sans navy" font-size="13" font-weight="600">−9.1</text>
+  <text x="4" y="376" class="serif"><tspan class="muted" font-size="16">213.1 → </tspan><tspan class="text" font-size="22">204.0</tspan></text>
+
+  <path d="M192 334v48" class="rule"/>
+
+  <text x="206" y="346" class="sans muted" font-size="13">Length Capped</text>
+  <text x="380" y="346" text-anchor="end" class="sans navy" font-size="13" font-weight="600">−16.7%</text>
+  <text x="206" y="376" class="serif"><tspan class="muted" font-size="16">48 → </tspan><tspan class="text" font-size="22">40</tspan></text>
+</g>
+</svg>

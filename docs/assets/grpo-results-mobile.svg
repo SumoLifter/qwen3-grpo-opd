@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="444" viewBox="0 0 384 444" role="img" aria-labelledby="title desc">
+<title id="title">Eight-benchmark evaluation table comparing LowMix SFT, Math GRPO, Code GRPO, and Official Qwen3-1.7B</title>
+<desc id="desc">Math benchmarks: LowMix SFT 1,150, Math GRPO 1,418 (+268, GSM8K 82.9%), Code GRPO 1,203 (+53), Official Qwen3-1.7B 1,420. Code benchmarks: LowMix SFT 591, Code GRPO 695 (+104, MBPP 52.3%, HumanEval 57.9%, LCB 24.3%), Math GRPO 616 (+25), Official Qwen3-1.7B 633.</desc>
+<style>
+  .sans {font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif}
+  .serif {font-family: Georgia, "Times New Roman", serif}
+  .hdr-bg {fill:#f6f4ee}
+  .win-bg {fill:#faf3ec}
+  .text {fill:#1f2937}
+  .navy {fill:#294d78}
+  .muted {fill:#526173}
+  .ref {fill:#7d8b9c}
+  .rule {stroke:#d6dde6}
+  .pill-main {fill:#bc5027}
+  .pill-main-txt {fill:#ffffff}
+  .pill-sub {fill:#f3e3da}
+  .pill-sub-txt {fill:#a04420}
+  @media (prefers-color-scheme: dark) {
+    .hdr-bg {fill:#161f2c}
+    .win-bg {fill:#241c18}
+    .text {fill:#ebeff5}
+    .navy {fill:#adcaef}
+    .muted {fill:#a6b5c6}
+    .ref {fill:#7f8fa3}
+    .rule {stroke:#334052}
+    .pill-main {fill:#d6693e}
+    .pill-main-txt {fill:#ffffff}
+    .pill-sub {fill:#35231b}
+    .pill-sub-txt {fill:#ffac83}
+  }
+</style>
+
+<!-- Table 1: Math (1,919) -->
+<rect x="0" y="2" width="384" height="36" rx="5" class="hdr-bg"/>
+<text x="10" y="25" class="navy sans" font-size="12" font-weight="700" letter-spacing="0.8">MATH · 1,919</text>
+<g class="sans muted" font-size="12" font-weight="600" text-anchor="end">
+  <text x="196" y="25">GSM8K</text>
+  <text x="268" y="25">MATH</text>
+  <text x="376" y="25">Total</text>
+</g>
+
+<!-- Math Row 1: LowMix SFT -->
+<text x="10" y="64" class="sans muted" font-size="13.5" font-weight="500">LowMix SFT</text>
+<g class="serif muted" font-size="14" text-anchor="end">
+  <text x="196" y="65">63.8%</text>
+  <text x="268" y="65">59.4%</text>
+  <text x="328" y="65">1,150</text>
+</g>
+<path d="M0 78H384" class="rule"/>
+
+<!-- Math Row 2: Math GRPO -->
+<rect x="0" y="81" width="384" height="38" rx="4" class="win-bg"/>
+<text x="10" y="105" class="sans navy" font-size="14" font-weight="700">Math GRPO</text>
+<text x="196" y="105" text-anchor="end" class="serif text" font-size="14.5" font-weight="700">82.9%</text>
+<text x="268" y="105" text-anchor="end" class="serif text" font-size="14">61.6%</text>
+<text x="328" y="105" text-anchor="end" class="serif text" font-size="15" font-weight="700">1,418</text>
+<rect x="334" y="90" width="44" height="19" rx="9.5" class="pill-main"/>
+<text x="356" y="103.5" text-anchor="middle" class="sans pill-main-txt" font-size="11" font-weight="700">+268</text>
+<path d="M0 122H384" class="rule"/>
+
+<!-- Math Row 3: Code GRPO -->
+<text x="10" y="147" class="sans muted" font-size="13.5" font-weight="500">Code GRPO</text>
+<g class="serif muted" font-size="14" text-anchor="end">
+  <text x="196" y="147">67.9%</text>
+  <text x="268" y="147">57.8%</text>
+</g>
+<text x="328" y="147" text-anchor="end" class="serif text" font-size="14">1,203</text>
+<rect x="340" y="133" width="38" height="18" rx="9" class="pill-sub"/>
+<text x="359" y="146" text-anchor="middle" class="sans pill-sub-txt" font-size="10.5" font-weight="600">+53</text>
+<path d="M0 162H384" class="rule" stroke-dasharray="3 3"/>
+
+<!-- Math Row 4: Official -->
+<text x="10" y="187" class="sans ref" font-size="13">Official 1.7B</text>
+<g class="serif ref" font-size="13.5" text-anchor="end">
+  <text x="196" y="187">80.1%</text>
+  <text x="268" y="187">67.8%</text>
+  <text x="328" y="187">1,420</text>
+</g>
+<path d="M0 202H384" class="rule"/>
+
+<!-- Table 2: Code (1,512) -->
+<g transform="translate(0 226)">
+  <rect x="0" y="2" width="384" height="36" rx="5" class="hdr-bg"/>
+  <text x="10" y="25" class="navy sans" font-size="12" font-weight="700" letter-spacing="0.8">CODE · 1,512</text>
+  <g class="sans muted" font-size="11.5" font-weight="600" text-anchor="end">
+    <text x="172" y="25">MBPP</text>
+    <text x="228" y="25">HE</text>
+    <text x="282" y="25">LCB</text>
+    <text x="378" y="25">Total</text>
+  </g>
+
+  <!-- Code Row 1: LowMix SFT -->
+  <text x="10" y="64" class="sans muted" font-size="13.5" font-weight="500">LowMix SFT</text>
+  <g class="serif muted" font-size="13" text-anchor="end">
+    <text x="172" y="65">49.1%</text>
+    <text x="228" y="65">47.6%</text>
+    <text x="282" y="65">9.4%</text>
+    <text x="328" y="65">591</text>
+  </g>
+  <path d="M0 78H384" class="rule"/>
+
+  <!-- Code Row 2: Code GRPO -->
+  <rect x="0" y="81" width="384" height="38" rx="4" class="win-bg"/>
+  <text x="10" y="105" class="sans navy" font-size="14" font-weight="700">Code GRPO</text>
+  <text x="172" y="105" text-anchor="end" class="serif text" font-size="13" font-weight="700">52.3%</text>
+  <text x="228" y="105" text-anchor="end" class="serif text" font-size="13" font-weight="700">57.9%</text>
+  <text x="282" y="105" text-anchor="end" class="serif text" font-size="13" font-weight="700">24.3%</text>
+  <text x="328" y="105" text-anchor="end" class="serif text" font-size="14.5" font-weight="700">695</text>
+  <rect x="334" y="90" width="44" height="19" rx="9.5" class="pill-main"/>
+  <text x="356" y="103.5" text-anchor="middle" class="sans pill-main-txt" font-size="11" font-weight="700">+104</text>
+  <path d="M0 122H384" class="rule"/>
+
+  <!-- Code Row 3: Math GRPO -->
+  <text x="10" y="147" class="sans muted" font-size="13.5" font-weight="500">Math GRPO</text>
+  <g class="serif muted" font-size="13" text-anchor="end">
+    <text x="172" y="147">49.9%</text>
+    <text x="228" y="147">53.0%</text>
+    <text x="282" y="147">11.5%</text>
+  </g>
+  <text x="328" y="147" text-anchor="end" class="serif text" font-size="13.5">616</text>
+  <rect x="340" y="133" width="38" height="18" rx="9" class="pill-sub"/>
+  <text x="359" y="146" text-anchor="middle" class="sans pill-sub-txt" font-size="10.5" font-weight="600">+25</text>
+  <path d="M0 162H384" class="rule" stroke-dasharray="3 3"/>
+
+  <!-- Code Row 4: Official -->
+  <text x="10" y="187" class="sans ref" font-size="13">Official 1.7B</text>
+  <g class="serif ref" font-size="13" text-anchor="end">
+    <text x="172" y="187">40.7%</text>
+    <text x="228" y="187">64.6%</text>
+    <text x="282" y="187">35.0%</text>
+    <text x="328" y="187">633</text>
+  </g>
+  <path d="M0 202H384" class="rule"/>
+</g>
+</svg>
