@@ -6,47 +6,49 @@
 <p align="center">
   <a href="README.md">中文</a> · <strong>English</strong>
   &nbsp; / &nbsp;
-  <a href="docs/reproduction.md">Guide</a> · <a href="controls/opsd/update.py">Code</a>
+  <a href="docs/reproduction.md">Guide</a> · <a href="results/opd/experiments.md">OPD Diagnosis</a> · <a href="results/opsd/README.en.md">OPSD Details</a> · <a href="controls/opsd/update.py">Core Code</a>
 </p>
 
-Post-trained from scratch starting from the pretrained **Qwen3-1.7B-Base** checkpoint across a unified 3,431-task eight-benchmark suite:
+End-to-end post-training from **Qwen3-1.7B-Base** (SFT, GRPO, OPD, OPSD on verl + Ray + FSDP + vLLM) across 3,431 tasks on eight benchmarks:
 
-- **Math GRPO** reaches **1,418 / 1,919** (GSM8K **82.9%**), virtually matching the official post-trained Qwen3-1.7B (1,420);
-- **Code GRPO** reaches **695 / 1,512**, **62 tasks ahead** of the official post-trained model (633);
-- **Code OPSD** adds another **+14 solved tasks** on top of a strong RL checkpoint with shorter outputs, using only execution-guided self-distillation with no larger teacher model.
+- **Math GRPO**: **1,418 / 1,919**, lifting GSM8K to **82.9%** (+2.8 pp over official) and matching the official post-trained total (1,420).
+- **Code GRPO**: **695 / 1,512**—**+62 tasks** ahead of official Qwen3-1.7B (633), lifting HumanEval from **47.6% to 57.9%**.
+- **Code OPSD**: 1.7B EMA self-distillation with execution feedback cuts truncations (**48 → 40**) and adds **+14 net passes** with zero inference overhead.
 
 ## Results
 
 <picture>
   <source media="(max-width: 640px)" srcset="docs/assets/results-mobile.svg">
-  <img src="docs/assets/results.svg" width="100%" alt="Base → SFT v2.2 → LowMix SFT. Math GRPO 1,150 → 1,418 / 1,919 (+268), Code GRPO 591 → 695 / 1,512 (+104), Code OPSD 675 → 689 / 1,512 (+14).">
+  <img src="docs/assets/results.svg" width="100%" alt="Base → SFT v2.2 → LowMix SFT. Math GRPO 1,150 → 1,418, Code GRPO 591 → 695, Code OPSD 675 → 689.">
 </picture>
 
 <picture>
   <source media="(max-width: 640px)" srcset="docs/assets/grpo-results-mobile.svg">
-  <img src="docs/assets/grpo-results.svg" width="100%" alt="Eight-benchmark comparison: Math GRPO 1,150 → 1,418 (+268, GSM8K 82.9%, Official 1,420), Code GRPO 591 → 695 (+104, MBPP 52.3%, HumanEval 57.9%, LCB 24.3%, Official 633).">
+  <img src="docs/assets/grpo-results.svg" width="100%" alt="Eight-benchmark comparison: Math GRPO 1,418 (GSM8K 82.9%), Code GRPO 695 (+62 over official).">
 </picture>
-
-[Full eight-benchmark chart](results/math/benchmark/benchmark_with_upstream.png) · [Protocol](results/math/benchmark/protocol.json)
 
 <picture>
   <source media="(max-width: 640px)" srcset="docs/assets/opsd-results-mobile.svg">
-  <img src="docs/assets/opsd-results.svg" width="100%" alt="Code OPSD across 1,512 tasks: total solved 675 → 680 → 689 (+14), HumanEval 92 → 98 (+6), MBPP 501 → 507 (+6), LCB subset 82 → 84 (+2), mean length 213.1 → 204.0 tokens, capped 48 → 40.">
+  <img src="docs/assets/opsd-results.svg" width="100%" alt="Code OPSD across 1,512 tasks: total solved 675 → 689 (+14), mean length 213.1 → 204.0, capped 48 → 40.">
 </picture>
 
-[OPSD details](results/opsd/README.en.md) · [Matched outcomes](results/opsd/benchmark.json)
+[Full eight-benchmark chart](results/math/benchmark/benchmark_with_upstream.png) · [OPSD details](results/opsd/README.en.md) · [Matched outcomes](results/opsd/benchmark.json)
 
-## Key Methods
+## OPD Diagnosis and Key Methods
 
-- **Adaptive GRPO Sampling (4→8).** Instead of sampling a fixed 8 rollouts per problem, we sample 4 first and generate 4 more only when all 4 pass or all 4 fail. Across five matched runs, this cuts generated tokens by **35.9%** for the same number of mixed-reward groups while achieving the highest math score (1,418 vs. 1,394 for fixed-8). [Report](results/math/GRPO80_FINAL_REPORT.md) · [Training curves](results/math/training_dynamics.png)
-- **Execution-Guided Self-Distillation (OPSD).** Without a larger teacher model, an exponential moving average (EMA) copy of the 1.7B student acts as teacher—seeing passing programs and error feedback during training—distilling pass@4 capability into single-shot greedy generation with zero deployment overhead. [PyTorch code](controls/opsd/update.py) · [Feedback selection](results/opsd/feedback.svg)
-- **Positive/Negative Screening & 10.1× Parallel Sandbox Grading.** Using reference solutions and constant/empty negative controls, we curated **7,753 verifiable coding problems**; 16-worker isolated parallel grading reduced a 256-program replay from **533.1 s to 52.7 s** for high-throughput online code RL. [Data & grading](results/code/cleaning.md) · [Grading code](controls/code/score_rollouts.py)
+<picture>
+  <source media="(max-width: 640px)" srcset="docs/assets/opd-diagnosis-mobile.svg">
+  <img src="docs/assets/opd-diagnosis.svg" width="100%" alt="14B external OPD collapse diagnosis and 48-task error prefix probe: strict pass drops 129 to 63 while capped outputs jump 30 to 174; EOS probability collapses 90.2% to 11.3%; 20% wrong-prefix recovery reaches 35/48 with reference solution and 33/48 with solution plus error vs. 11/48 error only.">
+</picture>
+
+- **Data Screening & 10.1× Parallel Sandbox**: positive/negative verification curates **7,753** coding tasks; 16 Bubblewrap sandboxes cut 256-program replay from 533.1 s to **52.7 s**. [Data & grading](results/code/cleaning.md) · [Adaptive 4→8 study](results/math/GRPO80_FINAL_REPORT.md)
+- **Diagnosing 14B External OPD Collapse**: external distillation collapsed EOS probability from 90.2% to **11.3%**, while token-mean weighting let truncated rollouts dominate updates. [OPD log](results/opd/experiments.md) · [Single-step comparison](results/opd/README.md)
+- **Execution-Guided OPSD**: an EMA 1.7B self-teacher conditioned primarily on passing solutions (with response-mean weighting and truncation filtering) suppresses run-on outputs and adds +14 passes. [PyTorch code](controls/opsd/update.py) · [Feedback selection](results/opsd/feedback.svg)
 
 ## Verify Locally
 
 ```bash
-cd scripts
-python -B check_results.py
+cd scripts && python -B check_results.py
 ```
 
-[Guide](docs/reproduction.md) · [OPD comparison](results/opd/README.md) · [Training](scripts/run_math.py) · [Evaluation](evaluation/evaluate_shared_pool_3gpu.py)
+[Reproduction guide](docs/reproduction.md) · [Training](scripts/run_math.py) · [Evaluation](evaluation/evaluate_shared_pool_3gpu.py)

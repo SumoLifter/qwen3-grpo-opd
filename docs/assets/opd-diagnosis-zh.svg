@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="948" height="248" viewBox="0 0 948 248" role="img" aria-labelledby="title desc">
+<title id="title">14B 外部教师 OPD 停止概率崩塌诊断与 48 题错误前缀续写实验</title>
+<desc id="desc">300 题数学验证中，14B OPD 严格通过由 129 降至 63、触顶由 30 增至 174，但取最后答案框仍为 131 至 136。42 个结束前缀的停止符概率由 90.2% 跌至 11.3%。48 题锁前 20% 错答续写，给参考解救回 35/48、参考解加报错 33/48，远高于仅题面 14/48 与仅报错 11/48。</desc>
+<style>
+  .sans {font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", Arial, sans-serif}
+  .serif {font-family: Georgia, "Times New Roman", serif; font-variant-numeric: tabular-nums}
+  .text {fill:#1f2937}
+  .navy {fill:#294d78}
+  .navy-fill {fill:#294d78}
+  .muted {fill:#526173}
+  .muted-fill {fill:#8295ad}
+  .delta {fill:#a04420}
+  .delta-stroke {stroke:#bc5027}
+  .delta-fill {fill:#bc5027}
+  .rule {stroke:#ccd3dc}
+  .track {fill:#e5ebf2}
+  @media (prefers-color-scheme: dark) {
+    .text {fill:#ebeff5}
+    .navy {fill:#adcaef}
+    .navy-fill {fill:#94b6df}
+    .muted {fill:#a6b5c6}
+    .muted-fill {fill:#7689a0}
+    .delta {fill:#ffac83}
+    .delta-stroke {stroke:#ff9a6e}
+    .delta-fill {fill:#ff9a6e}
+    .rule {stroke:#404c5e}
+    .track {fill:#263244}
+  }
+</style>
+
+<path d="M2 20H28" class="delta-stroke" stroke-width="2.4"/>
+<text x="38" y="25" class="navy sans" font-size="14" font-weight="600" letter-spacing="1">异常诊断 · 14B 外部 OPD 退化与错误前缀续写</text>
+<g class="sans" font-size="14">
+  <text x="802" y="25" text-anchor="end" class="muted">14B 外部 OPD</text>
+  <path d="M812 20H846m-5 -3.5 5 3.5-5 3.5" fill="none" stroke="#8295ad" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35"/>
+  <text x="944" y="25" text-anchor="end" class="delta" font-weight="600">1.7B 自蒸馏</text>
+</g>
+<path d="M2 42H946" class="rule"/>
+
+<!-- Panel 1 -->
+<g>
+  <text x="4" y="72" class="navy sans" font-size="16.5" font-weight="600">14B OPD<tspan class="muted" font-size="13" font-weight="normal" dx="6">300 题数学验证</tspan></text>
+
+  <text x="4" y="111" class="sans text" font-size="14.5" font-weight="500">严格通过</text>
+  <text x="278" y="111" text-anchor="end" class="serif text" font-size="16.5"><tspan class="muted">129 → </tspan>63</text>
+  <text x="328" y="111" text-anchor="end" class="sans delta" font-size="14.5" font-weight="700">−66</text>
+  <rect x="4" y="122" width="324" height="6" rx="3" class="track"/>
+  <rect x="4" y="122" width="68" height="6" rx="3" class="delta-fill"/>
+
+  <text x="4" y="162" class="sans text" font-size="14.5" font-weight="500">最后答案框提取</text>
+  <text x="278" y="162" text-anchor="end" class="serif text" font-size="16.5"><tspan class="muted">131 → </tspan>136</text>
+  <text x="328" y="162" text-anchor="end" class="sans navy" font-size="14.5" font-weight="700">+5</text>
+  <rect x="4" y="173" width="324" height="6" rx="3" class="track"/>
+  <rect x="4" y="173" width="147" height="6" rx="3" class="navy-fill"/>
+
+  <text x="4" y="213" class="sans text" font-size="14.5" font-weight="500">触及长度上限（2,048）</text>
+  <text x="278" y="213" text-anchor="end" class="serif text" font-size="16.5"><tspan class="muted">30 → </tspan>174</text>
+  <text x="328" y="213" text-anchor="end" class="sans delta" font-size="14.5" font-weight="700">5.8×</text>
+  <rect x="4" y="224" width="324" height="6" rx="3" class="track"/>
+  <rect x="4" y="224" width="188" height="6" rx="3" class="delta-fill"/>
+</g>
+
+<path d="M350 58v178" class="rule"/>
+
+<!-- Panel 2 -->
+<g>
+  <text x="372" y="72" class="navy sans" font-size="16.5" font-weight="600">停止符概率<tspan class="muted" font-size="13" font-weight="normal" dx="6">42 个结束前缀</tspan></text>
+
+  <text x="372" y="111" class="sans text" font-size="14.5" font-weight="500">SFT 起点</text>
+  <text x="638" y="111" text-anchor="end" class="serif navy" font-size="17">90.2%</text>
+  <rect x="372" y="122" width="266" height="6" rx="3" class="track"/>
+  <rect x="372" y="122" width="240" height="6" rx="3" class="navy-fill"/>
+
+  <text x="372" y="162" class="sans text" font-size="14.5" font-weight="500">14B 教师模型</text>
+  <text x="638" y="162" text-anchor="end" class="serif muted" font-size="17">73.1%</text>
+  <rect x="372" y="173" width="266" height="6" rx="3" class="track"/>
+  <rect x="372" y="173" width="194" height="6" rx="3" class="muted-fill"/>
+
+  <text x="372" y="213" class="sans delta" font-size="14.5" font-weight="600">14B OPD 训练后</text>
+  <text x="638" y="213" text-anchor="end" class="serif delta" font-size="18" font-weight="700">11.3%</text>
+  <rect x="372" y="224" width="266" height="6" rx="3" class="track"/>
+  <rect x="372" y="224" width="30" height="6" rx="3" class="delta-fill"/>
+</g>
+
+<path d="M660 58v178" class="rule"/>
+
+<!-- Panel 3 -->
+<g>
+  <text x="682" y="72" class="navy sans" font-size="16.5" font-weight="600">错误前缀续写<tspan class="muted" font-size="13" font-weight="normal" dx="6">锁前 20% / 48 题</tspan></text>
+
+  <text x="682" y="103" class="sans delta" font-size="14" font-weight="600">仅给过测参考解</text>
+  <text x="944" y="103" text-anchor="end" class="serif delta" font-size="16" font-weight="700">35 / 48</text>
+  <rect x="682" y="112" width="262" height="5.5" rx="2.75" class="track"/>
+  <rect x="682" y="112" width="191" height="5.5" rx="2.75" class="delta-fill"/>
+
+  <text x="682" y="142" class="sans text" font-size="14" font-weight="500">参考解 + 报错信息</text>
+  <text x="944" y="142" text-anchor="end" class="serif text" font-size="16">33 / 48</text>
+  <rect x="682" y="151" width="262" height="5.5" rx="2.75" class="track"/>
+  <rect x="682" y="151" width="180" height="5.5" rx="2.75" class="navy-fill"/>
+
+  <text x="682" y="181" class="sans muted" font-size="14">仅给原始题面</text>
+  <text x="944" y="181" text-anchor="end" class="serif muted" font-size="15.5">14 / 48</text>
+  <rect x="682" y="190" width="262" height="5.5" rx="2.75" class="track"/>
+  <rect x="682" y="190" width="76" height="5.5" rx="2.75" class="muted-fill"/>
+
+  <text x="682" y="220" class="sans muted" font-size="14">仅给报错信息</text>
+  <text x="944" y="220" text-anchor="end" class="serif muted" font-size="15.5">11 / 48</text>
+  <rect x="682" y="229" width="262" height="5.5" rx="2.75" class="track"/>
+  <rect x="682" y="229" width="60" height="5.5" rx="2.75" class="muted-fill"/>
+</g>
+</svg>

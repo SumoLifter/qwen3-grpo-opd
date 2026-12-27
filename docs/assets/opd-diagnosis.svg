@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="948" height="248" viewBox="0 0 948 248" role="img" aria-labelledby="title desc">
+<title id="title">14B External OPD EOS Collapse Diagnosis and 48-Task Error Prefix Probe</title>
+<desc id="desc">Under 14B external OPD on 300 math validation tasks, strict pass drops from 129 to 63 and length-capped outputs surge from 30 to 174 while last-boxed accuracy stays 131 to 136. Across 42 stop prefixes, EOS probability drops from 90.2% to 11.3% (14B teacher 73.1%). On 48 coding tasks locked at 20% wrong prefix, greedy recovery reaches 35/48 with a reference solution and 33/48 with solution plus error, versus 14/48 prompt only and 11/48 error only.</desc>
+<style>
+  .sans {font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif}
+  .serif {font-family: Georgia, "Times New Roman", serif}
+  .text {fill:#1f2937}
+  .navy {fill:#294d78}
+  .navy-fill {fill:#294d78}
+  .muted {fill:#526173}
+  .muted-fill {fill:#8295ad}
+  .delta {fill:#a04420}
+  .delta-stroke {stroke:#bc5027}
+  .delta-fill {fill:#bc5027}
+  .rule {stroke:#ccd3dc}
+  .track {fill:#e5ebf2}
+  @media (prefers-color-scheme: dark) {
+    .text {fill:#ebeff5}
+    .navy {fill:#adcaef}
+    .navy-fill {fill:#94b6df}
+    .muted {fill:#a6b5c6}
+    .muted-fill {fill:#7689a0}
+    .delta {fill:#ffac83}
+    .delta-stroke {stroke:#ff9a6e}
+    .delta-fill {fill:#ff9a6e}
+    .rule {stroke:#404c5e}
+    .track {fill:#263244}
+  }
+</style>
+
+<!-- Header -->
+<path d="M2 20H28" class="delta-stroke" stroke-width="2.4"/>
+<text x="38" y="25" class="navy sans" font-size="14" font-weight="600" letter-spacing="1.2">DIAGNOSIS · EXTERNAL OPD COLLAPSE &amp; PREFIX PROBE</text>
+<g class="sans" font-size="14">
+  <text x="802" y="25" text-anchor="end" class="muted">14B External OPD</text>
+  <path d="M812 20H846m-5 -3.5 5 3.5-5 3.5" fill="none" stroke="#8295ad" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35"/>
+  <text x="944" y="25" text-anchor="end" class="delta" font-weight="600">1.7B OPSD</text>
+</g>
+<path d="M2 42H946" class="rule"/>
+
+<!-- Panel 1: 14B OPD on 300 Math Tasks -->
+<g>
+  <text x="4" y="72" class="navy sans" font-size="17" font-weight="600">14B OPD<tspan class="muted" font-size="13.5" font-weight="normal" dx="6">300 math tasks</tspan></text>
+
+  <!-- Strict Pass -->
+  <text x="4" y="111" class="sans text" font-size="14.5" font-weight="500">Strict Pass</text>
+  <text x="278" y="111" text-anchor="end" class="serif text" font-size="16.5"><tspan class="muted">129 → </tspan>63</text>
+  <text x="328" y="111" text-anchor="end" class="sans delta" font-size="14.5" font-weight="700">−66</text>
+  <rect x="4" y="122" width="324" height="6" rx="3" class="track"/>
+  <rect x="4" y="122" width="68" height="6" rx="3" class="delta-fill"/>
+
+  <!-- Last Boxed Answer -->
+  <text x="4" y="162" class="sans text" font-size="14.5" font-weight="500">Last Boxed Answer</text>
+  <text x="278" y="162" text-anchor="end" class="serif text" font-size="16.5"><tspan class="muted">131 → </tspan>136</text>
+  <text x="328" y="162" text-anchor="end" class="sans navy" font-size="14.5" font-weight="700">+5</text>
+  <rect x="4" y="173" width="324" height="6" rx="3" class="track"/>
+  <rect x="4" y="173" width="147" height="6" rx="3" class="navy-fill"/>
+
+  <!-- Length Capped -->
+  <text x="4" y="213" class="sans text" font-size="14.5" font-weight="500">Length Capped (2,048)</text>
+  <text x="278" y="213" text-anchor="end" class="serif text" font-size="16.5"><tspan class="muted">30 → </tspan>174</text>
+  <text x="328" y="213" text-anchor="end" class="sans delta" font-size="14.5" font-weight="700">5.8×</text>
+  <rect x="4" y="224" width="324" height="6" rx="3" class="track"/>
+  <rect x="4" y="224" width="188" height="6" rx="3" class="delta-fill"/>
+</g>
+
+<path d="M350 58v178" class="rule"/>
+
+<!-- Panel 2: EOS Probability Collapse -->
+<g>
+  <text x="372" y="72" class="navy sans" font-size="17" font-weight="600">EOS Prob.<tspan class="muted" font-size="13.5" font-weight="normal" dx="6">42 stop prefixes</tspan></text>
+
+  <!-- SFT Start -->
+  <text x="372" y="111" class="sans text" font-size="14.5" font-weight="500">SFT Start</text>
+  <text x="638" y="111" text-anchor="end" class="serif navy" font-size="17">90.2%</text>
+  <rect x="372" y="122" width="266" height="6" rx="3" class="track"/>
+  <rect x="372" y="122" width="240" height="6" rx="3" class="navy-fill"/>
+
+  <!-- 14B Teacher -->
+  <text x="372" y="162" class="sans text" font-size="14.5" font-weight="500">14B Teacher</text>
+  <text x="638" y="162" text-anchor="end" class="serif muted" font-size="17">73.1%</text>
+  <rect x="372" y="173" width="266" height="6" rx="3" class="track"/>
+  <rect x="372" y="173" width="194" height="6" rx="3" class="muted-fill"/>
+
+  <!-- After 14B OPD -->
+  <text x="372" y="213" class="sans delta" font-size="14.5" font-weight="600">After 14B OPD</text>
+  <text x="638" y="213" text-anchor="end" class="serif delta" font-size="18" font-weight="700">11.3%</text>
+  <rect x="372" y="224" width="266" height="6" rx="3" class="track"/>
+  <rect x="372" y="224" width="30" height="6" rx="3" class="delta-fill"/>
+</g>
+
+<path d="M660 58v178" class="rule"/>
+
+<!-- Panel 3: 48-Task Error Prefix Continuation Probe -->
+<g>
+  <text x="682" y="72" class="navy sans" font-size="17" font-weight="600">Prefix Probe<tspan class="muted" font-size="13.5" font-weight="normal" dx="6">20% prefix / 48</tspan></text>
+
+  <!-- Ref. Solution -->
+  <text x="682" y="103" class="sans delta" font-size="14" font-weight="600">Ref. Solution</text>
+  <text x="944" y="103" text-anchor="end" class="serif delta" font-size="16" font-weight="700">35 / 48</text>
+  <rect x="682" y="112" width="262" height="5.5" rx="2.75" class="track"/>
+  <rect x="682" y="112" width="191" height="5.5" rx="2.75" class="delta-fill"/>
+
+  <!-- Solution + Error -->
+  <text x="682" y="142" class="sans text" font-size="14" font-weight="500">Solution + Error</text>
+  <text x="944" y="142" text-anchor="end" class="serif text" font-size="16">33 / 48</text>
+  <rect x="682" y="151" width="262" height="5.5" rx="2.75" class="track"/>
+  <rect x="682" y="151" width="180" height="5.5" rx="2.75" class="navy-fill"/>
+
+  <!-- Prompt Only -->
+  <text x="682" y="181" class="sans muted" font-size="14">Prompt Only</text>
+  <text x="944" y="181" text-anchor="end" class="serif muted" font-size="15.5">14 / 48</text>
+  <rect x="682" y="190" width="262" height="5.5" rx="2.75" class="track"/>
+  <rect x="682" y="190" width="76" height="5.5" rx="2.75" class="muted-fill"/>
+
+  <!-- Error Only -->
+  <text x="682" y="220" class="sans muted" font-size="14">Error Only</text>
+  <text x="944" y="220" text-anchor="end" class="serif muted" font-size="15.5">11 / 48</text>
+  <rect x="682" y="229" width="262" height="5.5" rx="2.75" class="track"/>
+  <rect x="682" y="229" width="60" height="5.5" rx="2.75" class="muted-fill"/>
+</g>
+</svg>
